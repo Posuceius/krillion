@@ -10,16 +10,17 @@ function dateAtOffset(offset) {
   return date.toISOString().slice(0, 10);
 }
 
-test('the daily rotation uses all 210 prompts in any 30-day window', () => {
-  assert.equal(DAILY_ROTATION_DAYS, 30);
-  for (const offset of [-1, 0, 7, 29]) {
+test('the daily rotation uses all scheduled prompts in any full cycle window', () => {
+  assert.equal(DAILY_ROTATION_DAYS, Math.floor(prompts.length / 7));
+  assert.ok(DAILY_ROTATION_DAYS >= 45);
+  for (const offset of [-1, 0, 7, DAILY_ROTATION_DAYS - 1]) {
     const ids = new Set();
     for (let day = offset; day < offset + DAILY_ROTATION_DAYS; day++) {
       const round = getDailyPrompts(dateAtOffset(day));
       assert.equal(round.length, 7);
       for (const prompt of round) ids.add(prompt.id);
     }
-    assert.equal(ids.size, 210);
+    assert.equal(ids.size, DAILY_ROTATION_DAYS * 7);
   }
 });
 
@@ -28,9 +29,9 @@ test('the established rotation repeats after a full cycle', () => {
 });
 
 test('the survey catalog has unique prompts, nine distinct ranked answers and five difficulty labels', () => {
-  assert.equal(prompts.length, 210);
-  assert.equal(new Set(prompts.map(prompt => prompt.id)).size, 210);
-  assert.equal(new Set(prompts.map(prompt => prompt.text.trim().toLowerCase())).size, 210);
+  assert.ok(prompts.length >= 300);
+  assert.equal(new Set(prompts.map(prompt => prompt.id)).size, prompts.length);
+  assert.equal(new Set(prompts.map(prompt => prompt.text.trim().toLowerCase())).size, prompts.length);
   assert.deepEqual(new Set(prompts.map(prompt => prompt.difficulty)), new Set([
     'very easy', 'easy', 'medium', 'hard', 'very hard',
   ]));

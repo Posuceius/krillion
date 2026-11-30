@@ -1,46 +1,58 @@
-# Noillirk and Krillion launcher
+# Noillirk & Krillion - Static Edition for GitLab Pages
 
-This project builds one GitLab Pages or local-server artifact with two single-player games and a shared launcher. Both games draw seven prompts per daily round and give players 25 seconds per prompt.
+A 100% static single-player build of **Noillirk** and **Krillion** behind one shared launcher, ready for GitLab Static Pages (including project subpaths like `https://<group>.gitlab.io/<repo>/`) with optional hookup to a local workplace LLM grading endpoint.
 
-- Noillirk has 210 original survey prompts with nine ranked answers each. Difficulty reflects how hard it is to predict the top answer. The Daily Climb rotates through the bank over 30 days. Classic has seven questions, Quick has five, and Endless starts with three lives.
-- Krillion has 294 original trivia prompts, each with six rarity tiers and one Krillion answer. The Daily Dive rotates through the bank over 42 days. The other modes include Unlimited, the local archive and four themed packs.
+## What's Included
 
-Both games save progress in browser storage and use local subsets of Princeton WordNet 3.0 for conservative answer matching. The license ships in the game assets. Survey ranks and rarity tiers are editorial estimates. Noillirk uses a local altitude scale, and unlisted answers can be retried while time remains.
+- **Noillirk (Full Solo Rules Parity + Pixel Art & Effects)**:
+  - **331 original survey prompts** (**47 consecutive non-repeating days** in Daily Climb, 9,724 total answer groups across board places 1-9 and off-board tiers `Kite`, `Treetop`, `Grounded`).
+  - **Exact 6-tier scoring**: Sky High (100, #1), Jet Stream (64, #2-#4), Cloud Nine (32, #5-#9), Kite (16), Treetop (8), Grounded (4), No Lift (0). Off-board answers cap at Cloud Nine.
+  - **Modes**: **Daily Climb** (7 prompts, midnight UTC reset, numbered from 2026-09-27, save/resume & View results), **Classic** (7 prompts, non-repeating until the whole bank is played), **Endless** (3 balloons, miss/pass pops 1, Sky High restores 1 up to 3).
+  - **Real-sky altitude & milestone facts**: 0m forest pond -> Everest (8,849m @ 514 pts) -> 14 km perfect Classic (700 pts) -> Karman line (100 km @ 1,800 pts) -> Moon -> solar system -> Milky Way -> observable universe (46.5B ly @ 16,000 pts) -> googol light years (35,500 pts) and beyond.
+  - **Feathers & Shop**: 10 feathers per point climbed, **34 original pixel-art avatars** (starter Pink Krill, 32 purchasable avatars across all 8 rarities, plus multiplayer-locked Red Balloon), animated canvas sky, balloon pop/restore effects, tier celebration particles, procedural Web Audio SFX, dark mode, two-press Quit (`Sure?`), 3s count-in, 25s timer turning orange at <=10s, auto-submit on timeout, and spoiler-free Share.
+- **Krillion (Side-by-Side)**:
+  - **365 original trivia prompts** (**52 consecutive non-repeating days**, **16,085 answer entries** across General, Geography, Movies, Sports, and Words), Daily Dive, Archive, Unlimited, and 4 themed packs.
+- **Offline + Optional Local LLM Verification**:
+  - Generous offline matching (typos, plurals, filler words, WordNet synonyms, off-board banks).
+  - Unlisted answers can optionally be sent to your workplace LLM endpoint via build-time / GitLab CI variables.
 
-These editions ship independently written banks. Both games can optionally use a user-supplied grading endpoint for unlisted answers. Both games run from local files served over HTTP, and the launcher stays on the local server. See [the prompt research notes](docs/prompt-research.md) for the public references used in the rebuild.
+## Build & Local Preview
 
-## Build and preview
-
-Requires Node.js 24, npm and Python 3:
+Requires Node.js 24 and npm:
 
 ```sh
 npm ci --prefix krillion
 npm test --prefix krillion
 node --test noillirk/*.test.js
 ./build.sh
+```
+
+Preview under a GitLab Pages-style subpath:
+
+```sh
 mkdir -p /tmp/noillirk-preview
 ln -sfn "$PWD/public" /tmp/noillirk-preview/project
 python3 -m http.server 8000 --bind 127.0.0.1 --directory /tmp/noillirk-preview
 ```
 
-Open `http://localhost:8000/project/`. This tests the same non-root layout used by GitLab project Pages, including the return link from `/project/krillion/`. Stop the server with Ctrl+C. For application-only development, `npm run dev --prefix krillion` serves Krillion at the server root, where the launcher link cannot lead to this repository's launcher; use the combined preview above to test navigation.
+Open `http://localhost:8000/project/`.
 
-The default-branch GitLab Pages job installs the locked dependencies, runs the tests, and publishes the `public` directory built by the same script. No deployment has been performed.
+## Deploying to GitLab Static Pages
 
-For an existing local static server, serve the contents of `public/` at the root or under a project path. No proxy or rewrite rules are needed for the game routes.
+`.gitlab-ci.yml` installs dependencies, runs both test suites, runs `./build.sh`, and publishes `public/`. Push this repo to your GitLab project's default branch and open **Deploy -> Pages**.
 
-## Optional LLM grading
+## Connecting a Local Workplace LLM Grader
 
-Set the public endpoint URLs at build time or as GitLab CI/CD variables. For a server that routes both games and the grading API on the same origin, use this command.
+Set either or both CI/CD variables (or env vars when running `./build.sh`):
 
 ```sh
-NOILLIRK_GRADING_URL=/api/grade VITE_KRILLION_GRADING_URL=/api/grade ./build.sh
+NOILLIRK_GRADING_URL=https://your-work-host/api/grade \
+VITE_KRILLION_GRADING_URL=https://your-work-host/api/grade \
+./build.sh
 ```
 
-Either URL may be left empty for local answer matching only. The static site calls a separate backend service. Keep the LLM key on that service. For a different API origin, configure CORS to allow the game's origin and JSON POST requests. Use HTTPS for an API called from HTTPS Pages.
+Leave them empty for 100% offline matching.
 
-Both clients send `POST` requests with JSON `{"promptId":"...","answer":"..."}`. The backend looks up the prompt in its trusted copy of the corresponding catalog. A shared endpoint can route Noillirk's `survey-…` IDs to [its survey bank](noillirk/prompts.js) and Krillion's IDs to [its trivia bank](krillion/content). Ask the model to check whether the answer fits and estimate how common it would be among players. Validate the response before returning it.
-
-Noillirk accepts `{"valid":false}` for rejection or `{"valid":true,"tier":"kite"}` for acceptance. Its allowed off-board tiers are `cloud_nine` (32 points), `kite` (16), `treetop` (8), and `grounded` (4). The game grades recognized board answers locally and computes points from the tier. See the [Krillion grading contract](krillion/README.md#optional-unlisted-answer-grading) for its rarity tiers.
-
-Noillirk runs the 25-second clock during a check. A submission sent by the deadline can still score when its verdict arrives, and each request has a five-second limit. Failed checks can be retried while time remains. Passing or returning to the menu cancels the pending check.
+- **Request**: `POST` JSON `{"promptId":"...","answer":"..."}` (5-second timeout; Noillirk refunds elapsed judge wait time up to 4s if rejected).
+- **Noillirk response**: `{"valid":false}` or `{"valid":true,"tier":"cloud_nine"|"kite"|"treetop"|"grounded"}`.
+- **Krillion response**: `{"valid":false}` or `{"valid":true,"tier":"plankton"|"tooclever"|"schooler"|"rare"|"deepcut"|"krillion"}`.

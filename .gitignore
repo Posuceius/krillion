@@ -1,1 +1,5 @@
 /public/
+/release/
+node_modules/
+krillion/dist/
+*.tsbuildinfo

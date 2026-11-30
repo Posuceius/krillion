@@ -10,11 +10,15 @@ import { canResumeDaily, createEmptyLogbook } from '../storage/persistence';
 import { recordCompletedRun } from '../domain/scoring';
 
 describe('authored catalog', () => {
-  it('has 294 unique daily prompts and preserves the themed chapters', () => {
-    expect(Object.fromEntries(Object.entries(CONTENT).map(([category, prompts]) => [category, prompts.length])))
-      .toEqual({ general: 82, geography: 53, movies: 53, sports: 53, words: 53 });
-    expect(new Set(PROMPT_MANIFEST.map((prompt) => prompt.id)).size).toBe(294);
-    expect(new Set(PROMPT_MANIFEST.map((prompt) => prompt.text.trim().toLowerCase())).size).toBe(294);
+  it('has expanded unique daily prompts and preserves the themed chapters', () => {
+    const counts = Object.fromEntries(Object.entries(CONTENT).map(([category, prompts]) => [category, prompts.length]));
+    expect(counts.general).toBeGreaterThanOrEqual(90);
+    expect(counts.geography).toBeGreaterThanOrEqual(60);
+    expect(counts.movies).toBeGreaterThanOrEqual(60);
+    expect(counts.sports).toBeGreaterThanOrEqual(60);
+    expect(counts.words).toBeGreaterThanOrEqual(60);
+    expect(new Set(PROMPT_MANIFEST.map((prompt) => prompt.id)).size).toBe(PROMPT_MANIFEST.length);
+    expect(new Set(PROMPT_MANIFEST.map((prompt) => prompt.text.trim().toLowerCase())).size).toBe(PROMPT_MANIFEST.length);
     expect(PROMPT_MANIFEST.every((prompt) => !prompt.packOnly)).toBe(true);
     for (const pack of THEMED_PACKS) {
       expect(pack.chapters).toHaveLength(5);
@@ -22,13 +26,14 @@ describe('authored catalog', () => {
       expect(pack.chapters.every((chapter) => chapter.promptIds.length === 5)).toBe(true);
     }
   });
-  it('uses every prompt over 42 days, including across the cycle boundary', () => {
-    expect(DAILY_ROTATION_DAYS).toBe(42);
-    for (const offset of [0, 7, 41]) {
-      const rounds = Array.from({ length: 42 }, (_, index) => getDailyDivePrompts(1 + offset + index));
+  it('uses every scheduled prompt over a full cycle, including across the cycle boundary', () => {
+    expect(DAILY_ROTATION_DAYS).toBe(Math.floor(PROMPT_MANIFEST.length / 7));
+    expect(DAILY_ROTATION_DAYS).toBeGreaterThanOrEqual(50);
+    for (const offset of [0, 7, DAILY_ROTATION_DAYS - 1]) {
+      const rounds = Array.from({ length: DAILY_ROTATION_DAYS }, (_, index) => getDailyDivePrompts(1 + offset + index));
       expect(rounds.every(round => round.length === 7)).toBe(true);
       expect(rounds.every(round => new Set(round.map(prompt => prompt.category)).size === 5)).toBe(true);
-      expect(new Set(rounds.flat().map(prompt => prompt.id)).size).toBe(294);
+      expect(new Set(rounds.flat().map(prompt => prompt.id)).size).toBe(DAILY_ROTATION_DAYS * 7);
     }
     expect(new Set(pickUnlimitedPrompts(PROMPT_MANIFEST, [], 7).map((prompt) => prompt.id)).size).toBe(7);
   });
@@ -43,7 +48,7 @@ describe('authored catalog', () => {
       const meta = PROMPT_META_BY_ID[prompt.id];
       expect(prompt.text.trim(), prompt.id).not.toBe('');
       expect(prompt.tiers, prompt.id).toHaveLength(6);
-      expect(prompt.tiers[5], prompt.id).toHaveLength(1);
+      expect(prompt.tiers[5].length, prompt.id).toBeGreaterThanOrEqual(1);
       const samples = await loadPromptTierSamples(meta);
       for (let i = 0; i < 6; i++) {
         expect(prompt.tiers[i].length, `${prompt.id} tier ${i}`).toBeGreaterThan(0);

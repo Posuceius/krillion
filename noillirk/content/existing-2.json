@@ -1,0 +1,737 @@
+[
+  {
+    "id": "survey-handwritten-card",
+    "text": "What might someone draw in the corner of a handwritten card?",
+    "difficulty": "medium",
+    "answers": [
+      ["Heart", "love heart", "hearts"],
+      ["Smiley face", "smiley", "happy face", "smile"],
+      ["Flower", "rose", "daisy", "tulip"],
+      ["Star", "stars"],
+      ["Kiss", "x", "xx", "xoxo", "kisses"],
+      ["Balloon"],
+      ["Sun", "sunshine"],
+      ["Cake", "birthday cake", "cupcake"],
+      ["Stick figure", "stick man", "stick person"]
+    ],
+    "offBoard": {
+      "kite": [["Present", "gift", "gift box"], ["Butterfly"], ["Cat"], ["Dog", "puppy"], ["Rainbow"], ["Signature", "initials"], ["Doodle", "squiggle"], ["Tree", "christmas tree"], ["Party hat"], ["Bow", "ribbon"]],
+      "treetop": [["Candle"], ["Snowman"], ["Bird"], ["Moon"], ["Cloud"], ["Leaf"], ["Hug", "o"], ["Bee"], ["Swirl", "spiral"], ["Music note", "musical note"]],
+      "grounded": [["Self portrait", "selfie"], ["Pet portrait"], ["Bunny", "rabbit"], ["Teddy bear"], ["Confetti"], ["Firework"], ["Cartoon character"], ["Crown"], ["Ladybug", "ladybird"], ["Mushroom"], ["House"], ["Fish"], ["Lightning bolt"], ["Pumpkin"], ["Owl"], ["Unicorn"], ["Envelope"], ["Paw print"], ["Wine glass", "champagne glass"], ["Thumbs up"]]
+    }
+  },
+  {
+    "id": "survey-phone-video-ruined",
+    "text": "What noise might ruin the audio of an outdoor phone video?",
+    "difficulty": "easy",
+    "answers": [
+      ["Wind", "wind noise", "gust"],
+      ["Traffic", "cars", "car noise", "road noise"],
+      ["People talking", "voices", "talking", "chatter", "crowd"],
+      ["Dog barking", "barking", "dog"],
+      ["Siren", "police siren", "ambulance", "fire engine"],
+      ["Plane", "airplane", "aeroplane", "jet", "helicopter"],
+      ["Construction", "drilling", "jackhammer", "building work"],
+      ["Lawnmower", "mower", "leaf blower"],
+      ["Car horn", "horn", "honking"]
+    ],
+    "offBoard": {
+      "kite": [["Rain"], ["Birds", "bird song", "seagulls", "birds chirping"], ["Thunder"], ["Motorbike", "motorcycle"], ["Music", "loud music"], ["Child screaming", "kids yelling", "baby crying", "screaming"], ["Laughing", "laughter"], ["Coughing", "cough", "sneeze"], ["Breathing", "heavy breathing"], ["Phone ringing", "ringtone", "notification"]],
+      "treetop": [["Waves", "ocean", "sea"], ["Train"], ["Bus"], ["Truck", "lorry"], ["Footsteps"], ["Rustling", "clothes rustling"], ["Insects", "crickets", "cicadas", "buzzing", "bees"], ["Fireworks"], ["Church bells", "bells"], ["Ice cream van", "ice cream truck"]],
+      "grounded": [["Fingers on mic", "touching the mic"], ["Chewing"], ["Sniffing"], ["Hiccups"], ["Rooster"], ["Cows", "mooing"], ["Frogs"], ["Waterfall", "river"], ["Generator"], ["Air conditioner unit"], ["Busker"], ["Whistle"], ["Announcement", "loudspeaker"], ["Garbage truck", "bin lorry"], ["Skateboard"], ["Clapping"], ["Rattling keys"], ["Zipper"], ["Car alarm"], ["Gunshots"]]
+    }
+  },
+  {
+    "id": "survey-backyard-small-event",
+    "text": "What might you borrow from a neighbour before hosting a garden party?",
+    "difficulty": "easy",
+    "answers": [
+      ["Chairs", "chair", "folding chairs", "seats"],
+      ["Table", "folding table", "trestle table"],
+      ["Barbecue", "bbq", "grill"],
+      ["Cooler", "esky", "cool box", "chilly bin", "ice box"],
+      ["Gazebo", "marquee", "tent", "canopy"],
+      ["Speaker", "sound system", "music", "stereo"],
+      ["Umbrella", "parasol", "shade umbrella"],
+      ["Lights", "string lights", "fairy lights", "lanterns"],
+      ["Plates", "dishes", "serving dishes", "platters"]
+    ],
+    "offBoard": {
+      "kite": [["Glasses", "cups", "wine glasses"], ["Cutlery", "silverware", "utensils"], ["Ice"], ["Extension cord", "extension lead", "power cord"], ["Tablecloth"], ["Heater", "patio heater", "fire pit"], ["Sugar", "cup of sugar"], ["Food", "drinks"], ["Bean bags", "cushions"], ["Fridge", "drinks fridge"]],
+      "treetop": [["Ladder"], ["Tongs", "barbecue tools"], ["Gas bottle", "gas tank", "propane"], ["Bins", "rubbish bin", "trash can"], ["Games", "lawn games", "cornhole"], ["Parking", "driveway"], ["Blankets", "picnic rug"], ["Bowls", "salad bowl"], ["Jug", "pitcher"], ["Bucket"]],
+      "grounded": [["Bouncy castle"], ["Karaoke machine"], ["Projector"], ["Microphone"], ["Hose"], ["Bug spray", "citronella candles"], ["Sunscreen"], ["Toilet", "bathroom"], ["Lawnmower"], ["Kids", "their children"], ["Dog"], ["Wheelbarrow"], ["Bottle opener"], ["Urn", "coffee urn"], ["Punch bowl"], ["Rice cooker"], ["Pizza oven"], ["Piñata"], ["Paddling pool", "kiddie pool"], ["Wi-Fi password", "wifi"]]
+    }
+  },
+  {
+    "id": "survey-wakes-you-at-night",
+    "text": "Name a sound that might wake you up in the middle of the night.",
+    "difficulty": "hard",
+    "answers": [
+      ["Dog barking", "barking", "dog"],
+      ["Baby crying", "crying", "baby", "child crying"],
+      ["Thunder", "storm", "thunderstorm"],
+      ["Alarm", "alarm clock", "car alarm", "smoke alarm"],
+      ["Phone", "phone ringing", "text", "notification", "phone call"],
+      ["Snoring", "partner snoring"],
+      ["Siren", "ambulance", "police"],
+      ["Cat", "cats fighting", "meowing"],
+      ["Door slamming", "door", "door bang", "knock", "knocking"]
+    ],
+    "offBoard": {
+      "kite": [["Rain", "heavy rain", "hail"], ["Wind"], ["Neighbours", "loud neighbours", "neighbors", "party"], ["Footsteps", "someone walking"], ["Toilet flushing", "flush"], ["Car", "traffic", "motorbike"], ["Glass breaking", "smash"], ["Mosquito", "buzzing", "fly"], ["Birds", "rooster", "birds singing"], ["Screaming", "yelling", "shouting"]],
+      "treetop": [["Creaking", "house creaking", "floorboards"], ["Dripping tap", "drip", "leaky tap"], ["Fireworks"], ["Garbage truck", "bin lorry"], ["Train"], ["Plane", "helicopter"], ["Fridge", "fridge humming"], ["Doorbell"], ["Owl", "hooting"], ["Mice", "scratching", "rats"]],
+      "grounded": [["Pipes", "water pipes", "banging pipes"], ["Something falling", "crash"], ["Ice maker"], ["Talking in sleep", "sleep talking"], ["Coughing"], ["Possum", "fox", "raccoon"], ["Frogs", "crickets"], ["Washing machine"], ["Kettle"], ["Microwave beep", "beeping"], ["Low battery chirp", "smoke detector chirp"], ["Bed creaking"], ["Teeth grinding"], ["TV"], ["Music"], ["Church bells"], ["Earthquake"], ["Gunshot"], ["Water heater"], ["Clock ticking"], ["Sneezing"], ["Child calling out", "kid calling"]]
+    }
+  },
+  {
+    "id": "survey-dog-reason-lean",
+    "text": "What might a dog want when it leans against someone's legs?",
+    "difficulty": "easy",
+    "answers": [
+      ["Attention", "pets", "petting", "pat", "scratch"],
+      ["Affection", "love", "cuddle", "hug"],
+      ["Food", "treat", "dinner", "snack"],
+      ["Walk", "to go outside", "go out", "outside"],
+      ["Comfort", "reassurance", "feels scared", "scared", "anxious"],
+      ["Play", "playtime", "toy", "fetch"],
+      ["Protection", "protecting you", "guarding"],
+      ["Company", "to be close", "closeness"],
+      ["Warmth", "warm", "cold"]
+    ],
+    "offBoard": {
+      "kite": [["Belly rub", "tummy rub"], ["Toilet", "to pee", "bathroom"], ["Sleep", "tired", "rest"], ["Water", "a drink"], ["To be picked up", "picked up", "lift"], ["Lap", "sit on lap"], ["Ear scratch"], ["Calm", "safety"], ["Dominance", "claiming you"], ["Bed", "up on the couch"]],
+      "treetop": [["Support", "lean on"], ["Pain", "hurt", "sick"], ["Car ride"], ["Your seat", "your spot"], ["Owner", "their owner"], ["Brushing", "grooming"], ["Itch", "scratch an itch"], ["Bored", "boredom"], ["Jealous", "jealousy"], ["Ball"]],
+      "grounded": [["Balance", "falling over"], ["Thunder fear", "storm"], ["Smell you", "your scent"], ["Old age"], ["Medicine"], ["Bone"], ["Leash", "lead"], ["Door opened"], ["Shade"], ["Another dog"], ["Kiss", "licks"], ["Bath"], ["Approval"], ["Forgiveness", "sorry"], ["Your food", "your dinner"], ["Herding", "herd you"], ["Tired legs"], ["Sympathy"], ["Massage"], ["Vet"]]
+    }
+  },
+  {
+    "id": "survey-in-backyard-at-dusk",
+    "text": "Name something you might spot in a garden at dusk that was hard to see earlier.",
+    "difficulty": "hard",
+    "answers": [
+      ["Bats", "bat"],
+      ["Fireflies", "glow worms", "lightning bugs"],
+      ["Moths", "moth"],
+      ["Stars", "star", "first star"],
+      ["Moon", "the moon"],
+      ["Possum", "possums", "opossum"],
+      ["Fox", "foxes"],
+      ["Hedgehog", "hedgehogs"],
+      ["Frogs", "frog", "toad"]
+    ],
+    "offBoard": {
+      "kite": [["Owl", "owls"], ["Slugs", "snails"], ["Mosquitoes", "mozzies", "gnats", "midges"], ["Garden lights", "solar lights", "outdoor lights", "fairy lights"], ["Spiderweb", "web", "cobweb", "spider"], ["Raccoon", "raccoons"], ["Cat", "cats"], ["Mice", "mouse", "rat", "rats"], ["Deer"], ["Planet", "venus", "evening star"]],
+      "treetop": [["Shadows"], ["Satellite"], ["Rabbit", "bunny"], ["Badger"], ["Skunk"], ["Bugs", "insects", "beetles"], ["Sunset", "pink sky"], ["Moonflower", "night flowers", "evening primrose"], ["Glowing eyes", "eyes"], ["Neighbour's lights", "house lights"]],
+      "grounded": [["Crickets"], ["Lizard", "gecko"], ["Earthworms", "worms"], ["Centipede"], ["Cockroach"], ["Plane lights"], ["Shooting star"], ["Kangaroo", "wallaby"], ["Bandicoot"], ["Armadillo"], ["Coyote"], ["Bird roosting", "roosting birds"], ["Moonlight"], ["Torch light", "flashlight"], ["Barbecue smoke"], ["Lightning"], ["Dew"], ["Mist", "fog"], ["Bonfire"], ["Mushrooms"]]
+    }
+  },
+  {
+    "id": "survey-quiet-at-library",
+    "text": "What might make someone break the silence at a library?",
+    "difficulty": "medium",
+    "answers": [
+      ["Phone ringing", "phone", "ringtone", "phone call"],
+      ["Sneeze", "sneezing"],
+      ["Cough", "coughing"],
+      ["Laughing", "laugh", "giggling"],
+      ["Dropping a book", "dropped book", "book falling", "dropping something"],
+      ["Child crying", "kid crying", "baby crying", "noisy kids"],
+      ["Talking", "chatting", "conversation", "friend"],
+      ["Hiccups", "hiccup"],
+      ["Chair scraping", "chair", "squeaky chair"]
+    ],
+    "offBoard": {
+      "kite": [["Stomach rumbling", "tummy rumbling", "hungry"], ["Asking a question", "question", "asking for help"], ["Door slamming", "door"], ["Fire alarm", "alarm"], ["Yawning", "yawn"], ["Tripping", "falling over"], ["Whispering", "whisper"], ["Headphones too loud", "music", "loud music"], ["Burp", "burping"], ["Snoring", "falling asleep"]],
+      "treetop": [["Shouting", "yelling", "scream"], ["Eating", "crunching", "chips packet"], ["Bag zip", "zipper", "rustling"], ["Seeing a friend", "bumping into a friend"], ["Funny book", "something funny"], ["Spider", "bug", "mouse"], ["Paper cut", "ouch"], ["Typing", "loud keyboard"], ["Printer"], ["Fart", "farting"]],
+      "grounded": [["Book alarm", "security gate"], ["Announcement", "closing time"], ["Hiccuping baby"], ["Pen clicking"], ["Tapping foot"], ["Sighing", "sigh"], ["Stapler"], ["Book trolley", "trolley squeak"], ["Kid's storytime", "story time"], ["Clearing throat"], ["Knuckle cracking"], ["Spilling a drink", "spill"], ["Bird flying in"], ["Wrong answer outburst"], ["Overdue fine argument", "late fee"], ["Squeaky shoes"], ["Umbrella opening"], ["Eureka moment"], ["Singing"], ["Proposal"]]
+    }
+  },
+  {
+    "id": "survey-fridge-magnet-display",
+    "text": "What might a fridge magnet hold up?",
+    "difficulty": "medium",
+    "answers": [
+      ["Photo", "picture", "photograph", "family photo"],
+      ["Child's drawing", "drawing", "kids art", "artwork", "painting"],
+      ["Shopping list", "grocery list", "list"],
+      ["Note", "reminder", "reminder note", "sticky note", "post-it"],
+      ["Calendar", "schedule", "planner"],
+      ["Takeaway menu", "takeout menu", "menu"],
+      ["Bill", "bills", "invoice"],
+      ["Invitation", "party invite", "wedding invitation", "save the date"],
+      ["School notice", "school letter", "school newsletter", "permission slip"]
+    ],
+    "offBoard": {
+      "kite": [["Recipe"], ["Postcard"], ["Appointment card", "appointment reminder", "dentist appointment"], ["Certificate", "award", "report card"], ["Phone numbers", "emergency numbers", "contact list"], ["Chore chart", "chores", "roster"], ["Coupon", "voucher"], ["Card", "birthday card", "greeting card"], ["Ticket", "tickets", "concert ticket"], ["Ultrasound", "baby scan", "sonogram"]],
+      "treetop": [["To-do list"], ["Meal plan"], ["Receipt"], ["Magnet poem", "word magnets"], ["Letter"], ["Business card"], ["Sports fixture", "game schedule", "timetable"], ["Bin day schedule", "rubbish collection calendar", "trash schedule"], ["Quote", "motivational quote"], ["Keys", "key"]],
+      "grounded": [["Bottle opener"], ["Pen"], ["Notepad"], ["Diet plan"], ["Bus timetable"], ["Wi-Fi password", "wifi password"], ["Vaccination record"], ["Newspaper clipping", "article"], ["Thank-you note"], ["Sticker"], ["Pet photo"], ["Ruler"], ["Map"], ["Comic strip", "cartoon"], ["Fortune cookie message"], ["Tea towel"], ["Prayer"], ["Library due date slip"], ["Warranty"], ["Wedding photo"]]
+    }
+  },
+  {
+    "id": "survey-before-bed-unplug",
+    "text": "What plugged-in thing might someone turn off before bed?",
+    "difficulty": "medium",
+    "answers": [
+      ["TV", "television", "telly"],
+      ["Lamp", "light", "lights", "bedside lamp"],
+      ["Heater", "space heater", "electric blanket"],
+      ["Computer", "laptop", "pc"],
+      ["Fan", "ceiling fan"],
+      ["Game console", "console", "playstation", "xbox"],
+      ["Phone charger", "charger", "phone"],
+      ["Air conditioner", "air con", "aircon", "ac"],
+      ["Kettle", "toaster", "coffee machine"]
+    ],
+    "offBoard": {
+      "kite": [["Radio", "stereo", "speaker"], ["Router", "wifi", "modem"], ["Hair straightener", "straightener", "curling iron", "hair dryer"], ["Microwave"], ["Iron"], ["Oven", "stove", "cooker"], ["Fairy lights", "christmas lights", "string lights"], ["Dishwasher"], ["Washing machine", "dryer"], ["Monitor", "screen"]],
+      "treetop": [["Tablet", "ipad"], ["Electric toothbrush"], ["Night light"], ["Dehumidifier", "humidifier"], ["Aquarium light", "fish tank"], ["Printer"], ["Power board", "power strip"], ["Diffuser", "oil diffuser"], ["Sound system", "subwoofer"], ["Clock radio"]],
+      "grounded": [["Hot tub", "spa"], ["Pool pump"], ["Projector"], ["Sewing machine"], ["Electric fireplace"], ["Lava lamp"], ["Salt lamp"], ["Massage chair"], ["Kiln"], ["Treadmill"], ["Slow cooker", "crockpot"], ["Air purifier"], ["Water heater", "hot water system"], ["Smart speaker"], ["Baby monitor"], ["Garage door"], ["Doorbell camera"], ["Electric car charger", "car charger"], ["Sandwich press"], ["Neon sign"]]
+    }
+  },
+  {
+    "id": "survey-doorbell-unexpected",
+    "text": "Name a reason the doorbell might ring when nobody was expected.",
+    "difficulty": "easy",
+    "answers": [
+      ["Delivery", "parcel", "package", "courier", "postman", "mail"],
+      ["Neighbour", "neighbor"],
+      ["Salesperson", "sales rep", "door-to-door sales", "salesman"],
+      ["Prank", "ding dong ditch", "knock and run", "kids playing a prank"],
+      ["Friend", "visitor", "surprise visit", "family"],
+      ["Religious visitors", "missionaries", "jehovah's witnesses", "preachers"],
+      ["Charity collector", "fundraiser", "donations"],
+      ["Police", "cops"],
+      ["Wrong address", "wrong house"]
+    ],
+    "offBoard": {
+      "kite": [["Lost pet", "returning a pet", "found your dog"], ["Political canvasser", "election campaigning", "survey"], ["Meter reader", "utility worker"], ["Kids selling", "girl scouts", "school fundraiser"], ["Trick or treaters", "halloween"], ["Carollers", "carol singers"], ["Food delivery", "pizza"], ["Directions", "lost stranger", "asking directions"], ["Emergency", "accident"], ["Broken doorbell", "doorbell fault", "faulty doorbell"]],
+      "treetop": [["Lost ball", "ball over the fence"], ["Tradesperson", "plumber", "workman"], ["Scammer", "con artist"], ["Landlord"], ["Mistaken delivery", "neighbour's parcel"], ["Complaint", "noise complaint"], ["Wind", "cat"], ["Surprise party"], ["Flowers"], ["Roommate locked out", "locked out"]],
+      "grounded": [["Ghost"], ["Burglar checking"], ["Census taker"], ["Process server", "summons"], ["Bailiff", "debt collector"], ["Old classmate"], ["Long-lost relative"], ["Ice cream man"], ["Firefighters"], ["Talent scout"], ["Insurance agent"], ["Moving van"], ["Kid's friend"], ["Ex-partner", "ex"], ["Reporter", "journalist"], ["Lottery win"], ["Bird pecking"], ["Electrical fault"], ["Fire", "smoke"], ["Inspector", "council inspector"]]
+    }
+  },
+  {
+    "id": "survey-floor-cleaner-misses",
+    "text": "What tends to stay behind after a quick sweep of the floor?",
+    "difficulty": "medium",
+    "answers": [
+      ["Dust", "dust bunnies", "fine dust"],
+      ["Hair", "pet hair", "dog hair", "fur", "cat hair"],
+      ["Crumbs", "food crumbs", "breadcrumbs"],
+      ["Dirt", "grime", "mud"],
+      ["Sand", "grains of sand", "grit"],
+      ["Sticky spill", "spill", "sticky spot", "stain"],
+      ["Line of dust", "dustpan line", "last line"],
+      ["Lint", "fluff", "threads"],
+      ["Corners", "dirt in corners", "under furniture", "under the couch"]
+    ],
+    "offBoard": {
+      "kite": [["Glitter"], ["Pebbles", "stones", "small rocks"], ["Rice", "grains of rice"], ["Paper scraps", "bits of paper"], ["Cobwebs"], ["Leaves", "leaf"], ["Sugar", "salt"], ["Toys", "lego", "lego pieces"], ["Footprints", "shoe marks", "scuff marks"], ["Grass", "grass clippings"]],
+      "treetop": [["Cereal", "cheerios"], ["Seeds", "bird seed"], ["Pet food", "kibble", "dog food"], ["Nail clippings"], ["Coins"], ["Hair ties", "bobby pins"], ["Wood shavings", "sawdust"], ["Ash"], ["Soil", "potting mix"], ["Peas", "frozen peas"]],
+      "grounded": [["Dead bugs", "insects"], ["Glass shards", "broken glass"], ["Sequins"], ["Confetti"], ["Popcorn"], ["Kitty litter", "cat litter"], ["Feathers"], ["Eggshell"], ["Pine needles"], ["Beads"], ["Pencil shavings"], ["Staples"], ["Buttons"], ["Earring backs"], ["Flour"], ["Coffee grounds"], ["Toenail"], ["Sesame seeds"], ["Tape"], ["Grease"]]
+    }
+  },
+  {
+    "id": "survey-food-pack-open",
+    "text": "Name a food package people might struggle to open with their hands.",
+    "difficulty": "easy",
+    "answers": [
+      ["Jar", "jar lid", "pickle jar", "jam jar"],
+      ["Chip packet", "chips bag", "crisp packet", "bag of chips", "crisps"],
+      ["Can", "tin", "tin can"],
+      ["Plastic clamshell", "blister pack", "plastic packaging", "clamshell"],
+      ["Bottle", "bottle cap", "bottle lid", "soft drink bottle"],
+      ["Vacuum-sealed pack", "vacuum packed meat", "sealed bag", "meat packet"],
+      ["Cereal bag", "cereal box", "cereal"],
+      ["Milk carton", "carton", "juice carton"],
+      ["Cheese packet", "cheese", "sliced cheese"]
+    ],
+    "offBoard": {
+      "kite": [["Ketchup sachet", "sauce sachet", "condiment packet"], ["Biscuit packet", "cookie packet", "biscuits"], ["Lolly wrapper", "candy wrapper", "sweet wrapper"], ["Yoghurt lid", "yogurt lid", "yoghurt"], ["Coconut"], ["Wine bottle", "cork"], ["Sardine tin", "tuna can", "ring pull"], ["Rice bag", "flour bag", "sugar bag"], ["Frozen vegetables bag", "frozen peas"], ["Noodle packet", "instant noodles"]],
+      "treetop": [["Butter tub", "margarine"], ["Protein bar", "muesli bar", "granola bar"], ["Pistachios", "nuts"], ["Child-proof cap", "childproof lid"], ["Ham packet", "deli meat"], ["Sausage packet", "hot dogs"], ["Chocolate bar", "chocolate"], ["Shrink wrap", "cling wrap"], ["Lobster", "crab"], ["Oysters"]],
+      "grounded": [["Pomegranate"], ["Pineapple"], ["Pasta sauce jar"], ["Pringles tube", "chip tube"], ["Egg carton"], ["Spice jar seal", "foil seal"], ["Ice cream tub"], ["Baby food jar"], ["Honey bottle"], ["Coffee bag", "coffee pouch"], ["Tea box", "cellophane"], ["Juice box"], ["Microwave meal film"], ["Bread tag", "bread clip"], ["Cake box"], ["Vitamin bottle"], ["Sushi container"], ["Mint tin"], ["Soup pouch"], ["Champagne", "champagne cork"]]
+    }
+  },
+  {
+    "id": "survey-waiting-for-kettle",
+    "text": "Name something people do while waiting for the kettle to boil.",
+    "difficulty": "hard",
+    "answers": [
+      ["Check phone", "phone", "scroll", "social media", "look at phone"],
+      ["Get a mug", "get a cup", "mug", "cup"],
+      ["Wash dishes", "dishes", "washing up"],
+      ["Make toast", "toast", "breakfast", "snack"],
+      ["Wipe the bench", "tidy up", "clean the kitchen", "clean", "wipe counter"],
+      ["Get the milk", "milk", "milk and sugar", "sugar"],
+      ["Tea bag", "get a tea bag", "coffee", "prepare the coffee"],
+      ["Stare at it", "watch it", "wait", "stand there"],
+      ["Empty the dishwasher", "unload dishwasher", "put dishes away"]
+    ],
+    "offBoard": {
+      "kite": [["Look out the window", "daydream", "stare out the window"], ["Feed the pet", "feed the cat", "feed the dog"], ["Read", "read the news", "newspaper"], ["Chat", "talk", "talk to someone"], ["Check emails", "emails"], ["Stretch", "exercise", "squats"], ["Open the fridge", "look in the fridge"], ["Go to the toilet", "bathroom"], ["Brush teeth"], ["Make lunch", "pack lunch", "sandwich"]],
+      "treetop": [["Hum", "sing", "whistle"], ["Dance"], ["Put rubbish out", "take out the bin", "bins"], ["Water the plants", "plants"], ["Fold laundry", "laundry"], ["Text someone", "message"], ["Make the bed"], ["Get dressed"], ["Check the time", "look at the clock"], ["Listen to radio", "music", "podcast"]],
+      "grounded": [["Do a crossword", "puzzle", "wordle"], ["Meditate", "breathe"], ["Push-ups"], ["Juggle"], ["Plan the day", "write a list"], ["Pour cereal"], ["Take vitamins", "medication", "pills"], ["Eat a biscuit", "cookie"], ["Sweep"], ["Put on makeup"], ["Count down"], ["Wake the kids"], ["Open the curtains", "blinds"], ["Wipe the kettle"], ["Sort the mail"], ["Check the weather"], ["Iron a shirt"], ["Clip nails"], ["Shave"], ["Feed the fish"], ["Lean on the bench"]]
+    }
+  },
+  {
+    "id": "survey-fancy-napkin-fold",
+    "text": "What shape might a restaurant fold a cloth napkin into?",
+    "difficulty": "medium",
+    "answers": [
+      ["Swan", "bird"],
+      ["Fan"],
+      ["Triangle"],
+      ["Flower", "rose", "lily", "lotus"],
+      ["Square", "rectangle"],
+      ["Crown", "bishop's hat", "hat", "mitre"],
+      ["Pocket", "cutlery pocket", "envelope"],
+      ["Roll", "cylinder", "napkin ring roll"],
+      ["Heart"]
+    ],
+    "offBoard": {
+      "kite": [["Pyramid", "tent"], ["Bow", "bow tie"], ["Boat", "sailboat"], ["Star"], ["Cone"], ["Candle"], ["Tuxedo", "shirt"], ["Diamond"], ["Bunny", "rabbit"], ["Pleats", "accordion"]],
+      "treetop": [["Butterfly"], ["Tower", "pillar"], ["Peacock"], ["Christmas tree", "tree"], ["Shell", "seashell"], ["Wave"], ["Origami"], ["Knot"], ["Circle"], ["Spiral"]],
+      "grounded": [["Elephant"], ["Penguin"], ["Turkey"], ["Dove"], ["Pineapple"], ["Leaf"], ["Shoe", "slipper"], ["Ice cream cone"], ["Lantern"], ["Bag"], ["Arrow"], ["Bird of paradise"], ["Dragon"], ["Fish"], ["Owl"], ["Mouse"], ["Cross"], ["Hexagon"], ["Tulip"], ["Bunny ears"]]
+    }
+  },
+  {
+    "id": "survey-little-gift-for-worker",
+    "text": "What small gift might you bring someone who helped you move?",
+    "difficulty": "very hard",
+    "answers": [
+      ["Beer", "six pack", "case of beer", "beers"],
+      ["Wine", "bottle of wine", "champagne"],
+      ["Pizza", "dinner", "lunch", "food"],
+      ["Chocolate", "chocolates", "box of chocolates"],
+      ["Gift card", "voucher", "gift voucher"],
+      ["Thank-you card", "card", "thank you note"],
+      ["Flowers", "bouquet"],
+      ["Cookies", "biscuits", "homemade cookies", "baked goods", "cake"],
+      ["Money", "cash"]
+    ],
+    "offBoard": {
+      "kite": [["Coffee", "cup of coffee", "coffee beans"], ["Plant", "pot plant", "succulent"], ["Candle"], ["Alcohol", "spirits", "whiskey", "bottle"], ["Drinks", "soft drinks", "cold drink"], ["Takeaway", "takeout"], ["Snacks", "lollies", "sweets"], ["Muffins", "brownies", "cupcakes"], ["Fruit basket", "hamper"], ["Massage voucher", "massage"]],
+      "treetop": [["Leftover furniture", "something from the move", "item you no longer need"], ["Tea"], ["Movie tickets"], ["Mug"], ["Back rub"], ["Bath salts", "bath bomb"], ["Hand cream", "lotion"], ["Favour returned", "return the favour", "help them move"], ["Dinner invite", "housewarming invite"], ["Ice cream"]],
+      "grounded": [["Book"], ["Socks"], ["Keychain"], ["Spare key"], ["Photo frame"], ["Painkillers", "deep heat"], ["Gym pass"], ["Kombucha"], ["Cheese board", "cheese"], ["Barbecue"], ["Hug"], ["Tool", "screwdriver"], ["Lottery ticket", "scratchie"], ["Doughnuts", "donuts"], ["Jam", "homemade jam"], ["Sports drink", "gatorade"], ["Fuel money", "petrol money"], ["Bubble wrap"], ["Packing boxes"], ["Coffee mug"]]
+    }
+  },
+  {
+    "id": "survey-neighbour-yard-noise",
+    "text": "What might you hear a neighbour using in their yard on a Saturday morning?",
+    "difficulty": "very easy",
+    "answers": [
+      ["Lawnmower", "mower", "lawn mower", "ride-on mower"],
+      ["Leaf blower", "blower"],
+      ["Whipper snipper", "weed whacker", "strimmer", "trimmer", "weed eater", "line trimmer"],
+      ["Hedge trimmer", "hedge cutter"],
+      ["Chainsaw"],
+      ["Drill", "power drill"],
+      ["Pressure washer", "power washer", "gurney"],
+      ["Hammer", "hammering"],
+      ["Speaker", "music", "radio", "stereo"]
+    ],
+    "offBoard": {
+      "kite": [["Saw", "circular saw", "power saw"], ["Hose", "garden hose", "sprinkler"], ["Wood chipper", "mulcher"], ["Barbecue", "bbq", "grill"], ["Rake"], ["Wheelbarrow"], ["Vacuum", "shop vac"], ["Angle grinder", "grinder"], ["Concrete mixer", "cement mixer"], ["Generator"]],
+      "treetop": [["Shovel", "spade"], ["Nail gun"], ["Sander"], ["Jackhammer"], ["Air compressor", "compressor"], ["Pool cleaner", "pool pump"], ["Car engine", "motorbike"], ["Broom"], ["Pool", "swimming pool"], ["Trampoline"]],
+      "grounded": [["Rototiller", "tiller"], ["Edger"], ["Axe"], ["Snow blower"], ["Bouncy castle pump"], ["Microphone", "karaoke"], ["Drum kit", "drums"], ["Guitar"], ["Basketball"], ["Fire pit"], ["Chickens"], ["Wind chimes"], ["Ladder"], ["Paint sprayer"], ["Pickaxe"], ["Leaf vacuum"], ["Garage door"], ["Golf club"], ["Telescope"], ["Bubble machine"]]
+    }
+  },
+  {
+    "id": "survey-bottom-of-school-bag",
+    "text": "What might a student find at the bottom of a school bag?",
+    "difficulty": "hard",
+    "answers": [
+      ["Crumbs", "crushed snack", "old snack", "food"],
+      ["Pen", "pens", "pencil", "loose pen"],
+      ["Crumpled paper", "paper", "worksheet", "homework", "old notes"],
+      ["Old fruit", "banana", "apple", "rotten fruit", "apple core"],
+      ["Wrappers", "lolly wrappers", "candy wrappers", "rubbish"],
+      ["Coins", "change", "money"],
+      ["Eraser", "rubber"],
+      ["Lunch", "sandwich", "lunch box", "old lunch"],
+      ["Note", "letter", "school notice", "permission slip"]
+    ],
+    "offBoard": {
+      "kite": [["Socks", "gym socks", "sweaty socks", "pe kit"], ["Gum", "chewing gum"], ["Pencil shavings", "shavings"], ["Hair tie", "hair band", "scrunchie"], ["Water bottle", "drink bottle"], ["Keys", "key"], ["Sweets", "lollies", "candy"], ["Ruler", "broken ruler"], ["Tissues", "used tissue"], ["Mould", "mold"]],
+      "treetop": [["Sharpener"], ["Calculator"], ["Chips", "crisps"], ["Lip balm", "chapstick"], ["Bus pass", "bus card"], ["Headphones", "earbuds"], ["Library book", "book"], ["Toy"], ["Spilled drink", "leaked water"], ["Stickers"]],
+      "grounded": [["Glue stick"], ["Marble"], ["Rock", "pebble"], ["Phone charger"], ["Sand"], ["Leaves"], ["Bandaid", "plaster"], ["Hand sanitiser", "hand sanitizer"], ["Mouthguard"], ["Trading cards"], ["Spoon", "fork"], ["Old exam"], ["Glitter"], ["Bobby pin"], ["Earring"], ["Deodorant"], ["Bug", "spider"], ["Dirt"], ["Yoghurt", "yogurt"], ["Love letter"]]
+    }
+  },
+  {
+    "id": "survey-unlikely-airport-spot",
+    "text": "Where might someone try to find a quiet corner at a busy airport?",
+    "difficulty": "hard",
+    "answers": [
+      ["Lounge", "airport lounge", "vip lounge", "business lounge"],
+      ["Empty gate", "unused gate", "gate", "far gate"],
+      ["Bathroom", "toilet", "restroom", "loo"],
+      ["Cafe", "coffee shop", "restaurant"],
+      ["Prayer room", "chapel", "multi-faith room"],
+      ["Bar", "pub"],
+      ["Window", "by the window", "window seat"],
+      ["End of the terminal", "far end", "corner", "end of a corridor"],
+      ["Bookshop", "newsagent", "book store"]
+    ],
+    "offBoard": {
+      "kite": [["Sleeping pods", "nap pod", "rest area"], ["Quiet zone", "quiet room"], ["Hotel", "airport hotel"], ["Stairwell", "stairs"], ["Smoking area", "outside"], ["Library", "reading room"], ["Baby room", "parents room", "nursing room"], ["Car park", "parking lot"], ["Food court"], ["Shops", "duty free"]],
+      "treetop": [["Spa", "massage chair"], ["Gym"], ["Observation deck", "viewing deck"], ["Chapel garden", "garden", "outdoor terrace"], ["Arrivals hall", "arrivals"], ["Baggage claim"], ["Business centre", "work area"], ["Charging station"], ["Under the stairs"], ["Plane", "on the plane"]],
+      "grounded": [["Medical room", "first aid"], ["Lost and found"], ["Information desk"], ["Art exhibit", "museum"], ["Yoga room"], ["Kids play area"], ["Pet relief area"], ["Shower room"], ["Cinema"], ["Train station"], ["Check-in counter"], ["Behind a pillar"], ["Escalator"], ["Taxi rank"], ["Security line"], ["Departure board"], ["Currency exchange"], ["Chemist", "pharmacy"], ["Moving walkway", "travelator"], ["Rooftop"]]
+    }
+  },
+  {
+    "id": "survey-colour-birthday-theme",
+    "text": "Name a colour commonly used to decorate a birthday party.",
+    "difficulty": "medium",
+    "answers": [
+      ["Pink", "hot pink", "baby pink"],
+      ["Blue", "light blue", "baby blue", "navy"],
+      ["Gold"],
+      ["Red"],
+      ["Purple", "lilac", "lavender", "violet"],
+      ["Silver"],
+      ["Yellow"],
+      ["Rainbow", "all the colours", "multicoloured"],
+      ["Green", "mint"]
+    ],
+    "offBoard": {
+      "kite": [["White"], ["Black"], ["Orange"], ["Rose gold"], ["Teal", "turquoise", "aqua"], ["Pastel", "pastels"], ["Neon"], ["Black and gold"], ["Pink and gold"], ["Blue and silver"]],
+      "treetop": [["Cream", "ivory"], ["Peach", "coral"], ["Magenta", "fuchsia"], ["Sky blue"], ["Lime"], ["Glitter", "sparkly"], ["Metallic"], ["Champagne"], ["Maroon", "burgundy"], ["Emerald"]],
+      "grounded": [["Brown"], ["Grey", "gray"], ["Beige"], ["Bronze"], ["Copper"], ["Holographic"], ["Iridescent"], ["Tie-dye"], ["Sage"], ["Mustard"], ["Plum"], ["Cyan"], ["Olive"], ["Tan"], ["Indigo"], ["Scarlet"], ["Salmon"], ["Charcoal"], ["Blush"], ["Pearl"]]
+    }
+  },
+  {
+    "id": "survey-waiting-room-free",
+    "text": "What might someone find to keep them occupied in a waiting room?",
+    "difficulty": "easy",
+    "answers": [
+      ["Magazines", "magazine", "old magazines"],
+      ["TV", "television", "telly"],
+      ["Books", "book", "newspaper"],
+      ["Toys", "toy box", "children's toys", "kids toys"],
+      ["Brochures", "leaflets", "pamphlets", "posters"],
+      ["Puzzle", "jigsaw", "crossword", "puzzle book"],
+      ["Fish tank", "aquarium", "fish"],
+      ["People watching", "other people", "watch people"],
+      ["Wi-Fi", "wifi", "free wifi"]
+    ],
+    "offBoard": {
+      "kite": [["Water cooler", "water", "drinks"], ["Colouring", "coloring book", "crayons"], ["Artwork", "paintings", "pictures on the wall"], ["Radio", "music"], ["Lollies", "candy jar", "mints"], ["Coffee machine", "tea", "coffee"], ["Clock", "staring at the clock"], ["Forms", "paperwork", "clipboard"], ["Bead maze", "abacus"], ["Notice board", "bulletin board"]],
+      "treetop": [["Charging station", "phone charger"], ["Tablet", "ipad"], ["Plants"], ["Vending machine", "snacks"], ["Games", "board games", "cards"], ["Chat", "talking to someone"], ["Window", "view"], ["Screen", "number display", "queue screen"], ["Pen", "doodling"], ["Stress ball"]],
+      "grounded": [["Rubik's cube"], ["Chalkboard"], ["Video game console", "game console"], ["Bookshelf"], ["Leaflet rack"], ["Free samples"], ["Lego"], ["Blood pressure machine"], ["Scales"], ["Map"], ["Hand sanitiser"], ["Massage chair"], ["Tissues"], ["Model skeleton"], ["Eye chart"], ["Dog"], ["Clipboard survey"], ["Suggestion box"], ["Calendar"], ["Fireplace"]]
+    }
+  },
+  {
+    "id": "survey-bench-sun-cause",
+    "text": "Give a reason a person might pick a shaded bench over a sunny one.",
+    "difficulty": "medium",
+    "answers": [
+      ["Too hot", "heat", "it's hot", "hot weather", "keep cool", "stay cool"],
+      ["Avoid sunburn", "sunburn", "burn"],
+      ["Bench is hot", "hot seat", "sunny bench burns", "cooler seat"],
+      ["Sun in their eyes", "glare", "bright sun", "squinting"],
+      ["Read the phone screen", "see the screen", "screen glare", "phone"],
+      ["Skin cancer", "uv", "sun damage", "health"],
+      ["Reading", "read a book", "read"],
+      ["Comfort", "more comfortable", "relax"],
+      ["No sunscreen", "forgot sunscreen", "no hat"]
+    ],
+    "offBoard": {
+      "kite": [["Fair skin", "pale skin", "sensitive skin"], ["Sweating", "sweaty"], ["Keep food cool", "eating lunch", "ice cream melting"], ["Keep drink cold", "cold drink"], ["Dog", "keep pet cool"], ["Baby", "keep the baby cool", "pram"], ["Dehydration", "heatstroke"], ["Nap", "sleep"], ["Medication", "sun sensitivity"], ["Wearing dark clothes", "black clothes"]],
+      "treetop": [["Prefer shade", "like the shade"], ["Privacy", "away from crowds"], ["Better view"], ["Nature", "under a tree"], ["Wind", "breeze"], ["Laptop work", "working"], ["Avoid tan lines", "tan"], ["Makeup melting", "makeup"], ["Headache", "migraine"], ["Elderly", "old age"]],
+      "grounded": [["Bird droppings on sunny one"], ["Wet paint"], ["Cleaner bench"], ["Closer to the path"], ["Meeting someone there"], ["Hiding", "hide"], ["Albino"], ["Sketching", "drawing"], ["Chocolate melting"], ["Photography", "better light"], ["Vampire"], ["Rain coming", "shelter"], ["Allergies"], ["Wasps", "bees"], ["Freckles"], ["Hangover"], ["Habit"], ["Shy"], ["Pregnant"], ["Recent tattoo", "new tattoo"]]
+    }
+  },
+  {
+    "id": "survey-unshakable-tourist-photo",
+    "text": "What might appear in almost every picture from a camping trip?",
+    "difficulty": "medium",
+    "answers": [
+      ["Tent", "tents"],
+      ["Trees", "tree", "forest", "woods", "bush"],
+      ["Campfire", "fire", "bonfire", "fire pit"],
+      ["Friends", "family", "people", "kids"],
+      ["Mountains", "hills", "mountain"],
+      ["Lake", "river", "water", "stream"],
+      ["Sky", "sunset", "stars", "clouds"],
+      ["Dirt", "mud"],
+      ["Camping chairs", "chairs", "camp chair"]
+    ],
+    "offBoard": {
+      "kite": [["Car", "van", "campervan", "caravan", "rv"], ["Dog", "pet"], ["Marshmallows", "smores"], ["Food", "camp food", "sausages"], ["Backpack", "bags", "rucksack"], ["Beer", "drinks"], ["Sleeping bag"], ["Selfie", "me", "my face"], ["Grass"], ["Bugs", "mosquitoes", "flies"]],
+      "treetop": [["Boots", "hiking boots"], ["Esky", "cooler", "chilly bin"], ["Lantern", "torch", "flashlight"], ["Hammock"], ["Kayak", "canoe", "boat"], ["Hat", "beanie"], ["Rocks", "boulders"], ["Mugs", "coffee", "billy"], ["Map"], ["Wildlife", "animals", "deer"]],
+      "grounded": [["Smoke"], ["Pots and pans", "camp stove"], ["Firewood", "logs"], ["Rain", "puddles"], ["Snow"], ["Tarp"], ["Fishing rod", "fish"], ["Guitar"], ["Thumbs up"], ["Washing line"], ["Wet socks"], ["Sunglasses"], ["Picnic table"], ["Beach"], ["Waterfall"], ["Bear"], ["Toilet block"], ["Bike", "bicycle"], ["Ukulele"], ["Moon"]]
+    }
+  },
+  {
+    "id": "survey-spare-bag-on-bus",
+    "text": "Name something a commuter might tuck into a bag in case the ride home is delayed.",
+    "difficulty": "hard",
+    "answers": [
+      ["Snack", "food", "muesli bar", "granola bar", "chips"],
+      ["Phone charger", "charger", "power bank", "portable charger"],
+      ["Water", "water bottle", "drink"],
+      ["Book", "novel", "kindle", "e-reader"],
+      ["Headphones", "earbuds", "earphones", "airpods"],
+      ["Umbrella"],
+      ["Jacket", "warm layer", "jumper", "sweater", "hoodie", "cardigan"],
+      ["Money", "cash", "coins"],
+      ["Magazine", "newspaper", "puzzle book", "crossword"]
+    ],
+    "offBoard": {
+      "kite": [["Medication", "pills", "medicine", "painkillers"], ["Chocolate", "lollies", "sweets", "candy"], ["Phone", "mobile"], ["Tablet", "ipad", "laptop"], ["Raincoat", "poncho"], ["Scarf", "gloves", "beanie"], ["Fruit", "apple", "banana"], ["Tissues"], ["Hand sanitiser", "hand sanitizer", "wipes"], ["Travel card", "bus pass", "ticket"]],
+      "treetop": [["Neck pillow", "pillow"], ["Gum", "mints"], ["Knitting", "crochet"], ["Lip balm"], ["Sunglasses"], ["Comfy shoes", "flats", "sneakers"], ["Coffee", "thermos"], ["Notebook", "journal"], ["Pen"], ["Deodorant"]],
+      "grounded": [["Sandwich"], ["Nuts"], ["Blanket"], ["Eye mask"], ["Earplugs"], ["Deck of cards", "cards"], ["Handheld game", "nintendo switch"], ["Toothbrush"], ["Spare clothes"], ["Makeup"], ["Torch"], ["Map"], ["Whistle"], ["Rubik's cube"], ["Fan", "handheld fan"], ["Sunscreen"], ["Water purifier"], ["Bike"], ["Inhaler"], ["Pet food"]]
+    }
+  },
+  {
+    "id": "survey-houseplant-speaks",
+    "text": "If a houseplant could leave you a note, what might it ask for?",
+    "difficulty": "easy",
+    "answers": [
+      ["Water", "watering", "a drink", "more water"],
+      ["Sunlight", "sun", "more sunlight", "light", "more light"],
+      ["Bigger pot", "repot me", "new pot", "repotting"],
+      ["Less water", "stop watering", "stop drowning me", "too much water"],
+      ["Fertiliser", "fertilizer", "plant food", "food", "nutrients"],
+      ["Fresh soil", "new soil", "dirt", "potting mix"],
+      ["Attention", "talk to me", "love", "notice me"],
+      ["Shade", "less sun", "out of the sun"],
+      ["Prune me", "trim me", "haircut", "remove dead leaves"]
+    ],
+    "offBoard": {
+      "kite": [["Move me", "new spot", "move me to the window"], ["Keep the cat away", "keep pets away", "stop the cat eating me"], ["Friend", "another plant", "company"], ["Music", "sing to me"], ["Warmth", "it's cold", "heat"], ["Fresh air", "open a window", "go outside"], ["Humidity", "mist me", "spray me"], ["Dust my leaves", "clean my leaves", "dusting"], ["Help", "save me", "don't let me die"], ["Holiday care", "someone to water me", "plant sitter"]],
+      "treetop": [["Stop touching me"], ["Stake", "support", "trellis"], ["Bug spray", "get rid of bugs", "pests"], ["Away from the heater", "away from the draught", "away from the draft", "air con"], ["Rotate me", "turn me"], ["Drainage", "holes in my pot"], ["Rain", "rainwater"], ["Name", "give me a name"], ["Thank you", "thanks"], ["Sorry"]],
+      "grounded": [["Freedom", "plant me outside"], ["Garden"], ["Window seat"], ["Coffee"], ["Bananas", "banana peel"], ["Eggshells"], ["Compost"], ["Grow light"], ["Pebbles", "decorative stones"], ["Bigger room"], ["Nicer pot", "prettier pot"], ["Stop overwatering", "you drowned my friend"], ["Vacation"], ["Wi-Fi"], ["Bath", "shower"], ["Ice cubes"], ["Selfie", "photo"], ["Leaf shine"], ["Quiet"], ["Revenge"]]
+    }
+  },
+  {
+    "id": "survey-bedroom-window-view",
+    "text": "What might someone see from a bedroom window in a quiet street?",
+    "difficulty": "hard",
+    "answers": [
+      ["Trees", "tree", "leaves"],
+      ["Houses", "neighbour's house", "neighbor's house", "house across the street", "neighbours"],
+      ["Cars", "parked car", "parked cars", "car"],
+      ["Street", "road", "footpath", "sidewalk", "pavement"],
+      ["Sky", "clouds", "sunrise", "sunset"],
+      ["Garden", "yard", "lawn", "grass", "front yard"],
+      ["Streetlight", "lamp post", "street lamp"],
+      ["People walking", "pedestrians", "dog walkers", "joggers", "people"],
+      ["Birds", "bird", "pigeons"]
+    ],
+    "offBoard": {
+      "kite": [["Cat", "cats", "neighbour's cat"], ["Dog", "dogs"], ["Fence"], ["Power lines", "telephone wires", "power pole"], ["Moon", "stars"], ["Bins", "rubbish bins", "wheelie bins", "trash cans"], ["Mailbox", "letterbox", "postbox"], ["Flowers"], ["Rain", "snow"], ["Kids playing", "children"]],
+      "treetop": [["Squirrel", "possum"], ["Postman", "mail carrier"], ["Bicycle", "cyclist"], ["Hedge", "bushes"], ["Rooftops", "roofs"], ["Park", "playground"], ["Delivery van", "delivery truck"], ["Mountains", "hills"], ["Church", "steeple"], ["Garbage truck"]],
+      "grounded": [["Fox"], ["Owl"], ["Ice cream van"], ["Basketball hoop"], ["Trampoline"], ["Swimming pool"], ["Washing line", "clothesline"], ["Satellite dish"], ["Chimney"], ["Garden gnome"], ["Puddles"], ["Bus stop"], ["Fire hydrant"], ["Speed bump"], ["Christmas lights"], ["Moving truck"], ["Police car"], ["Wildlife"], ["Ocean", "sea"], ["Ghost"]]
+    }
+  },
+  {
+    "id": "survey-takes-long-to-dry",
+    "text": "What washed item takes longer to dry than you'd like?",
+    "difficulty": "medium",
+    "answers": [
+      ["Towels", "towel", "bath towel", "beach towel"],
+      ["Jeans", "denim"],
+      ["Sheets", "bedsheets", "bed sheets", "linen"],
+      ["Hoodie", "sweatshirt", "jumper", "sweater"],
+      ["Doona", "duvet", "comforter", "quilt"],
+      ["Blanket", "throw"],
+      ["Shoes", "sneakers", "trainers", "runners"],
+      ["Socks", "thick socks"],
+      ["Coat", "jacket", "winter coat"]
+    ],
+    "offBoard": {
+      "kite": [["Pillow", "pillows"], ["Bath mat", "rug", "mat"], ["Tracksuit pants", "trackies", "sweatpants", "joggers"], ["Underwear", "bra"], ["Cardigan", "woollens", "wool jumper"], ["Dressing gown", "bathrobe", "robe"], ["Pyjamas", "pajamas"], ["Shorts", "board shorts"], ["Swimsuit", "swimmers", "bathers"], ["Curtains"]],
+      "treetop": [["Pillowcase"], ["Hair", "my hair"], ["Uniform", "school uniform"], ["Work shirt", "shirt"], ["Leggings"], ["Cushion covers", "cushions"], ["Sleeping bag"], ["Stuffed toy", "teddy bear", "soft toy"], ["Hat", "beanie", "cap"], ["Tablecloth"]],
+      "grounded": [["Dog bed"], ["Backpack"], ["Wetsuit"], ["Gloves"], ["Scarf"], ["Mop head"], ["Tea towel"], ["Car seat cover"], ["Yoga mat"], ["Cloth nappies", "cloth diapers"], ["Corduroy"], ["Fleece"], ["Ski jacket"], ["Seams", "pockets"], ["Tent"], ["Shower curtain"], ["Wool socks"], ["Mattress protector"], ["Heavy dress"], ["Overalls"]]
+    }
+  },
+  {
+    "id": "survey-pencil-case-strange",
+    "text": "What tiny non-school item might a child stash in a pencil case?",
+    "difficulty": "very hard",
+    "answers": [
+      ["Sweets", "candy", "lollies", "lolly", "sweet"],
+      ["Toy", "mini figure", "small toy", "figurine", "action figure"],
+      ["Sticker", "stickers"],
+      ["Money", "coin", "coins", "cash"],
+      ["Gum", "chewing gum", "bubble gum"],
+      ["Note", "secret note", "love note", "letter"],
+      ["Hair tie", "hair band", "elastic", "scrunchie", "clip"],
+      ["Rock", "pebble", "stone", "crystal"],
+      ["Lip balm", "chapstick", "lip gloss"]
+    ],
+    "offBoard": {
+      "kite": [["Trading card", "pokemon card", "cards"], ["Marble"], ["Eraser toy", "novelty eraser", "fancy rubber"], ["Keyring", "charm", "keychain"], ["Photo", "picture"], ["Shell", "seashell"], ["Bracelet", "friendship bracelet", "jewellery", "ring"], ["Snack", "chocolate", "food"], ["Lego", "lego piece"], ["Slime", "putty"]],
+      "treetop": [["Fidget toy", "fidget spinner", "pop it"], ["Bouncy ball", "ball"], ["Mirror"], ["Glitter"], ["Tooth", "baby tooth"], ["Feather"], ["Phone"], ["Makeup"], ["Bandaid", "plaster"], ["Perfume"]],
+      "grounded": [["Bug", "beetle", "insect"], ["Leaf", "flower"], ["Battery"], ["Key"], ["Dice"], ["Earbuds"], ["Tamagotchi", "virtual pet"], ["Mini torch", "flashlight"], ["Whistle"], ["Button"], ["Bead"], ["Toy car", "matchbox car"], ["Magnet"], ["Stamp"], ["Ticket"], ["Bottle cap"], ["Fortune", "fortune cookie paper"], ["Lucky charm"], ["Tiny book"], ["Sand"]]
+    }
+  },
+  {
+    "id": "survey-second-hand-smell",
+    "text": "What smell might make you hesitate before buying a second-hand item?",
+    "difficulty": "easy",
+    "answers": [
+      ["Smoke", "cigarette smoke", "cigarettes", "tobacco", "smoker"],
+      ["Mould", "mold", "mildew", "musty", "damp"],
+      ["Pet smell", "dog smell", "cat smell", "wet dog"],
+      ["Body odour", "sweat", "bo", "body odor"],
+      ["Urine", "pee", "cat pee", "wee"],
+      ["Perfume", "cologne", "aftershave"],
+      ["Old person smell", "mothballs", "old smell", "grandma smell"],
+      ["Food", "cooking smell", "rotten food", "garlic"],
+      ["Vomit", "sick", "puke"]
+    ],
+    "offBoard": {
+      "kite": [["Chemical smell", "chemicals", "paint fumes"], ["Petrol", "gasoline", "fuel", "oil"], ["Feet", "smelly feet"], ["Weed", "marijuana", "cannabis"], ["Dust", "dusty"], ["Mouse", "rats", "rodents"], ["Bleach", "cleaning products", "strong detergent"], ["Alcohol", "beer"], ["Sour milk", "milk"], ["Rotten egg", "sulfur"]],
+      "treetop": [["Vinegar"], ["Fish", "fishy"], ["Fire damage", "burnt", "burning"], ["Incense"], ["Wet carpet", "flood"], ["Blood"], ["Poo", "faeces", "feces", "poop"], ["Rubber", "plastic"], ["Air freshener", "covering a smell"], ["Bed bugs"]],
+      "grounded": [["Death", "dead animal"], ["Cheese"], ["Curry"], ["Fried food", "grease"], ["Garage smell"], ["Wood rot"], ["Ammonia"], ["Pesticide"], ["Candle wax"], ["Hairspray"], ["Nail polish"], ["Hospital smell", "antiseptic"], ["Stale coffee"], ["Smoke machine"], ["Glue"], ["Leather"], ["Pine"], ["Baby powder"], ["Ash"], ["Cat litter"]]
+    }
+  },
+  {
+    "id": "survey-scarves-for-other-things",
+    "text": "Name a use for a scarf besides keeping your neck warm.",
+    "difficulty": "hard",
+    "answers": [
+      ["Fashion", "accessory", "style", "look good", "outfit"],
+      ["Head covering", "cover your head", "head scarf", "headscarf", "bandana"],
+      ["Hair tie", "headband", "hair accessory"],
+      ["Face mask", "face covering", "mask", "cover your face"],
+      ["Blanket", "shawl", "wrap"],
+      ["Belt", "sash", "waist tie"],
+      ["Sling", "arm sling", "bandage", "tourniquet"],
+      ["Blindfold", "eye mask"],
+      ["Bag decoration", "tie on a bag", "bag accessory", "bag strap"]
+    ],
+    "offBoard": {
+      "kite": [["Sun protection", "shade", "cover shoulders"], ["Pillow", "cushion"], ["Towel", "dry hands"], ["Gift wrap", "wrap a gift", "furoshiki"], ["Top", "halter top", "scarf top"], ["Skirt", "sarong"], ["Flag", "signal", "wave", "team colours"], ["Costume", "dress up"], ["Picnic rug", "tablecloth"], ["Rope", "tie things"]],
+      "treetop": [["Tie for dog", "dog collar", "dog bandana", "leash"], ["Baby carrier", "baby sling"], ["Decoration", "wall hanging"], ["Hide a stain", "cover a stain"], ["Bag", "carry things"], ["Tug of war", "game"], ["Tissue", "handkerchief"], ["Dust mask"], ["Curtain"], ["Breastfeeding cover", "nursing cover"]],
+      "grounded": [["Lampshade cover"], ["Wipe glasses"], ["Strain water", "filter"], ["Three-legged race"], ["Magic trick"], ["Kite tail"], ["Swing"], ["Bunting"], ["Hammock"], ["Bookmark"], ["Hand warmer", "mittens"], ["Wrist wrap"], ["Fan yourself"], ["Climbing rope"], ["Pet toy"], ["Tie a bun", "bun wrap"], ["Tie a ponytail"], ["Dance prop"], ["Table runner"], ["Weightlifting strap"]]
+    }
+  },
+  {
+    "id": "survey-big-box-reuse",
+    "text": "What might children turn a large empty cardboard box into?",
+    "difficulty": "medium",
+    "answers": [
+      ["Fort", "den", "cubby house", "cubby", "hideout"],
+      ["House", "playhouse", "castle", "dollhouse"],
+      ["Car", "race car", "bus", "truck"],
+      ["Rocket", "spaceship", "space ship"],
+      ["Boat", "ship", "pirate ship"],
+      ["Robot", "robot costume", "costume"],
+      ["Tunnel", "maze"],
+      ["Train", "train carriage"],
+      ["TV", "television", "pretend tv"]
+    ],
+    "offBoard": {
+      "kite": [["Sled", "slide", "toboggan"], ["Shop", "pretend shop", "market stall"], ["Puppet theatre", "puppet theater", "puppet show"], ["Bed", "cat bed"], ["Plane", "aeroplane", "airplane"], ["Hat", "helmet", "mask"], ["Drum"], ["Kitchen", "play kitchen", "oven"], ["Time machine"], ["Cave"]],
+      "treetop": [["Tank"], ["Armour", "armor", "shield"], ["Submarine"], ["Hiding place"], ["Toy box", "storage box"], ["Canvas", "drawing board"], ["Phone booth", "telephone box"], ["Cash register"], ["Bus stop"], ["Treasure chest"]],
+      "grounded": [["Spacesuit"], ["Washing machine"], ["Fridge"], ["Vending machine"], ["Mailbox"], ["Dragon"], ["Elephant"], ["Fire engine"], ["Arcade machine"], ["Igloo"], ["Doll house furniture"], ["Teleporter"], ["Coffin"], ["Photo booth"], ["Wall"], ["Ramp"], ["Ticket booth"], ["Computer"], ["Bird house"], ["Jail", "cage"]]
+    }
+  },
+  {
+    "id": "survey-one-thing-to-label",
+    "text": "What might someone label when sharing a kitchen with housemates?",
+    "difficulty": "medium",
+    "answers": [
+      ["Food", "their food", "groceries"],
+      ["Milk"],
+      ["Leftovers", "last night's dinner", "takeaway", "takeout"],
+      ["Containers", "lunch box", "tupperware", "container"],
+      ["Shelf", "fridge shelf", "cupboard", "pantry shelf"],
+      ["Drinks", "juice", "soft drink", "beer"],
+      ["Mug", "cup", "coffee mug"],
+      ["Butter", "cheese"],
+      ["Sauces", "condiments", "ketchup", "jam"]
+    ],
+    "offBoard": {
+      "kite": [["Eggs"], ["Bread"], ["Snacks", "chocolate", "chips"], ["Spices", "spice jars"], ["Water bottle", "bottle"], ["Yoghurt", "yogurt"], ["Frozen food", "freezer bags", "ice cream"], ["Cereal"], ["Coffee", "tea"], ["Meat", "chicken"]],
+      "treetop": [["Plates", "dishes"], ["Cutlery", "utensils"], ["Pots", "pans", "frying pan"], ["Fruit", "vegetables"], ["Cleaning supplies", "cleaner", "dish soap"], ["Oil", "olive oil"], ["Sugar", "flour"], ["Sandwich"], ["Wine"], ["Dates", "use-by date", "date"]],
+      "grounded": [["Chore chart", "cleaning roster"], ["Bins", "recycling"], ["Tea towels"], ["Sponge"], ["Knives"], ["Blender"], ["Kettle"], ["Toaster"], ["Rice cooker"], ["Protein powder"], ["Vitamins"], ["Baby food"], ["Pet food"], ["Medicine"], ["Hummus"], ["Peanut butter"], ["Bills"], ["Herbs"], ["Hot sauce"], ["Birthday cake", "cake"]]
+    }
+  },
+  {
+    "id": "survey-drawer-under-phone",
+    "text": "Name something people kept next to an old-fashioned home landline.",
+    "difficulty": "medium",
+    "answers": [
+      ["Notepad", "paper", "notebook", "message pad", "post-it notes"],
+      ["Pen", "pencil", "biro"],
+      ["Phone book", "directory", "yellow pages", "white pages"],
+      ["Address book", "contact book", "phone numbers", "phone list"],
+      ["Answering machine", "answerphone", "voicemail recorder"],
+      ["Chair", "stool", "seat"],
+      ["Lamp", "light"],
+      ["Calendar", "diary"],
+      ["Emergency numbers", "list of numbers", "important numbers"]
+    ],
+    "offBoard": {
+      "kite": [["Cordless phone", "spare handset", "base station"], ["Keys", "key bowl"], ["Mail", "letters", "bills"], ["Clock"], ["Glasses", "spectacles", "reading glasses"], ["Phone table", "hall table", "telephone table"], ["Photos", "picture frame"], ["Takeaway menus", "takeout menus", "menu"], ["Rolodex", "business cards"], ["Coins", "change"]],
+      "treetop": [["Doodles"], ["Plant", "vase", "flowers"], ["Ornament", "knick-knacks"], ["Tissues"], ["Long cord", "extension cord"], ["Mug", "cup of tea"], ["Fax machine"], ["Wall calendar"], ["Bowl", "dish"], ["Coasters"]],
+      "grounded": [["Ashtray"], ["Magnifying glass"], ["Doily"], ["Bible"], ["Radio"], ["Torch", "flashlight"], ["Candle"], ["Cat"], ["Dog leash"], ["Umbrella"], ["Sticky tape"], ["Scissors"], ["Stamps"], ["Batteries"], ["Shopping list"], ["Coupons"], ["Envelopes"], ["Mirror"], ["Phone cover", "phone cozy"], ["Lucky charm"]]
+    }
+  },
+  {
+    "id": "survey-under-front-mat",
+    "text": "What might someone hide under a doormat?",
+    "difficulty": "very easy",
+    "answers": [
+      ["Key", "spare key", "house key", "door key", "keys"],
+      ["Note", "message", "letter"],
+      ["Money", "cash"],
+      ["Dirt", "dust", "mud", "sweepings"],
+      ["Mail", "post", "parcel"],
+      ["Access card", "keycard", "key card", "fob"],
+      ["Gift", "surprise", "present"],
+      ["Bugs", "spiders", "insects", "cockroaches"],
+      ["Gift card", "voucher", "ticket", "tickets"]
+    ],
+    "offBoard": {
+      "kite": [["Code", "password", "lock code", "alarm code"], ["Leaves"], ["Photo", "picture"], ["Card", "birthday card"], ["Garage remote", "remote"], ["Phone"], ["Wallet"], ["Treasure"], ["Secret", "secrets"], ["Nothing", "nothing because it's obvious"]],
+      "treetop": [["Instructions"], ["Map"], ["Coin", "coins"], ["Car key"], ["Love letter"], ["Prank", "whoopee cushion"], ["Snake"], ["Bill", "bills"], ["Receipt"], ["Envelope"]],
+      "grounded": [["Dog treat", "pet treat"], ["Jewellery", "earring", "ring"], ["Lottery ticket"], ["Padlock key"], ["Diary"], ["Flower", "seeds"], ["Lizard"], ["Worms"], ["Lego"], ["Hairpin", "bobby pin"], ["Business card"], ["Chalk drawing"], ["Glitter"], ["Puzzle piece"], ["Stain"], ["Crack", "crack in the floor"], ["Hole"], ["Wire", "cable"], ["Trapdoor"], ["Evidence"]]
+    }
+  },
+  {
+    "id": "survey-one-pot-lid-rattle",
+    "text": "What might you cook in a pot that makes the lid rattle?",
+    "difficulty": "hard",
+    "answers": [
+      ["Pasta", "spaghetti", "macaroni", "noodles"],
+      ["Rice"],
+      ["Potatoes", "potato", "spuds"],
+      ["Soup"],
+      ["Eggs", "boiled eggs"],
+      ["Vegetables", "veggies", "steamed vegetables", "broccoli", "carrots"],
+      ["Popcorn"],
+      ["Stew", "curry", "chilli", "chili"],
+      ["Water", "boiling water"]
+    ],
+    "offBoard": {
+      "kite": [["Corn", "corn on the cob"], ["Beans", "lentils"], ["Peas"], ["Dumplings"], ["Sauce", "pasta sauce", "bolognese"], ["Chicken", "chicken soup"], ["Stock", "broth", "bone broth"], ["Seafood", "crabs", "lobster", "mussels"], ["Sausages", "hot dogs"], ["Porridge", "oatmeal", "oats"]],
+      "treetop": [["Jam", "jam making"], ["Tea", "chai"], ["Milk"], ["Ham", "corned beef"], ["Pudding", "christmas pudding"], ["Quinoa", "couscous"], ["Ramen", "instant noodles"], ["Tamales"], ["Bones"], ["Pumpkin", "squash"]],
+      "grounded": [["Beetroot"], ["Chickpeas"], ["Cabbage"], ["Artichokes"], ["Gnocchi"], ["Sweet potato"], ["Plantains"], ["Custard"], ["Caramel"], ["Bread", "steamed buns"], ["Fish"], ["Shrimp", "prawns"], ["Pork"], ["Mulled wine"], ["Mashed potato"], ["Polenta"], ["Spinach"], ["Pea soup"], ["Baby bottles"], ["Jars", "preserves"]]
+    }
+  },
+  {
+    "id": "survey-seat-at-movie-side",
+    "text": "Name a reason someone would sit at the end of a row at the movies.",
+    "difficulty": "medium",
+    "answers": [
+      ["Toilet trips", "bathroom", "toilet", "bathroom breaks", "go to the toilet", "restroom"],
+      ["Easy exit", "leave easily", "get out quickly", "leave early"],
+      ["Legroom", "more legroom", "more space", "space", "stretch legs"],
+      ["Don't climb past people", "avoid squeezing past", "don't disturb people"],
+      ["Arrived late", "late", "late arrival"],
+      ["Get snacks", "snacks", "popcorn refill", "food", "drinks"],
+      ["Claustrophobia", "feel trapped", "anxiety", "claustrophobic"],
+      ["Only seat left", "seat was available", "no other seats", "sold out"],
+      ["Fewer neighbours", "only one neighbour", "fewer people", "privacy"]
+    ],
+    "offBoard": {
+      "kite": [["Tall", "being tall", "long legs"], ["Phone calls", "take a call", "check phone"], ["Kids", "children", "baby"], ["Comfort", "more comfortable"], ["Wheelchair", "disability", "mobility"], ["Bad knees", "injury", "elderly", "old age"], ["Scary movie", "horror film"], ["Habit", "preference", "always do"], ["Big person", "bigger body", "wider seat"], ["Fire exit", "safety"]],
+      "treetop": [["Escape a bad movie", "walk out"], ["Pregnant"], ["Bag", "coat", "put stuff down"], ["Better view", "view of screen"], ["Hot", "airflow"], ["Sick", "feeling unwell"], ["Smell", "avoid smells"], ["Armrest", "both armrests"], ["Date", "couple"], ["Assigned seat", "ticket"]],
+      "grounded": [["Work", "on call", "doctor on call"], ["Usher"], ["Sneaking out"], ["Sneaking in"], ["Film critic"], ["Taking notes"], ["Allergies"], ["Avoid the screen glare"], ["Speaker sound"], ["Lefty", "left-handed"], ["Spill risk"], ["Dog", "service dog"], ["Crutches"], ["Cough"], ["Social distancing"], ["Shy"], ["Selling snacks"], ["Waiting for a friend"], ["Lucky seat"], ["Corner photo"]]
+    }
+  }
+]

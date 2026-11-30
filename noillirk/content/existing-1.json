@@ -1,0 +1,7813 @@
+[
+  {
+    "id": "survey-blow-to-cool",
+    "text": "Name something people blow on to cool it down.",
+    "difficulty": "very easy",
+    "answers": [
+      [
+        "Soup",
+        "broth"
+      ],
+      [
+        "Tea",
+        "cuppa"
+      ],
+      [
+        "Coffee"
+      ],
+      [
+        "Hot chocolate",
+        "hot cocoa",
+        "cocoa"
+      ],
+      [
+        "Pizza"
+      ],
+      [
+        "Porridge",
+        "oatmeal",
+        "oats"
+      ],
+      [
+        "Food",
+        "meal",
+        "dinner"
+      ],
+      [
+        "Noodles",
+        "ramen"
+      ],
+      [
+        "Pie",
+        "meat pie"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Pasta",
+          "spaghetti"
+        ],
+        [
+          "Mashed potatoes",
+          "mash",
+          "mashed potato"
+        ],
+        [
+          "Fries",
+          "hot chips",
+          "french fries"
+        ],
+        [
+          "Baby food"
+        ],
+        [
+          "Rice"
+        ],
+        [
+          "Stew",
+          "casserole"
+        ],
+        [
+          "Burn",
+          "burnt finger",
+          "scald"
+        ],
+        [
+          "Milk",
+          "warm milk"
+        ],
+        [
+          "Curry"
+        ],
+        [
+          "Dumplings"
+        ],
+        [
+          "Spoon",
+          "spoonful"
+        ]
+      ],
+      "treetop": [
+        [
+          "Lasagne",
+          "lasagna"
+        ],
+        [
+          "Gravy"
+        ],
+        [
+          "Pancakes"
+        ],
+        [
+          "Baked beans",
+          "beans"
+        ],
+        [
+          "Boiled egg",
+          "egg"
+        ],
+        [
+          "Custard"
+        ],
+        [
+          "Popcorn"
+        ],
+        [
+          "Sausage roll"
+        ],
+        [
+          "Mulled wine"
+        ],
+        [
+          "Hot cider",
+          "cider"
+        ]
+      ],
+      "grounded": [
+        [
+          "Fondue"
+        ],
+        [
+          "Hot pot"
+        ],
+        [
+          "Melted cheese",
+          "cheese"
+        ],
+        [
+          "Empanada"
+        ],
+        [
+          "Samosa"
+        ],
+        [
+          "Dim sum"
+        ],
+        [
+          "Rice pudding",
+          "pudding"
+        ],
+        [
+          "Baked potato",
+          "jacket potato"
+        ],
+        [
+          "Toastie",
+          "grilled cheese",
+          "toasted sandwich"
+        ],
+        [
+          "Hot wax",
+          "wax"
+        ],
+        [
+          "Baby bottle",
+          "bottle"
+        ],
+        [
+          "Lava cake"
+        ],
+        [
+          "Chilli",
+          "chili"
+        ],
+        [
+          "Hand",
+          "hands"
+        ],
+        [
+          "Toast"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-sofa-lost",
+    "text": "Name something that is easy to lose between sofa cushions.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Remote control",
+        "remote",
+        "tv remote",
+        "clicker"
+      ],
+      [
+        "Coins",
+        "change",
+        "money",
+        "loose change"
+      ],
+      [
+        "Phone",
+        "mobile",
+        "cell phone",
+        "smartphone"
+      ],
+      [
+        "Keys",
+        "key",
+        "car keys"
+      ],
+      [
+        "Crumbs",
+        "food"
+      ],
+      [
+        "Pen",
+        "biro"
+      ],
+      [
+        "Hair tie",
+        "hair band",
+        "hair elastic",
+        "scrunchie"
+      ],
+      [
+        "Earbuds",
+        "earphone",
+        "earbud",
+        "headphones",
+        "airpods"
+      ],
+      [
+        "Sock"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Popcorn"
+        ],
+        [
+          "Lip balm",
+          "chapstick",
+          "lip gloss"
+        ],
+        [
+          "Toy",
+          "toys",
+          "lego"
+        ],
+        [
+          "Jewellery",
+          "jewelry",
+          "earring",
+          "ring"
+        ],
+        [
+          "Bobby pin",
+          "hair clip",
+          "hair pin"
+        ],
+        [
+          "Glasses",
+          "sunglasses",
+          "spectacles"
+        ],
+        [
+          "Lighter"
+        ],
+        [
+          "Wallet",
+          "purse"
+        ],
+        [
+          "Chips",
+          "crisps"
+        ],
+        [
+          "Pencil"
+        ],
+        [
+          "Charger",
+          "phone charger",
+          "cable"
+        ],
+        [
+          "Sweets",
+          "candy",
+          "lolly"
+        ]
+      ],
+      "treetop": [
+        [
+          "Receipt",
+          "paper"
+        ],
+        [
+          "Game controller",
+          "controller"
+        ],
+        [
+          "Bottle cap",
+          "lid"
+        ],
+        [
+          "Button"
+        ],
+        [
+          "Tissue",
+          "tissues"
+        ],
+        [
+          "Battery",
+          "batteries"
+        ],
+        [
+          "Sweet wrapper",
+          "wrapper",
+          "candy wrapper"
+        ],
+        [
+          "Cards",
+          "playing cards"
+        ],
+        [
+          "Dog treat",
+          "pet treat"
+        ],
+        [
+          "Pet hair",
+          "fur",
+          "hair"
+        ],
+        [
+          "Dust",
+          "dirt"
+        ],
+        [
+          "Bookmark"
+        ]
+      ],
+      "grounded": [
+        [
+          "Hearing aid"
+        ],
+        [
+          "Dentures",
+          "false teeth"
+        ],
+        [
+          "Contact lens"
+        ],
+        [
+          "Guitar pick",
+          "plectrum"
+        ],
+        [
+          "Usb stick",
+          "flash drive",
+          "thumb drive"
+        ],
+        [
+          "Ticket",
+          "movie ticket"
+        ],
+        [
+          "Chopstick"
+        ],
+        [
+          "Spoon",
+          "fork",
+          "cutlery"
+        ],
+        [
+          "Cat toy"
+        ],
+        [
+          "Pacifier",
+          "dummy"
+        ],
+        [
+          "Watch"
+        ],
+        [
+          "Credit card",
+          "bank card"
+        ],
+        [
+          "Puzzle piece",
+          "jigsaw piece"
+        ],
+        [
+          "Dice"
+        ],
+        [
+          "Hamster"
+        ],
+        [
+          "Paperclip",
+          "paper clip"
+        ],
+        [
+          "Nail file"
+        ],
+        [
+          "Teaspoon"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-stuck-jar",
+    "text": "Name something that might help open a stubborn jar.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Hot water",
+        "run it under hot water",
+        "warm water"
+      ],
+      [
+        "Tea towel",
+        "towel",
+        "cloth",
+        "dish towel"
+      ],
+      [
+        "Someone stronger",
+        "ask for help",
+        "another person",
+        "husband",
+        "dad"
+      ],
+      [
+        "Rubber gloves",
+        "gloves",
+        "glove"
+      ],
+      [
+        "Knife",
+        "butter knife"
+      ],
+      [
+        "Tap the lid",
+        "bang the lid",
+        "hit the lid",
+        "bang it"
+      ],
+      [
+        "Spoon",
+        "pry with a spoon",
+        "teaspoon"
+      ],
+      [
+        "Jar opener",
+        "lid opener",
+        "jar key"
+      ],
+      [
+        "Rubber band",
+        "elastic band"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Strength",
+          "muscles",
+          "brute force"
+        ],
+        [
+          "Grip pad",
+          "rubber mat",
+          "grip mat"
+        ],
+        [
+          "Hammer"
+        ],
+        [
+          "Tea spoon under lid",
+          "break the seal",
+          "release the seal"
+        ],
+        [
+          "Bang it on the counter",
+          "hit it on the table",
+          "tap it on the floor"
+        ],
+        [
+          "Pliers"
+        ],
+        [
+          "Wrench",
+          "spanner"
+        ],
+        [
+          "Hair dryer",
+          "hairdryer"
+        ],
+        [
+          "Teeth"
+        ],
+        [
+          "Shirt",
+          "sleeve",
+          "t-shirt"
+        ],
+        [
+          "Silicone mat"
+        ]
+      ],
+      "treetop": [
+        [
+          "Screwdriver"
+        ],
+        [
+          "Turn it upside down",
+          "flip it"
+        ],
+        [
+          "Wet hands"
+        ],
+        [
+          "Lighter",
+          "flame"
+        ],
+        [
+          "Microwave"
+        ],
+        [
+          "Bottle opener"
+        ],
+        [
+          "Duct tape",
+          "tape"
+        ],
+        [
+          "Oven mitt",
+          "oven glove"
+        ],
+        [
+          "Nutcracker"
+        ],
+        [
+          "Paper towel"
+        ],
+        [
+          "Door hinge",
+          "door"
+        ],
+        [
+          "Belt"
+        ]
+      ],
+      "grounded": [
+        [
+          "Can opener",
+          "tin opener"
+        ],
+        [
+          "Drill"
+        ],
+        [
+          "Vice",
+          "vise"
+        ],
+        [
+          "Hot oil"
+        ],
+        [
+          "Cheese grater"
+        ],
+        [
+          "Scissors"
+        ],
+        [
+          "Sandpaper"
+        ],
+        [
+          "Balloon"
+        ],
+        [
+          "Hairnet"
+        ],
+        [
+          "Leather strap",
+          "strap"
+        ],
+        [
+          "Shoe"
+        ],
+        [
+          "Car door"
+        ],
+        [
+          "Kitchen tongs",
+          "tongs"
+        ],
+        [
+          "Rolling pin"
+        ],
+        [
+          "Fork"
+        ],
+        [
+          "Ice pick"
+        ],
+        [
+          "Pry bar",
+          "crowbar"
+        ],
+        [
+          "Hairspray"
+        ],
+        [
+          "Dish soap",
+          "soap"
+        ],
+        [
+          "Freezer"
+        ],
+        [
+          "Patience"
+        ],
+        [
+          "Prayer"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-dashboard-clutter",
+    "text": "Name something that often ends up on a car dashboard.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Sunglasses",
+        "shades",
+        "glasses"
+      ],
+      [
+        "Dust",
+        "dirt"
+      ],
+      [
+        "Phone",
+        "mobile",
+        "cell phone"
+      ],
+      [
+        "Parking ticket",
+        "parking receipt",
+        "ticket",
+        "parking permit"
+      ],
+      [
+        "Coins",
+        "change",
+        "loose change",
+        "money"
+      ],
+      [
+        "Receipts",
+        "receipt",
+        "paper",
+        "papers"
+      ],
+      [
+        "Tissues",
+        "tissue",
+        "napkins"
+      ],
+      [
+        "Air freshener"
+      ],
+      [
+        "Dashboard ornament",
+        "bobblehead",
+        "toy",
+        "figurine"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Rubbish",
+          "trash",
+          "garbage",
+          "litter"
+        ],
+        [
+          "Keys"
+        ],
+        [
+          "Wallet",
+          "purse"
+        ],
+        [
+          "Map"
+        ],
+        [
+          "Hand sanitiser",
+          "hand sanitizer",
+          "sanitiser"
+        ],
+        [
+          "Face mask",
+          "mask"
+        ],
+        [
+          "Phone holder",
+          "phone mount",
+          "phone stand"
+        ],
+        [
+          "Bills",
+          "mail",
+          "letters"
+        ],
+        [
+          "Gum",
+          "chewing gum"
+        ],
+        [
+          "Pen"
+        ],
+        [
+          "Water bottle",
+          "drink",
+          "bottle"
+        ],
+        [
+          "Coffee cup",
+          "cup"
+        ]
+      ],
+      "treetop": [
+        [
+          "Toll pass",
+          "toll tag",
+          "e-tag"
+        ],
+        [
+          "Dash cam",
+          "dashcam"
+        ],
+        [
+          "Charger",
+          "cable",
+          "phone charger"
+        ],
+        [
+          "Sat nav",
+          "gps",
+          "navigator"
+        ],
+        [
+          "Flyers",
+          "leaflets"
+        ],
+        [
+          "Lip balm",
+          "chapstick"
+        ],
+        [
+          "Hair tie",
+          "scrunchie"
+        ],
+        [
+          "Sticky notes",
+          "notes"
+        ],
+        [
+          "Snacks",
+          "food"
+        ],
+        [
+          "Sun shade",
+          "sunshade"
+        ],
+        [
+          "Dead bugs",
+          "bugs"
+        ],
+        [
+          "Hat",
+          "cap"
+        ]
+      ],
+      "grounded": [
+        [
+          "Hula girl",
+          "hula doll"
+        ],
+        [
+          "Plant",
+          "succulent"
+        ],
+        [
+          "Rosary",
+          "prayer beads"
+        ],
+        [
+          "Dice",
+          "fuzzy dice"
+        ],
+        [
+          "Photo",
+          "photograph"
+        ],
+        [
+          "Scraper",
+          "ice scraper"
+        ],
+        [
+          "Gloves"
+        ],
+        [
+          "Book"
+        ],
+        [
+          "Cards",
+          "business cards"
+        ],
+        [
+          "Tape measure"
+        ],
+        [
+          "Lighter"
+        ],
+        [
+          "Cigarettes"
+        ],
+        [
+          "Pet hair",
+          "dog hair"
+        ],
+        [
+          "Sweets",
+          "candy",
+          "mints"
+        ],
+        [
+          "Leaves"
+        ],
+        [
+          "Fast food bag",
+          "takeaway bag"
+        ],
+        [
+          "Snow"
+        ],
+        [
+          "Tyre gauge",
+          "tire gauge"
+        ],
+        [
+          "Toll receipt"
+        ],
+        [
+          "Flower",
+          "flowers"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-not-a-pen",
+    "text": "Name something you can write with besides a pen.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Pencil"
+      ],
+      [
+        "Marker",
+        "felt tip",
+        "sharpie",
+        "texta",
+        "felt pen"
+      ],
+      [
+        "Crayon"
+      ],
+      [
+        "Chalk"
+      ],
+      [
+        "Highlighter"
+      ],
+      [
+        "Paintbrush",
+        "brush",
+        "paint"
+      ],
+      [
+        "Lipstick"
+      ],
+      [
+        "Finger",
+        "fingers"
+      ],
+      [
+        "Stylus",
+        "tablet pen"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Keyboard",
+          "computer",
+          "laptop"
+        ],
+        [
+          "Phone",
+          "mobile"
+        ],
+        [
+          "Charcoal"
+        ],
+        [
+          "Coloured pencil",
+          "colored pencil",
+          "pencil crayon"
+        ],
+        [
+          "Quill",
+          "feather"
+        ],
+        [
+          "Stick"
+        ],
+        [
+          "Whiteboard marker",
+          "dry erase marker"
+        ],
+        [
+          "Eyeliner",
+          "eye pencil"
+        ],
+        [
+          "Biro"
+        ],
+        [
+          "Fountain pen",
+          "ink pen"
+        ],
+        [
+          "Typewriter"
+        ]
+      ],
+      "treetop": [
+        [
+          "Blood"
+        ],
+        [
+          "Rock",
+          "stone"
+        ],
+        [
+          "Lipliner"
+        ],
+        [
+          "Knife",
+          "carve"
+        ],
+        [
+          "Soap"
+        ],
+        [
+          "Ketchup",
+          "sauce"
+        ],
+        [
+          "Icing",
+          "frosting"
+        ],
+        [
+          "Mascara"
+        ],
+        [
+          "Tablet",
+          "ipad"
+        ],
+        [
+          "Sparkler"
+        ],
+        [
+          "Spray paint",
+          "spray can"
+        ],
+        [
+          "Pastel",
+          "oil pastel"
+        ]
+      ],
+      "grounded": [
+        [
+          "Twig"
+        ],
+        [
+          "Burnt match",
+          "match"
+        ],
+        [
+          "Coal"
+        ],
+        [
+          "Mud"
+        ],
+        [
+          "Toothpaste"
+        ],
+        [
+          "Nail polish",
+          "nail varnish"
+        ],
+        [
+          "Grease pencil",
+          "china marker"
+        ],
+        [
+          "Branding iron"
+        ],
+        [
+          "Brick"
+        ],
+        [
+          "Wet sand",
+          "sand"
+        ],
+        [
+          "Condensation",
+          "steam on a window"
+        ],
+        [
+          "Banana"
+        ],
+        [
+          "Food colouring",
+          "food coloring"
+        ],
+        [
+          "Fork"
+        ],
+        [
+          "Chisel"
+        ],
+        [
+          "Burnt cork"
+        ],
+        [
+          "Eyebrow pencil"
+        ],
+        [
+          "Lemon juice",
+          "invisible ink"
+        ],
+        [
+          "Pin"
+        ],
+        [
+          "Calligraphy brush"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-forget-before-leaving",
+    "text": "Name something people often forget to do before leaving the house.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Lock the door",
+        "lock up",
+        "lock the front door"
+      ],
+      [
+        "Turn off the lights",
+        "switch off lights",
+        "lights"
+      ],
+      [
+        "Grab their keys",
+        "take keys",
+        "keys"
+      ],
+      [
+        "Turn off the stove",
+        "turn off the oven",
+        "stove",
+        "oven",
+        "hob"
+      ],
+      [
+        "Grab their phone",
+        "take phone",
+        "phone"
+      ],
+      [
+        "Use the toilet",
+        "go to the bathroom",
+        "pee",
+        "wee"
+      ],
+      [
+        "Shut the windows",
+        "close windows",
+        "windows"
+      ],
+      [
+        "Brush their teeth",
+        "brush teeth",
+        "teeth"
+      ],
+      [
+        "Grab their wallet",
+        "wallet",
+        "purse"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Feed the pet",
+          "feed the dog",
+          "feed the cat"
+        ],
+        [
+          "Turn off the iron",
+          "iron"
+        ],
+        [
+          "Unplug things",
+          "unplug appliances",
+          "unplug"
+        ],
+        [
+          "Check the mirror",
+          "look in mirror"
+        ],
+        [
+          "Brush their hair",
+          "comb hair",
+          "hair"
+        ],
+        [
+          "Eat breakfast",
+          "breakfast",
+          "eat"
+        ],
+        [
+          "Pack lunch",
+          "lunch"
+        ],
+        [
+          "Take the rubbish out",
+          "take out the trash",
+          "bins",
+          "rubbish"
+        ],
+        [
+          "Turn off the tap",
+          "tap",
+          "faucet",
+          "water"
+        ],
+        [
+          "Grab an umbrella",
+          "umbrella"
+        ],
+        [
+          "Take medication",
+          "medicine",
+          "pills"
+        ],
+        [
+          "Put on deodorant",
+          "deodorant"
+        ]
+      ],
+      "treetop": [
+        [
+          "Turn off the tv",
+          "tv",
+          "television"
+        ],
+        [
+          "Set the alarm",
+          "alarm"
+        ],
+        [
+          "Close the garage",
+          "garage door"
+        ],
+        [
+          "Water the plants",
+          "plants"
+        ],
+        [
+          "Shut the fridge",
+          "fridge"
+        ],
+        [
+          "Pack a charger",
+          "charger"
+        ],
+        [
+          "Put on sunscreen",
+          "sunscreen"
+        ],
+        [
+          "Grab glasses",
+          "glasses",
+          "sunglasses"
+        ],
+        [
+          "Wear a jacket",
+          "coat",
+          "jacket"
+        ],
+        [
+          "Turn off heater",
+          "heater",
+          "heating"
+        ],
+        [
+          "Take the bag",
+          "bag",
+          "backpack"
+        ],
+        [
+          "Turn off the air conditioning",
+          "aircon",
+          "ac"
+        ]
+      ],
+      "grounded": [
+        [
+          "Wake the kids",
+          "kids",
+          "children"
+        ],
+        [
+          "Kiss their partner goodbye",
+          "say goodbye"
+        ],
+        [
+          "Flush the toilet",
+          "flush"
+        ],
+        [
+          "Take the baby"
+        ],
+        [
+          "Put on pants",
+          "trousers"
+        ],
+        [
+          "Change their shoes",
+          "shoes"
+        ],
+        [
+          "Bring a mask",
+          "mask"
+        ],
+        [
+          "Check the weather",
+          "weather"
+        ],
+        [
+          "Take the bins in"
+        ],
+        [
+          "Turn off the computer",
+          "computer"
+        ],
+        [
+          "Blow out candles",
+          "candles"
+        ],
+        [
+          "Close the gate",
+          "gate"
+        ],
+        [
+          "Take the dog out"
+        ],
+        [
+          "Empty the dishwasher",
+          "dishwasher"
+        ],
+        [
+          "Shave"
+        ],
+        [
+          "Put on makeup",
+          "makeup"
+        ],
+        [
+          "Pack their passport",
+          "passport"
+        ],
+        [
+          "Grab tickets",
+          "tickets"
+        ],
+        [
+          "Close the curtains",
+          "curtains"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-walking-into-spiderweb",
+    "text": "What might someone do the instant they walk through a spiderweb?",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Scream",
+        "yell",
+        "shriek",
+        "squeal"
+      ],
+      [
+        "Wipe it off",
+        "brush it off",
+        "pull it off",
+        "swipe it off"
+      ],
+      [
+        "Flail their arms",
+        "wave arms",
+        "flail",
+        "panic dance"
+      ],
+      [
+        "Jump",
+        "flinch",
+        "jump back"
+      ],
+      [
+        "Check for spiders",
+        "look for the spider",
+        "look for spider"
+      ],
+      [
+        "Shake their hair",
+        "shake head",
+        "run hands through hair"
+      ],
+      [
+        "Swear",
+        "curse"
+      ],
+      [
+        "Run",
+        "run away"
+      ],
+      [
+        "Freak out",
+        "panic"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Shiver",
+          "shudder",
+          "get the creeps",
+          "cringe"
+        ],
+        [
+          "Spit",
+          "spit it out"
+        ],
+        [
+          "Back away",
+          "step back",
+          "step backward"
+        ],
+        [
+          "Spin around",
+          "turn around"
+        ],
+        [
+          "Laugh"
+        ],
+        [
+          "Gasp"
+        ],
+        [
+          "Shake their body",
+          "shake off",
+          "wiggle"
+        ],
+        [
+          "Close their eyes"
+        ],
+        [
+          "Brush their clothes",
+          "pat themselves down"
+        ],
+        [
+          "Take off clothes",
+          "strip"
+        ],
+        [
+          "Wipe their face",
+          "rub their face"
+        ],
+        [
+          "Duck"
+        ]
+      ],
+      "treetop": [
+        [
+          "Cry"
+        ],
+        [
+          "Freeze",
+          "stand still"
+        ],
+        [
+          "Shower",
+          "have a shower",
+          "wash"
+        ],
+        [
+          "Ask someone to check",
+          "get someone to check"
+        ],
+        [
+          "Rub their eyes"
+        ],
+        [
+          "Kung fu moves",
+          "karate chop"
+        ],
+        [
+          "Apologise to the spider",
+          "apologize",
+          "say sorry"
+        ],
+        [
+          "Hold their breath"
+        ],
+        [
+          "Grab a stick",
+          "stick"
+        ],
+        [
+          "Call for help",
+          "call someone"
+        ],
+        [
+          "Crouch",
+          "crouch down"
+        ],
+        [
+          "Itch",
+          "scratch"
+        ]
+      ],
+      "grounded": [
+        [
+          "Fall over",
+          "trip"
+        ],
+        [
+          "Faint"
+        ],
+        [
+          "Burn the house down"
+        ],
+        [
+          "Pray"
+        ],
+        [
+          "Move house",
+          "move out"
+        ],
+        [
+          "Take a photo",
+          "photograph it"
+        ],
+        [
+          "Admire the web"
+        ],
+        [
+          "Throw their hat",
+          "hat off"
+        ],
+        [
+          "Comb hair",
+          "brush hair"
+        ],
+        [
+          "Use hand sanitiser"
+        ],
+        [
+          "Jump in a pool"
+        ],
+        [
+          "Rebuild the web"
+        ],
+        [
+          "Sneeze"
+        ],
+        [
+          "Throw their phone"
+        ],
+        [
+          "Hide"
+        ],
+        [
+          "Check their shoes"
+        ],
+        [
+          "Change clothes"
+        ],
+        [
+          "Blame their friend",
+          "blame someone"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-nightstand-no-phone",
+    "text": "Name something often kept on a bedside table besides a phone.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Lamp",
+        "light",
+        "bedside lamp",
+        "reading lamp"
+      ],
+      [
+        "Book",
+        "novel",
+        "books"
+      ],
+      [
+        "Glass of water",
+        "water",
+        "water bottle",
+        "glass"
+      ],
+      [
+        "Alarm clock",
+        "clock"
+      ],
+      [
+        "Glasses",
+        "spectacles",
+        "reading glasses"
+      ],
+      [
+        "Tissues",
+        "tissue",
+        "tissue box",
+        "kleenex"
+      ],
+      [
+        "Phone charger",
+        "charger",
+        "cable"
+      ],
+      [
+        "Medication",
+        "pills",
+        "medicine",
+        "tablets"
+      ],
+      [
+        "Hand cream",
+        "lotion",
+        "moisturiser",
+        "moisturizer"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Jewellery",
+          "jewelry",
+          "ring",
+          "watch"
+        ],
+        [
+          "Remote control",
+          "remote"
+        ],
+        [
+          "Lip balm",
+          "chapstick"
+        ],
+        [
+          "Candle"
+        ],
+        [
+          "Photo",
+          "photograph",
+          "picture frame"
+        ],
+        [
+          "Magazine",
+          "magazines"
+        ],
+        [
+          "Earplugs",
+          "ear plugs"
+        ],
+        [
+          "Wallet",
+          "purse"
+        ],
+        [
+          "Keys"
+        ],
+        [
+          "Notebook",
+          "journal",
+          "diary"
+        ],
+        [
+          "Coaster",
+          "mug",
+          "cup"
+        ],
+        [
+          "Ipad",
+          "kindle",
+          "e-reader",
+          "tablet computer"
+        ]
+      ],
+      "treetop": [
+        [
+          "Pen",
+          "pencil"
+        ],
+        [
+          "Plant",
+          "flowers"
+        ],
+        [
+          "Hair tie",
+          "scrunchie"
+        ],
+        [
+          "Eye mask",
+          "sleep mask"
+        ],
+        [
+          "Bible",
+          "prayer book"
+        ],
+        [
+          "Coins",
+          "money",
+          "change"
+        ],
+        [
+          "Headphones",
+          "earbuds",
+          "airpods"
+        ],
+        [
+          "Diffuser",
+          "oil diffuser"
+        ],
+        [
+          "Snacks",
+          "sweets"
+        ],
+        [
+          "Retainer",
+          "mouthguard",
+          "night guard"
+        ],
+        [
+          "Hand sanitiser",
+          "sanitizer"
+        ],
+        [
+          "Contact lens case",
+          "contact lenses"
+        ]
+      ],
+      "grounded": [
+        [
+          "Baby monitor"
+        ],
+        [
+          "Inhaler"
+        ],
+        [
+          "Dream catcher"
+        ],
+        [
+          "Fan"
+        ],
+        [
+          "Thermometer"
+        ],
+        [
+          "Teddy bear",
+          "stuffed animal"
+        ],
+        [
+          "Vitamins"
+        ],
+        [
+          "Torch",
+          "flashlight"
+        ],
+        [
+          "Speaker",
+          "smart speaker"
+        ],
+        [
+          "Perfume",
+          "cologne"
+        ],
+        [
+          "Crystal",
+          "crystals"
+        ],
+        [
+          "Dentures",
+          "false teeth"
+        ],
+        [
+          "Cat"
+        ],
+        [
+          "Dust"
+        ],
+        [
+          "Nail clippers"
+        ],
+        [
+          "Bowl"
+        ],
+        [
+          "Hearing aids"
+        ],
+        [
+          "Melatonin"
+        ],
+        [
+          "Empty cups",
+          "dirty dishes"
+        ],
+        [
+          "Baseball bat",
+          "bat"
+        ],
+        [
+          "Hairbrush",
+          "comb"
+        ],
+        [
+          "Lighter"
+        ],
+        [
+          "Incense"
+        ],
+        [
+          "Rosary",
+          "prayer beads"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-coat-indoors",
+    "text": "Give a reason someone might keep their coat on indoors.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Cold",
+        "it's cold",
+        "feeling cold",
+        "freezing",
+        "chilly"
+      ],
+      [
+        "Not staying long",
+        "leaving soon",
+        "quick visit",
+        "in a hurry"
+      ],
+      [
+        "Forgot to take it off",
+        "forgot"
+      ],
+      [
+        "Nowhere to hang it",
+        "no coat rack",
+        "no hook"
+      ],
+      [
+        "Sick",
+        "feeling sick",
+        "chills",
+        "fever",
+        "unwell"
+      ],
+      [
+        "Heating is off",
+        "no heating",
+        "heater broken",
+        "heat is off"
+      ],
+      [
+        "Fashion",
+        "part of the outfit",
+        "looks good",
+        "style"
+      ],
+      [
+        "Just arrived",
+        "just got in",
+        "just got home"
+      ],
+      [
+        "Valuables in pockets",
+        "wallet in pocket",
+        "phone in pocket",
+        "pockets"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Shy",
+          "insecure",
+          "self-conscious"
+        ],
+        [
+          "Hiding something",
+          "hide a stain",
+          "cover a stain"
+        ],
+        [
+          "Lazy",
+          "can't be bothered"
+        ],
+        [
+          "Wet underneath",
+          "sweaty",
+          "sweat patches"
+        ],
+        [
+          "Air conditioning",
+          "aircon",
+          "ac"
+        ],
+        [
+          "Not offered to take it",
+          "host did not offer"
+        ],
+        [
+          "Comfort",
+          "cosy",
+          "cozy",
+          "comfortable"
+        ],
+        [
+          "Uniform",
+          "work uniform"
+        ],
+        [
+          "Wearing a thin top",
+          "vest",
+          "tank top"
+        ],
+        [
+          "Old",
+          "elderly",
+          "poor circulation"
+        ],
+        [
+          "Waiting",
+          "waiting room"
+        ]
+      ],
+      "treetop": [
+        [
+          "Ugly shirt",
+          "bad outfit",
+          "didn't dress up"
+        ],
+        [
+          "Don't trust the place",
+          "might get stolen"
+        ],
+        [
+          "Body image",
+          "hiding their body",
+          "weight"
+        ],
+        [
+          "Pregnant",
+          "hiding a bump"
+        ],
+        [
+          "Big building",
+          "draughty",
+          "drafty"
+        ],
+        [
+          "Fire drill",
+          "drill"
+        ],
+        [
+          "Cosplay",
+          "costume"
+        ],
+        [
+          "Cultural reasons",
+          "religion",
+          "modesty"
+        ],
+        [
+          "Hospital",
+          "clinic"
+        ],
+        [
+          "Shop",
+          "shopping",
+          "store"
+        ],
+        [
+          "Feel safer",
+          "security blanket"
+        ],
+        [
+          "Bad day"
+        ]
+      ],
+      "grounded": [
+        [
+          "Spy",
+          "undercover"
+        ],
+        [
+          "Hiding a pet",
+          "pet in coat"
+        ],
+        [
+          "Smuggling snacks",
+          "snacks in pockets"
+        ],
+        [
+          "Rebellion",
+          "teenager"
+        ],
+        [
+          "Habit"
+        ],
+        [
+          "Celebrity disguise",
+          "disguise"
+        ],
+        [
+          "Pyjamas underneath",
+          "pajamas underneath"
+        ],
+        [
+          "Tattoos",
+          "hiding tattoos"
+        ],
+        [
+          "Shoplifting",
+          "stealing"
+        ],
+        [
+          "Laziness about hangers"
+        ],
+        [
+          "New coat",
+          "showing off coat"
+        ],
+        [
+          "Fur coat",
+          "expensive coat"
+        ],
+        [
+          "Lost the cloakroom ticket",
+          "cloakroom queue"
+        ],
+        [
+          "Allergic to cat hair",
+          "cat hair"
+        ],
+        [
+          "Ghost in the house",
+          "haunted"
+        ],
+        [
+          "Superstition"
+        ],
+        [
+          "Medical device"
+        ],
+        [
+          "Broken zip",
+          "stuck zipper"
+        ],
+        [
+          "Hiding a wound",
+          "bandage"
+        ],
+        [
+          "Smelly clothes",
+          "smell"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-freezer-forgotten",
+    "text": "Name something you might discover at the back of a packed freezer.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Ice cream",
+        "gelato"
+      ],
+      [
+        "Frozen peas",
+        "peas",
+        "frozen vegetables",
+        "veggies"
+      ],
+      [
+        "Meat",
+        "frozen meat",
+        "steak",
+        "mince",
+        "chicken"
+      ],
+      [
+        "Leftovers",
+        "old leftovers",
+        "takeaway",
+        "soup"
+      ],
+      [
+        "Ice",
+        "ice cubes",
+        "ice tray",
+        "frost"
+      ],
+      [
+        "Bread",
+        "loaf",
+        "rolls"
+      ],
+      [
+        "Frozen pizza",
+        "pizza"
+      ],
+      [
+        "Ice pack",
+        "ice packs",
+        "cool pack"
+      ],
+      [
+        "Fish",
+        "fish fingers",
+        "fish sticks",
+        "prawns",
+        "shrimp"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Ice lolly",
+          "popsicle",
+          "ice pop",
+          "ice block"
+        ],
+        [
+          "Fruit",
+          "berries",
+          "frozen fruit",
+          "banana"
+        ],
+        [
+          "Freezer burn",
+          "freezer-burnt food"
+        ],
+        [
+          "Chips",
+          "fries",
+          "oven chips",
+          "hot chips"
+        ],
+        [
+          "Sausages",
+          "sausage"
+        ],
+        [
+          "Mystery bag",
+          "unlabelled container",
+          "unknown food"
+        ],
+        [
+          "Pastry",
+          "puff pastry"
+        ],
+        [
+          "Bones",
+          "soup bones"
+        ],
+        [
+          "Cake",
+          "birthday cake",
+          "wedding cake"
+        ],
+        [
+          "Burgers",
+          "patties"
+        ],
+        [
+          "Dumplings",
+          "gyoza",
+          "dim sum"
+        ],
+        [
+          "Nuggets",
+          "chicken nuggets"
+        ]
+      ],
+      "treetop": [
+        [
+          "Vodka",
+          "alcohol",
+          "booze"
+        ],
+        [
+          "Butter"
+        ],
+        [
+          "Breast milk",
+          "milk"
+        ],
+        [
+          "Cookie dough",
+          "dough"
+        ],
+        [
+          "Ready meal",
+          "tv dinner",
+          "frozen meal"
+        ],
+        [
+          "Herbs"
+        ],
+        [
+          "Cheese"
+        ],
+        [
+          "Pies",
+          "meat pie"
+        ],
+        [
+          "Waffles",
+          "pancakes"
+        ],
+        [
+          "Ice cream cone",
+          "cornetto"
+        ],
+        [
+          "Bagels"
+        ],
+        [
+          "Bacon"
+        ]
+      ],
+      "grounded": [
+        [
+          "Body",
+          "dead body"
+        ],
+        [
+          "Pet",
+          "dead pet",
+          "hamster",
+          "goldfish"
+        ],
+        [
+          "Turkey",
+          "christmas turkey"
+        ],
+        [
+          "Wine"
+        ],
+        [
+          "Batteries"
+        ],
+        [
+          "Film",
+          "camera film"
+        ],
+        [
+          "Coffee beans",
+          "coffee"
+        ],
+        [
+          "Nuts"
+        ],
+        [
+          "Jeans"
+        ],
+        [
+          "Seeds"
+        ],
+        [
+          "Bait",
+          "fishing bait"
+        ],
+        [
+          "Eggs"
+        ],
+        [
+          "Gift card",
+          "money",
+          "cash"
+        ],
+        [
+          "Hidden jewellery"
+        ],
+        [
+          "Mammoth",
+          "caveman"
+        ],
+        [
+          "Snow"
+        ],
+        [
+          "Spider",
+          "bug"
+        ],
+        [
+          "Old phone"
+        ],
+        [
+          "Ginger"
+        ],
+        [
+          "Tofu"
+        ],
+        [
+          "Lost keys",
+          "keys"
+        ],
+        [
+          "Ice sculpture"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-dress-before-zoom",
+    "text": "Name something people check before turning on their camera for a video call.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Hair",
+        "hairstyle"
+      ],
+      [
+        "Background",
+        "what's behind them",
+        "room"
+      ],
+      [
+        "Clothes",
+        "shirt",
+        "top",
+        "outfit"
+      ],
+      [
+        "Face",
+        "appearance",
+        "how they look"
+      ],
+      [
+        "Teeth",
+        "food in teeth"
+      ],
+      [
+        "Lighting",
+        "light"
+      ],
+      [
+        "Makeup",
+        "make-up"
+      ],
+      [
+        "Microphone",
+        "mic",
+        "audio",
+        "sound"
+      ],
+      [
+        "Messy room",
+        "tidiness",
+        "mess"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Camera angle",
+          "angle"
+        ],
+        [
+          "Internet",
+          "wifi",
+          "connection"
+        ],
+        [
+          "Double chin",
+          "chin"
+        ],
+        [
+          "Nose",
+          "bogeys",
+          "boogers"
+        ],
+        [
+          "Glasses",
+          "spectacles"
+        ],
+        [
+          "Headphones",
+          "headset",
+          "earbuds"
+        ],
+        [
+          "Pants",
+          "trousers",
+          "wearing pants"
+        ],
+        [
+          "Pets",
+          "dog",
+          "cat"
+        ],
+        [
+          "Kids",
+          "children",
+          "family"
+        ],
+        [
+          "Mirror"
+        ],
+        [
+          "Eyes",
+          "eye bags"
+        ],
+        [
+          "Skin",
+          "spots",
+          "pimples"
+        ]
+      ],
+      "treetop": [
+        [
+          "Breath"
+        ],
+        [
+          "Jewellery",
+          "jewelry",
+          "earrings"
+        ],
+        [
+          "Tie"
+        ],
+        [
+          "Name",
+          "display name"
+        ],
+        [
+          "Filter"
+        ],
+        [
+          "Battery",
+          "charge"
+        ],
+        [
+          "Lipstick"
+        ],
+        [
+          "Smile"
+        ],
+        [
+          "Posture"
+        ],
+        [
+          "Notes",
+          "agenda"
+        ],
+        [
+          "Time",
+          "meeting time"
+        ],
+        [
+          "Beard",
+          "stubble"
+        ]
+      ],
+      "grounded": [
+        [
+          "Partner",
+          "spouse"
+        ],
+        [
+          "Laundry",
+          "washing"
+        ],
+        [
+          "Bed",
+          "unmade bed"
+        ],
+        [
+          "Plants"
+        ],
+        [
+          "Bookshelf",
+          "books"
+        ],
+        [
+          "Coffee mug",
+          "mug"
+        ],
+        [
+          "Window"
+        ],
+        [
+          "Neighbours",
+          "noise"
+        ],
+        [
+          "Doorbell"
+        ],
+        [
+          "Eyebrows"
+        ],
+        [
+          "Collar"
+        ],
+        [
+          "Deodorant"
+        ],
+        [
+          "Sweat"
+        ],
+        [
+          "Nails"
+        ],
+        [
+          "Virtual background",
+          "blur"
+        ],
+        [
+          "Calendar"
+        ],
+        [
+          "Tabs",
+          "screen"
+        ],
+        [
+          "Slippers"
+        ],
+        [
+          "Nostrils"
+        ],
+        [
+          "Ears"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-bedroom-hotel-blanket",
+    "text": "Name something you might fetch if a spare room is too cold for a guest.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Blanket",
+        "extra blanket",
+        "throw",
+        "rug"
+      ],
+      [
+        "Heater",
+        "space heater",
+        "portable heater",
+        "fan heater"
+      ],
+      [
+        "Hot water bottle",
+        "heat pack",
+        "wheat bag"
+      ],
+      [
+        "Duvet",
+        "doona",
+        "comforter",
+        "quilt",
+        "eiderdown"
+      ],
+      [
+        "Electric blanket",
+        "heated blanket"
+      ],
+      [
+        "Socks",
+        "warm socks",
+        "bed socks"
+      ],
+      [
+        "Jumper",
+        "sweater",
+        "hoodie",
+        "pullover"
+      ],
+      [
+        "Pyjamas",
+        "pajamas",
+        "pjs"
+      ],
+      [
+        "Extra pillow",
+        "pillow"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Hot drink",
+          "tea",
+          "warm drink",
+          "hot chocolate"
+        ],
+        [
+          "Slippers"
+        ],
+        [
+          "Dressing gown",
+          "robe",
+          "bathrobe"
+        ],
+        [
+          "Sleeping bag"
+        ],
+        [
+          "Draught stopper",
+          "draft stopper",
+          "door snake"
+        ],
+        [
+          "Thermostat",
+          "turn up the heating",
+          "heating"
+        ],
+        [
+          "Beanie",
+          "hat",
+          "woolly hat"
+        ],
+        [
+          "Towel",
+          "towels"
+        ],
+        [
+          "Jacket",
+          "coat"
+        ],
+        [
+          "Fleece"
+        ],
+        [
+          "Sheets",
+          "flannel sheets"
+        ],
+        [
+          "Oil heater",
+          "radiator"
+        ]
+      ],
+      "treetop": [
+        [
+          "Dog",
+          "pet",
+          "cat"
+        ],
+        [
+          "Candle",
+          "candles"
+        ],
+        [
+          "Gloves",
+          "mittens"
+        ],
+        [
+          "Scarf"
+        ],
+        [
+          "Tape for windows",
+          "window insulation",
+          "plastic film"
+        ],
+        [
+          "Hot soup",
+          "soup"
+        ],
+        [
+          "Thermal underwear",
+          "thermals",
+          "long johns"
+        ],
+        [
+          "Curtains",
+          "thick curtains"
+        ],
+        [
+          "Rug for floor",
+          "floor rug"
+        ],
+        [
+          "Leggings",
+          "tights"
+        ],
+        [
+          "Wine",
+          "whisky",
+          "brandy"
+        ],
+        [
+          "Electric throw"
+        ]
+      ],
+      "grounded": [
+        [
+          "Fireplace",
+          "wood",
+          "firewood"
+        ],
+        [
+          "Hair dryer",
+          "hairdryer"
+        ],
+        [
+          "Bricks",
+          "warm brick"
+        ],
+        [
+          "Space blanket",
+          "foil blanket"
+        ],
+        [
+          "Tent"
+        ],
+        [
+          "Newspaper"
+        ],
+        [
+          "Cardboard"
+        ],
+        [
+          "Hot rocks"
+        ],
+        [
+          "Sleeping partner",
+          "cuddle"
+        ],
+        [
+          "Bubble wrap"
+        ],
+        [
+          "Air fryer"
+        ],
+        [
+          "Tea light"
+        ],
+        [
+          "Electric fan"
+        ],
+        [
+          "Ski suit",
+          "onesie"
+        ],
+        [
+          "Heat lamp"
+        ],
+        [
+          "Hand warmers"
+        ],
+        [
+          "Christmas lights",
+          "fairy lights"
+        ],
+        [
+          "Rice sock"
+        ],
+        [
+          "Microwave"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-luggage-feels-heavy",
+    "text": "Name something that makes a suitcase unexpectedly heavy.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Shoes",
+        "boots",
+        "heels"
+      ],
+      [
+        "Books",
+        "book"
+      ],
+      [
+        "Clothes",
+        "extra clothes",
+        "too many clothes",
+        "outfits"
+      ],
+      [
+        "Toiletries",
+        "shampoo",
+        "liquids",
+        "makeup",
+        "cosmetics"
+      ],
+      [
+        "Souvenirs",
+        "gifts",
+        "presents"
+      ],
+      [
+        "Laptop",
+        "computer",
+        "tablet"
+      ],
+      [
+        "Alcohol",
+        "wine",
+        "bottles",
+        "booze"
+      ],
+      [
+        "Food",
+        "snacks",
+        "chocolate"
+      ],
+      [
+        "Jeans",
+        "denim"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Hair dryer",
+          "hairdryer",
+          "straightener",
+          "hair tools"
+        ],
+        [
+          "Jackets",
+          "coats",
+          "jumpers",
+          "sweaters"
+        ],
+        [
+          "Towels",
+          "towel"
+        ],
+        [
+          "Rocks",
+          "stones",
+          "shells"
+        ],
+        [
+          "Electronics",
+          "chargers",
+          "cables"
+        ],
+        [
+          "Water bottle",
+          "water"
+        ],
+        [
+          "Jewellery",
+          "jewelry"
+        ],
+        [
+          "Perfume"
+        ],
+        [
+          "Sand"
+        ],
+        [
+          "Wet clothes",
+          "dirty laundry",
+          "laundry"
+        ],
+        [
+          "Magazines",
+          "papers"
+        ],
+        [
+          "Camera",
+          "camera gear"
+        ]
+      ],
+      "treetop": [
+        [
+          "Spouse's stuff",
+          "partner's things",
+          "wife's clothes"
+        ],
+        [
+          "Pillow"
+        ],
+        [
+          "Medication",
+          "medicine"
+        ],
+        [
+          "Tins",
+          "canned food",
+          "cans"
+        ],
+        [
+          "Coffee"
+        ],
+        [
+          "Bedding",
+          "blanket"
+        ],
+        [
+          "Board games",
+          "games"
+        ],
+        [
+          "Kettle"
+        ],
+        [
+          "Iron"
+        ],
+        [
+          "Toys",
+          "kids' toys"
+        ],
+        [
+          "Cheese"
+        ],
+        [
+          "Hiking gear",
+          "equipment"
+        ]
+      ],
+      "grounded": [
+        [
+          "Cat",
+          "pet",
+          "stowaway"
+        ],
+        [
+          "Brick",
+          "prank"
+        ],
+        [
+          "Bowling ball"
+        ],
+        [
+          "Dumbbells",
+          "weights"
+        ],
+        [
+          "Kid",
+          "child"
+        ],
+        [
+          "Sword"
+        ],
+        [
+          "Golf clubs"
+        ],
+        [
+          "Dog food"
+        ],
+        [
+          "Instrument",
+          "guitar"
+        ],
+        [
+          "Gold",
+          "cash"
+        ],
+        [
+          "Vinyl records",
+          "records"
+        ],
+        [
+          "Rice cooker"
+        ],
+        [
+          "Snow globe"
+        ],
+        [
+          "Olive oil"
+        ],
+        [
+          "Spices"
+        ],
+        [
+          "Coconut"
+        ],
+        [
+          "Ceramic",
+          "pottery",
+          "plates"
+        ],
+        [
+          "Ski boots"
+        ],
+        [
+          "Paperwork",
+          "documents"
+        ],
+        [
+          "Broken wheel",
+          "the case itself"
+        ],
+        [
+          "Pineapple"
+        ],
+        [
+          "Marble statue"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-left-in-pocket",
+    "text": "Name something you are likely to find in a pocket before washing clothes.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Tissue",
+        "tissues",
+        "kleenex",
+        "hanky"
+      ],
+      [
+        "Coins",
+        "change",
+        "money",
+        "cash",
+        "note",
+        "banknote"
+      ],
+      [
+        "Receipt",
+        "receipts"
+      ],
+      [
+        "Keys",
+        "key"
+      ],
+      [
+        "Lip balm",
+        "chapstick",
+        "lip gloss",
+        "lipstick"
+      ],
+      [
+        "Pen",
+        "biro"
+      ],
+      [
+        "Sweet wrapper",
+        "wrapper",
+        "candy wrapper",
+        "gum wrapper"
+      ],
+      [
+        "Phone",
+        "mobile"
+      ],
+      [
+        "Gum",
+        "chewing gum"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Hair tie",
+          "hair band",
+          "scrunchie",
+          "hair elastic"
+        ],
+        [
+          "Lint",
+          "fluff",
+          "pocket fluff"
+        ],
+        [
+          "Sweets",
+          "candy",
+          "lollies",
+          "mints"
+        ],
+        [
+          "Bank card",
+          "credit card",
+          "card",
+          "debit card"
+        ],
+        [
+          "Ticket",
+          "bus ticket",
+          "train ticket"
+        ],
+        [
+          "Earbuds",
+          "headphones",
+          "airpods"
+        ],
+        [
+          "Paper",
+          "shopping list",
+          "note paper"
+        ],
+        [
+          "Lighter"
+        ],
+        [
+          "Rubbish",
+          "trash"
+        ],
+        [
+          "Bobby pin",
+          "hair clip",
+          "hair pin"
+        ],
+        [
+          "Face mask",
+          "mask"
+        ],
+        [
+          "Dog poo bags",
+          "poop bags",
+          "dog bags"
+        ]
+      ],
+      "treetop": [
+        [
+          "Stone",
+          "rock",
+          "pebble"
+        ],
+        [
+          "Crayon"
+        ],
+        [
+          "Lego",
+          "toy"
+        ],
+        [
+          "Business card"
+        ],
+        [
+          "Hand sanitiser",
+          "hand sanitizer"
+        ],
+        [
+          "Cigarettes",
+          "cigarette"
+        ],
+        [
+          "Dog treats"
+        ],
+        [
+          "Sand"
+        ],
+        [
+          "Battery"
+        ],
+        [
+          "Shell",
+          "seashell"
+        ],
+        [
+          "Usb stick",
+          "flash drive"
+        ],
+        [
+          "Napkin",
+          "serviette"
+        ]
+      ],
+      "grounded": [
+        [
+          "Wedding ring",
+          "ring"
+        ],
+        [
+          "Love letter"
+        ],
+        [
+          "Lottery ticket"
+        ],
+        [
+          "Screw",
+          "nail",
+          "bolt"
+        ],
+        [
+          "Sock"
+        ],
+        [
+          "Leaf",
+          "leaves"
+        ],
+        [
+          "Chocolate bar"
+        ],
+        [
+          "Tooth",
+          "baby tooth"
+        ],
+        [
+          "Mouse",
+          "bug"
+        ],
+        [
+          "Snail"
+        ],
+        [
+          "Seeds"
+        ],
+        [
+          "Fortune cookie paper"
+        ],
+        [
+          "Plectrum",
+          "guitar pick"
+        ],
+        [
+          "Golf tee"
+        ],
+        [
+          "Paper clip"
+        ],
+        [
+          "Matches"
+        ],
+        [
+          "Movie stub"
+        ],
+        [
+          "Guitar string"
+        ],
+        [
+          "Cheese"
+        ],
+        [
+          "Bottle cap"
+        ],
+        [
+          "Shopping trolley coin",
+          "trolley token"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-living-room-evening-noise",
+    "text": "Name a noise from another room that tells you someone is home.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Television",
+        "tv",
+        "telly"
+      ],
+      [
+        "Footsteps",
+        "walking",
+        "stomping"
+      ],
+      [
+        "Talking",
+        "voices",
+        "chatting",
+        "on the phone"
+      ],
+      [
+        "Music",
+        "singing"
+      ],
+      [
+        "Door",
+        "door closing",
+        "door slamming",
+        "front door"
+      ],
+      [
+        "Kettle",
+        "kettle boiling"
+      ],
+      [
+        "Shower",
+        "running water",
+        "tap",
+        "toilet flushing",
+        "flush"
+      ],
+      [
+        "Cooking",
+        "pots and pans",
+        "clattering dishes",
+        "dishes"
+      ],
+      [
+        "Laughing",
+        "laughter"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Coughing",
+          "cough",
+          "sneeze",
+          "sneezing"
+        ],
+        [
+          "Keys",
+          "jingling keys",
+          "keys in the door"
+        ],
+        [
+          "Video games",
+          "gaming"
+        ],
+        [
+          "Snoring"
+        ],
+        [
+          "Microwave",
+          "microwave beep"
+        ],
+        [
+          "Dog barking",
+          "dog",
+          "barking"
+        ],
+        [
+          "Cupboard",
+          "cupboards",
+          "cabinet doors"
+        ],
+        [
+          "Fridge door",
+          "fridge"
+        ],
+        [
+          "Vacuum",
+          "vacuum cleaner",
+          "hoover"
+        ],
+        [
+          "Phone ringing",
+          "ringtone"
+        ],
+        [
+          "Typing",
+          "keyboard"
+        ],
+        [
+          "Floor creaking",
+          "creaky floor",
+          "stairs"
+        ]
+      ],
+      "treetop": [
+        [
+          "Washing machine",
+          "dryer"
+        ],
+        [
+          "Hair dryer",
+          "hairdryer"
+        ],
+        [
+          "Blender"
+        ],
+        [
+          "Chair scraping",
+          "chair"
+        ],
+        [
+          "Yelling",
+          "shouting",
+          "arguing"
+        ],
+        [
+          "Radio"
+        ],
+        [
+          "Toilet seat"
+        ],
+        [
+          "Car",
+          "car pulling in"
+        ],
+        [
+          "Bags rustling",
+          "rustling"
+        ],
+        [
+          "Doorbell"
+        ],
+        [
+          "Sigh",
+          "groaning"
+        ],
+        [
+          "Crying",
+          "baby crying"
+        ]
+      ],
+      "grounded": [
+        [
+          "Guitar",
+          "piano",
+          "instrument"
+        ],
+        [
+          "Hammering",
+          "drilling",
+          "diy"
+        ],
+        [
+          "Sewing machine"
+        ],
+        [
+          "Exercise bike",
+          "treadmill"
+        ],
+        [
+          "Ice dispenser",
+          "ice"
+        ],
+        [
+          "Whistling"
+        ],
+        [
+          "Cat meowing",
+          "cat"
+        ],
+        [
+          "Electric toothbrush",
+          "toothbrush"
+        ],
+        [
+          "Fan"
+        ],
+        [
+          "Burp"
+        ],
+        [
+          "Spoon in mug",
+          "stirring"
+        ],
+        [
+          "Garage door"
+        ],
+        [
+          "Alarm clock",
+          "alarm"
+        ],
+        [
+          "Lights switching",
+          "light switch"
+        ],
+        [
+          "Popcorn popping"
+        ],
+        [
+          "Smoke alarm"
+        ],
+        [
+          "Shuffling cards"
+        ],
+        [
+          "Tearing paper"
+        ],
+        [
+          "Zip"
+        ],
+        [
+          "Smell of cooking"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-fingers-stained",
+    "text": "Name something ordinary that can leave colour on your fingertips.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Ink",
+        "pen",
+        "pen ink"
+      ],
+      [
+        "Paint"
+      ],
+      [
+        "Beetroot",
+        "beets",
+        "beet"
+      ],
+      [
+        "Marker",
+        "felt tip",
+        "texta",
+        "sharpie"
+      ],
+      [
+        "Cheese puffs",
+        "cheetos",
+        "chips",
+        "crisps",
+        "cheesy snacks"
+      ],
+      [
+        "Food colouring",
+        "food coloring",
+        "dye",
+        "icing"
+      ],
+      [
+        "Turmeric",
+        "curry",
+        "spices"
+      ],
+      [
+        "Berries",
+        "blueberries",
+        "strawberries",
+        "berry juice"
+      ],
+      [
+        "Hair dye"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Chalk"
+        ],
+        [
+          "Crayon",
+          "crayons"
+        ],
+        [
+          "Newspaper",
+          "newsprint"
+        ],
+        [
+          "Pencil",
+          "graphite",
+          "lead"
+        ],
+        [
+          "Dirt",
+          "soil",
+          "mud"
+        ],
+        [
+          "Grease",
+          "oil",
+          "engine oil"
+        ],
+        [
+          "Nail polish",
+          "nail varnish"
+        ],
+        [
+          "Charcoal"
+        ],
+        [
+          "Cigarettes",
+          "nicotine",
+          "smoking"
+        ],
+        [
+          "Fake tan",
+          "tanning lotion"
+        ],
+        [
+          "Makeup",
+          "lipstick",
+          "foundation"
+        ],
+        [
+          "Coffee",
+          "tea"
+        ]
+      ],
+      "treetop": [
+        [
+          "Pomegranate"
+        ],
+        [
+          "Cherries",
+          "cherry"
+        ],
+        [
+          "Ketchup",
+          "tomato sauce"
+        ],
+        [
+          "Mustard"
+        ],
+        [
+          "Grass"
+        ],
+        [
+          "Rust"
+        ],
+        [
+          "Tie-dye"
+        ],
+        [
+          "Henna"
+        ],
+        [
+          "Oranges",
+          "orange peel"
+        ],
+        [
+          "Carrots",
+          "carrot"
+        ],
+        [
+          "Saffron"
+        ],
+        [
+          "Mulberries"
+        ]
+      ],
+      "grounded": [
+        [
+          "Walnuts",
+          "walnut husks"
+        ],
+        [
+          "Avocado pit"
+        ],
+        [
+          "Shoe polish"
+        ],
+        [
+          "Toner",
+          "printer toner"
+        ],
+        [
+          "Money",
+          "coins"
+        ],
+        [
+          "Copper"
+        ],
+        [
+          "Fruit loops",
+          "cereal"
+        ],
+        [
+          "Popsicle",
+          "ice lolly"
+        ],
+        [
+          "Lipliner"
+        ],
+        [
+          "Soy sauce"
+        ],
+        [
+          "Red wine",
+          "wine"
+        ],
+        [
+          "Blackberries"
+        ],
+        [
+          "Kool-aid",
+          "cordial"
+        ],
+        [
+          "Glow stick"
+        ],
+        [
+          "Highlighter"
+        ],
+        [
+          "Eyeshadow"
+        ],
+        [
+          "Pollen",
+          "lilies"
+        ],
+        [
+          "Paprika"
+        ],
+        [
+          "Ash"
+        ],
+        [
+          "Gun powder",
+          "soot"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-surprise-old-box",
+    "text": "Name something you might find in a box you haven't opened since childhood.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Toys",
+        "toy",
+        "action figures"
+      ],
+      [
+        "Teddy bear",
+        "stuffed animal",
+        "soft toy",
+        "plush",
+        "teddy"
+      ],
+      [
+        "Photos",
+        "photographs",
+        "pictures"
+      ],
+      [
+        "Drawings",
+        "artwork",
+        "paintings",
+        "art"
+      ],
+      [
+        "Schoolwork",
+        "school books",
+        "school reports",
+        "report cards"
+      ],
+      [
+        "Letters",
+        "notes",
+        "birthday cards"
+      ],
+      [
+        "Dolls",
+        "doll",
+        "barbie"
+      ],
+      [
+        "Lego",
+        "building blocks"
+      ],
+      [
+        "Trading cards",
+        "cards",
+        "pokemon cards",
+        "baseball cards"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Comics",
+          "comic books"
+        ],
+        [
+          "Books",
+          "story books"
+        ],
+        [
+          "Old clothes",
+          "clothes",
+          "baby clothes"
+        ],
+        [
+          "Trophies",
+          "medals",
+          "awards",
+          "certificates"
+        ],
+        [
+          "Diary",
+          "journal"
+        ],
+        [
+          "Marbles"
+        ],
+        [
+          "Video games",
+          "games",
+          "game boy"
+        ],
+        [
+          "Stickers",
+          "sticker book"
+        ],
+        [
+          "Jewellery",
+          "jewelry",
+          "necklace"
+        ],
+        [
+          "Board games",
+          "puzzles",
+          "jigsaw"
+        ],
+        [
+          "Cars",
+          "toy cars",
+          "matchbox cars"
+        ],
+        [
+          "Baby teeth",
+          "teeth"
+        ]
+      ],
+      "treetop": [
+        [
+          "Costumes",
+          "dress-up clothes"
+        ],
+        [
+          "Coins",
+          "money",
+          "piggy bank"
+        ],
+        [
+          "Shells",
+          "rocks",
+          "collection"
+        ],
+        [
+          "Posters"
+        ],
+        [
+          "Stamps",
+          "stamp collection"
+        ],
+        [
+          "Mixtapes",
+          "cassettes",
+          "cds"
+        ],
+        [
+          "Yearbook"
+        ],
+        [
+          "Dinosaurs",
+          "toy dinosaurs"
+        ],
+        [
+          "Blanket",
+          "baby blanket",
+          "security blanket"
+        ],
+        [
+          "Hair clips",
+          "hair accessories"
+        ],
+        [
+          "Tamagotchi",
+          "virtual pet"
+        ],
+        [
+          "Spinning top",
+          "yoyo",
+          "yo-yo"
+        ]
+      ],
+      "grounded": [
+        [
+          "Dust",
+          "cobwebs"
+        ],
+        [
+          "Spiders",
+          "bugs",
+          "mice"
+        ],
+        [
+          "Time capsule"
+        ],
+        [
+          "Hospital bracelet"
+        ],
+        [
+          "Lock of hair",
+          "hair"
+        ],
+        [
+          "Christening gown"
+        ],
+        [
+          "Rubber duck"
+        ],
+        [
+          "Bouncy ball"
+        ],
+        [
+          "Slime"
+        ],
+        [
+          "Dried flowers"
+        ],
+        [
+          "Love letters"
+        ],
+        [
+          "Old sweets",
+          "candy"
+        ],
+        [
+          "Dead batteries",
+          "batteries"
+        ],
+        [
+          "Swimming badge"
+        ],
+        [
+          "Tooth fairy note"
+        ],
+        [
+          "Toy soldiers"
+        ],
+        [
+          "Money box"
+        ],
+        [
+          "Glitter"
+        ],
+        [
+          "Kaleidoscope"
+        ],
+        [
+          "Fossil"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-take-to-laundromat",
+    "text": "Besides clothes, name something people take to a laundromat.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Washing powder",
+        "detergent",
+        "laundry detergent",
+        "soap",
+        "washing liquid"
+      ],
+      [
+        "Coins",
+        "change",
+        "money",
+        "quarters",
+        "cash"
+      ],
+      [
+        "Laundry basket",
+        "basket",
+        "hamper",
+        "laundry bag",
+        "bag"
+      ],
+      [
+        "Phone",
+        "mobile"
+      ],
+      [
+        "Book",
+        "magazine",
+        "reading"
+      ],
+      [
+        "Fabric softener",
+        "softener",
+        "conditioner"
+      ],
+      [
+        "Dryer sheets"
+      ],
+      [
+        "Headphones",
+        "earbuds",
+        "airpods"
+      ],
+      [
+        "Snacks",
+        "food"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Drink",
+          "coffee",
+          "water bottle"
+        ],
+        [
+          "Stain remover",
+          "stain spray"
+        ],
+        [
+          "Sheets",
+          "bedding",
+          "duvet",
+          "towels"
+        ],
+        [
+          "Laptop",
+          "tablet",
+          "ipad"
+        ],
+        [
+          "Hangers",
+          "coat hangers"
+        ],
+        [
+          "Card",
+          "bank card",
+          "laundry card"
+        ],
+        [
+          "Bleach"
+        ],
+        [
+          "Friend",
+          "kids",
+          "children"
+        ],
+        [
+          "Wallet",
+          "purse"
+        ],
+        [
+          "Keys"
+        ],
+        [
+          "Charger"
+        ],
+        [
+          "Homework",
+          "work"
+        ]
+      ],
+      "treetop": [
+        [
+          "Trolley",
+          "cart"
+        ],
+        [
+          "Lint roller"
+        ],
+        [
+          "Iron"
+        ],
+        [
+          "Pegs",
+          "clothes pegs"
+        ],
+        [
+          "Puzzle book",
+          "crossword",
+          "sudoku"
+        ],
+        [
+          "Knitting",
+          "crochet"
+        ],
+        [
+          "Blanket"
+        ],
+        [
+          "Dog",
+          "pet"
+        ],
+        [
+          "Music",
+          "speaker"
+        ],
+        [
+          "Mesh bags",
+          "delicates bag"
+        ],
+        [
+          "Sanitiser",
+          "wipes"
+        ],
+        [
+          "Patience"
+        ]
+      ],
+      "grounded": [
+        [
+          "Dog bed"
+        ],
+        [
+          "Shoes",
+          "sneakers"
+        ],
+        [
+          "Sleeping bag"
+        ],
+        [
+          "Pillows"
+        ],
+        [
+          "Curtains"
+        ],
+        [
+          "Rugs",
+          "bath mat"
+        ],
+        [
+          "Stuffed toys",
+          "teddy"
+        ],
+        [
+          "Notebook"
+        ],
+        [
+          "Board game"
+        ],
+        [
+          "Chair"
+        ],
+        [
+          "Ironing board"
+        ],
+        [
+          "Sewing kit"
+        ],
+        [
+          "Rosary"
+        ],
+        [
+          "Lunch"
+        ],
+        [
+          "Tent"
+        ],
+        [
+          "Horse blanket"
+        ],
+        [
+          "Wedding dress"
+        ],
+        [
+          "Yarn",
+          "wool"
+        ],
+        [
+          "Crossword pen"
+        ],
+        [
+          "Scale"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-paper-bag-not-groceries",
+    "text": "Name something you could use a plain paper bag for besides carrying groceries.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Lunch",
+        "lunch bag",
+        "packed lunch"
+      ],
+      [
+        "Rubbish",
+        "bin liner",
+        "trash",
+        "garbage"
+      ],
+      [
+        "Gift bag",
+        "wrap a present",
+        "gift wrap",
+        "wrapping"
+      ],
+      [
+        "Puppet",
+        "paper bag puppet",
+        "craft"
+      ],
+      [
+        "Breathing into",
+        "hyperventilating",
+        "panic attack"
+      ],
+      [
+        "Mask",
+        "cover your face",
+        "disguise",
+        "head"
+      ],
+      [
+        "Recycling",
+        "recycle"
+      ],
+      [
+        "Book cover",
+        "cover books"
+      ],
+      [
+        "Ripening fruit",
+        "ripen bananas",
+        "ripen avocados"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Popcorn",
+          "microwave popcorn"
+        ],
+        [
+          "Storage",
+          "store things"
+        ],
+        [
+          "Popping it",
+          "pop it",
+          "make a bang"
+        ],
+        [
+          "Lunch for kids"
+        ],
+        [
+          "Starting a fire",
+          "kindling",
+          "fire starter"
+        ],
+        [
+          "Drawing",
+          "drawing paper",
+          "art"
+        ],
+        [
+          "Packing",
+          "padding",
+          "packing material"
+        ],
+        [
+          "Compost"
+        ],
+        [
+          "Sick bag",
+          "vomit bag",
+          "barf bag"
+        ],
+        [
+          "Shopping",
+          "carrying things"
+        ],
+        [
+          "Mushrooms",
+          "storing mushrooms"
+        ],
+        [
+          "Leaves",
+          "garden waste"
+        ]
+      ],
+      "treetop": [
+        [
+          "Lantern",
+          "luminary",
+          "candle bag"
+        ],
+        [
+          "Shaking chicken",
+          "coating chicken",
+          "season food",
+          "flour"
+        ],
+        [
+          "Wrapping parcels",
+          "parcel"
+        ],
+        [
+          "Hat"
+        ],
+        [
+          "Bread",
+          "storing bread"
+        ],
+        [
+          "Seed storage",
+          "seeds"
+        ],
+        [
+          "Draining fried food",
+          "blotting grease"
+        ],
+        [
+          "Halloween bag",
+          "trick or treat"
+        ],
+        [
+          "Kite"
+        ],
+        [
+          "Party bag",
+          "loot bag"
+        ],
+        [
+          "Dog poo",
+          "dog waste"
+        ],
+        [
+          "Origami",
+          "paper craft"
+        ]
+      ],
+      "grounded": [
+        [
+          "Catch a spider",
+          "trap a bug"
+        ],
+        [
+          "Lining a cat tray",
+          "litter"
+        ],
+        [
+          "Shoe shine",
+          "polish"
+        ],
+        [
+          "Ironing wax",
+          "remove wax"
+        ],
+        [
+          "Pinata"
+        ],
+        [
+          "Drying herbs",
+          "herbs"
+        ],
+        [
+          "Map"
+        ],
+        [
+          "Notepad",
+          "shopping list"
+        ],
+        [
+          "Fan"
+        ],
+        [
+          "Hand puppet show"
+        ],
+        [
+          "Bag of tricks"
+        ],
+        [
+          "Lining a drawer",
+          "drawer liner"
+        ],
+        [
+          "Gift tag"
+        ],
+        [
+          "Wig"
+        ],
+        [
+          "Snow mask"
+        ],
+        [
+          "Kindling for a bbq"
+        ],
+        [
+          "Covering a cast"
+        ],
+        [
+          "Envelope"
+        ],
+        [
+          "Scoring a game"
+        ],
+        [
+          "Pattern paper",
+          "sewing pattern"
+        ],
+        [
+          "Dust cover"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-water-splash-sink",
+    "text": "Name something you might wipe dry after splashing water at a sink.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Counter",
+        "countertop",
+        "bench",
+        "benchtop",
+        "worktop"
+      ],
+      [
+        "Floor",
+        "tiles"
+      ],
+      [
+        "Hands"
+      ],
+      [
+        "Face"
+      ],
+      [
+        "Mirror"
+      ],
+      [
+        "Shirt",
+        "clothes",
+        "top",
+        "t-shirt"
+      ],
+      [
+        "Tap",
+        "taps",
+        "faucet"
+      ],
+      [
+        "Sink",
+        "basin",
+        "sink rim"
+      ],
+      [
+        "Splashback",
+        "backsplash",
+        "wall"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Glasses",
+          "spectacles"
+        ],
+        [
+          "Phone",
+          "mobile"
+        ],
+        [
+          "Arms",
+          "sleeves"
+        ],
+        [
+          "Pants",
+          "trousers",
+          "jeans"
+        ],
+        [
+          "Toothbrush",
+          "toothbrush holder"
+        ],
+        [
+          "Soap dispenser",
+          "soap"
+        ],
+        [
+          "Towel rail",
+          "towel"
+        ],
+        [
+          "Shoes",
+          "feet",
+          "socks"
+        ],
+        [
+          "Bath mat",
+          "mat",
+          "rug"
+        ],
+        [
+          "Cabinet",
+          "vanity",
+          "cupboard"
+        ],
+        [
+          "Window"
+        ],
+        [
+          "Dishes",
+          "plates",
+          "cups"
+        ]
+      ],
+      "treetop": [
+        [
+          "Hair"
+        ],
+        [
+          "Watch"
+        ],
+        [
+          "Makeup"
+        ],
+        [
+          "Light switch",
+          "switch"
+        ],
+        [
+          "Toilet seat"
+        ],
+        [
+          "Chopping board"
+        ],
+        [
+          "Kettle"
+        ],
+        [
+          "Dish rack",
+          "drying rack"
+        ],
+        [
+          "Toaster"
+        ],
+        [
+          "Bottles",
+          "toiletries"
+        ],
+        [
+          "Cat",
+          "dog",
+          "pet"
+        ],
+        [
+          "Window sill",
+          "windowsill"
+        ]
+      ],
+      "grounded": [
+        [
+          "Wallet"
+        ],
+        [
+          "Laptop"
+        ],
+        [
+          "Book"
+        ],
+        [
+          "Baby"
+        ],
+        [
+          "Toilet roll",
+          "toilet paper"
+        ],
+        [
+          "Electric toothbrush charger"
+        ],
+        [
+          "Hair dryer",
+          "hairdryer"
+        ],
+        [
+          "Bathroom scale",
+          "scale"
+        ],
+        [
+          "Cooktop",
+          "stove"
+        ],
+        [
+          "Fridge"
+        ],
+        [
+          "Shaver",
+          "razor"
+        ],
+        [
+          "Plant",
+          "plants"
+        ],
+        [
+          "Picture frame"
+        ],
+        [
+          "Speaker"
+        ],
+        [
+          "Microwave"
+        ],
+        [
+          "Letters",
+          "mail"
+        ],
+        [
+          "Bread"
+        ],
+        [
+          "Dog bowl"
+        ],
+        [
+          "Ceiling"
+        ],
+        [
+          "Remote"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-front-window-home",
+    "text": "Name something people put in a front window for passers-by to see.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Christmas decorations",
+        "decorations",
+        "christmas tree",
+        "tree"
+      ],
+      [
+        "Plants",
+        "flowers",
+        "pot plant"
+      ],
+      [
+        "Lights",
+        "fairy lights",
+        "christmas lights"
+      ],
+      [
+        "Sign",
+        "poster",
+        "notice"
+      ],
+      [
+        "Candles",
+        "candle"
+      ],
+      [
+        "Flag"
+      ],
+      [
+        "Halloween decorations",
+        "pumpkin",
+        "jack-o-lantern"
+      ],
+      [
+        "Teddy bear",
+        "stuffed animal",
+        "soft toy"
+      ],
+      [
+        "Ornaments",
+        "figurine",
+        "vase",
+        "ornament"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Cat",
+          "pet",
+          "dog"
+        ],
+        [
+          "Artwork",
+          "drawing",
+          "painting",
+          "kids' drawings"
+        ],
+        [
+          "For sale sign",
+          "for sale"
+        ],
+        [
+          "Rainbow",
+          "rainbow drawing"
+        ],
+        [
+          "Neighbourhood watch sticker",
+          "security sign",
+          "alarm sticker"
+        ],
+        [
+          "Curtains",
+          "lace curtains",
+          "blinds"
+        ],
+        [
+          "Wreath"
+        ],
+        [
+          "Photos",
+          "photographs"
+        ],
+        [
+          "Mannequin"
+        ],
+        [
+          "Lamp"
+        ],
+        [
+          "Stickers",
+          "window stickers"
+        ],
+        [
+          "Beware of dog sign",
+          "beware of dog"
+        ]
+      ],
+      "treetop": [
+        [
+          "Political sign",
+          "election poster"
+        ],
+        [
+          "Menorah",
+          "diwali lamps",
+          "diya"
+        ],
+        [
+          "Stained glass",
+          "suncatcher"
+        ],
+        [
+          "Crystals",
+          "crystal"
+        ],
+        [
+          "Model",
+          "model ship",
+          "model car"
+        ],
+        [
+          "Birthday banner",
+          "banner"
+        ],
+        [
+          "Easter decorations",
+          "easter eggs"
+        ],
+        [
+          "Snow spray",
+          "fake snow"
+        ],
+        [
+          "Bunting"
+        ],
+        [
+          "Books"
+        ],
+        [
+          "Garden gnome",
+          "gnome"
+        ],
+        [
+          "Welcome sign"
+        ]
+      ],
+      "grounded": [
+        [
+          "Message for postman",
+          "note for delivery"
+        ],
+        [
+          "Skeleton"
+        ],
+        [
+          "Shark"
+        ],
+        [
+          "Ghost"
+        ],
+        [
+          "Lava lamp"
+        ],
+        [
+          "Neon sign"
+        ],
+        [
+          "Halloween spider"
+        ],
+        [
+          "Baby on board"
+        ],
+        [
+          "Funny note",
+          "joke"
+        ],
+        [
+          "Wind chime"
+        ],
+        [
+          "Missing cat poster"
+        ],
+        [
+          "Thank you note",
+          "thank you sign"
+        ],
+        [
+          "Award",
+          "trophy"
+        ],
+        [
+          "Sports scarf",
+          "team jersey"
+        ],
+        [
+          "Bird feeder"
+        ],
+        [
+          "Aquarium",
+          "fish tank"
+        ],
+        [
+          "Disco ball"
+        ],
+        [
+          "Clock"
+        ],
+        [
+          "Dream catcher"
+        ],
+        [
+          "Puppet"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-smell-to-wake-up",
+    "text": "Name a smell that might make someone want to get out of bed.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Coffee",
+        "fresh coffee",
+        "brewing coffee"
+      ],
+      [
+        "Bacon",
+        "frying bacon"
+      ],
+      [
+        "Fresh bread",
+        "baking bread",
+        "bread"
+      ],
+      [
+        "Pancakes",
+        "pancake"
+      ],
+      [
+        "Toast",
+        "burnt toast"
+      ],
+      [
+        "Breakfast",
+        "cooking breakfast",
+        "food"
+      ],
+      [
+        "Smoke",
+        "fire",
+        "burning"
+      ],
+      [
+        "Eggs",
+        "fried eggs"
+      ],
+      [
+        "Cinnamon rolls",
+        "cinnamon buns",
+        "cinnamon"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Sausages",
+          "sausage",
+          "breakfast sausage"
+        ],
+        [
+          "Waffles"
+        ],
+        [
+          "Muffins",
+          "baking",
+          "cakes",
+          "cookies"
+        ],
+        [
+          "Croissants",
+          "pastries",
+          "pastry"
+        ],
+        [
+          "Fresh air",
+          "morning air",
+          "rain"
+        ],
+        [
+          "Gas",
+          "gas leak"
+        ],
+        [
+          "Tea",
+          "hot tea"
+        ],
+        [
+          "Garlic",
+          "onions",
+          "frying onions"
+        ],
+        [
+          "Hot chocolate",
+          "cocoa"
+        ],
+        [
+          "Doughnuts",
+          "donuts"
+        ],
+        [
+          "Flowers",
+          "roses"
+        ],
+        [
+          "French toast"
+        ]
+      ],
+      "treetop": [
+        [
+          "Something burning"
+        ],
+        [
+          "Perfume",
+          "cologne"
+        ],
+        [
+          "Fresh cut grass",
+          "grass"
+        ],
+        [
+          "Barbecue",
+          "bbq"
+        ],
+        [
+          "Vanilla"
+        ],
+        [
+          "Laundry",
+          "clean washing"
+        ],
+        [
+          "Dog poo",
+          "poop",
+          "vomit",
+          "sick"
+        ],
+        [
+          "Popcorn"
+        ],
+        [
+          "Porridge",
+          "oatmeal"
+        ],
+        [
+          "Citrus",
+          "oranges"
+        ],
+        [
+          "Pine",
+          "christmas tree"
+        ],
+        [
+          "Sea air",
+          "ocean"
+        ]
+      ],
+      "grounded": [
+        [
+          "Curry"
+        ],
+        [
+          "Pizza"
+        ],
+        [
+          "Hash browns"
+        ],
+        [
+          "Maple syrup",
+          "syrup"
+        ],
+        [
+          "Chocolate"
+        ],
+        [
+          "Cheese"
+        ],
+        [
+          "Mint"
+        ],
+        [
+          "Petrol",
+          "gasoline"
+        ],
+        [
+          "Smelly feet",
+          "feet"
+        ],
+        [
+          "Partner's breath",
+          "morning breath"
+        ],
+        [
+          "Cat litter"
+        ],
+        [
+          "Garbage",
+          "rubbish",
+          "bin"
+        ],
+        [
+          "Bonfire"
+        ],
+        [
+          "Sunscreen"
+        ],
+        [
+          "Rotten egg"
+        ],
+        [
+          "Bagels"
+        ],
+        [
+          "Cookies baking"
+        ],
+        [
+          "Nutella"
+        ],
+        [
+          "Fish"
+        ],
+        [
+          "Sunrise"
+        ],
+        [
+          "Lavender"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-chewing-sound",
+    "text": "Name a snack that is difficult to eat quietly.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Chips",
+        "crisps",
+        "potato chips"
+      ],
+      [
+        "Popcorn"
+      ],
+      [
+        "Crackers",
+        "cracker"
+      ],
+      [
+        "Apple",
+        "apples"
+      ],
+      [
+        "Carrots",
+        "carrot sticks",
+        "carrot"
+      ],
+      [
+        "Pretzels",
+        "pretzel"
+      ],
+      [
+        "Nuts",
+        "almonds",
+        "peanuts",
+        "cashews"
+      ],
+      [
+        "Celery"
+      ],
+      [
+        "Hard sweets",
+        "hard candy",
+        "boiled sweets",
+        "lollies"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Corn chips",
+          "tortilla chips",
+          "doritos",
+          "nachos"
+        ],
+        [
+          "Rice crackers",
+          "rice cakes"
+        ],
+        [
+          "Biscuits",
+          "cookies"
+        ],
+        [
+          "Crunchy cereal",
+          "cereal",
+          "granola"
+        ],
+        [
+          "Ice",
+          "ice cubes"
+        ],
+        [
+          "Peanut brittle",
+          "brittle",
+          "toffee"
+        ],
+        [
+          "Chocolate bar",
+          "candy bar",
+          "crunchie"
+        ],
+        [
+          "Cucumber"
+        ],
+        [
+          "Toast"
+        ],
+        [
+          "Pork rinds",
+          "crackling",
+          "pork crackling"
+        ],
+        [
+          "Cheese puffs",
+          "cheetos"
+        ],
+        [
+          "Chewing gum",
+          "gum"
+        ]
+      ],
+      "treetop": [
+        [
+          "Seeds",
+          "sunflower seeds"
+        ],
+        [
+          "Pickles",
+          "pickle"
+        ],
+        [
+          "Granola bar",
+          "muesli bar",
+          "cereal bar"
+        ],
+        [
+          "Wafers",
+          "wafer"
+        ],
+        [
+          "Grapes"
+        ],
+        [
+          "Pita chips",
+          "bagel chips"
+        ],
+        [
+          "Water crackers"
+        ],
+        [
+          "Rice bubbles",
+          "rice krispies"
+        ],
+        [
+          "Celery sticks with peanut butter",
+          "ants on a log"
+        ],
+        [
+          "Radish"
+        ],
+        [
+          "Prawn crackers"
+        ],
+        [
+          "Dried peas",
+          "wasabi peas"
+        ]
+      ],
+      "grounded": [
+        [
+          "Corn on the cob",
+          "corn"
+        ],
+        [
+          "Crunchy peanut butter"
+        ],
+        [
+          "Raw onion"
+        ],
+        [
+          "Jellybeans"
+        ],
+        [
+          "Gingerbread"
+        ],
+        [
+          "Pomegranate"
+        ],
+        [
+          "Melba toast"
+        ],
+        [
+          "Seaweed snacks",
+          "nori"
+        ],
+        [
+          "Bagel"
+        ],
+        [
+          "Ice cream cone",
+          "waffle cone"
+        ],
+        [
+          "Baby carrots"
+        ],
+        [
+          "Dried fruit"
+        ],
+        [
+          "Watermelon"
+        ],
+        [
+          "Lettuce"
+        ],
+        [
+          "Pistachios"
+        ],
+        [
+          "Croutons"
+        ],
+        [
+          "Macaroon",
+          "macaron"
+        ],
+        [
+          "Fortune cookie"
+        ],
+        [
+          "Lollipop"
+        ],
+        [
+          "Pear"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-picnic-weather-turns",
+    "text": "Rain starts during a picnic. Name something people rescue first.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Food",
+        "sandwiches",
+        "the food"
+      ],
+      [
+        "Phone",
+        "mobile",
+        "phones"
+      ],
+      [
+        "Blanket",
+        "picnic blanket",
+        "rug"
+      ],
+      [
+        "Kids",
+        "children",
+        "baby"
+      ],
+      [
+        "Bag",
+        "bags",
+        "backpack",
+        "handbag"
+      ],
+      [
+        "Picnic basket",
+        "basket",
+        "hamper"
+      ],
+      [
+        "Drinks",
+        "bottles"
+      ],
+      [
+        "Cake",
+        "dessert"
+      ],
+      [
+        "Esky",
+        "cooler",
+        "cool box",
+        "chilly bin"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Electronics",
+          "camera",
+          "speaker"
+        ],
+        [
+          "Book",
+          "books"
+        ],
+        [
+          "Chips",
+          "crisps",
+          "snacks"
+        ],
+        [
+          "Plates",
+          "paper plates",
+          "cutlery"
+        ],
+        [
+          "Dog",
+          "pet"
+        ],
+        [
+          "Wallet",
+          "purse"
+        ],
+        [
+          "Keys"
+        ],
+        [
+          "Jacket",
+          "coat",
+          "jumper"
+        ],
+        [
+          "Umbrella"
+        ],
+        [
+          "Chairs",
+          "camping chairs"
+        ],
+        [
+          "Bread"
+        ],
+        [
+          "Shoes"
+        ]
+      ],
+      "treetop": [
+        [
+          "Fruit"
+        ],
+        [
+          "Tablet",
+          "laptop",
+          "ipad"
+        ],
+        [
+          "Napkins",
+          "paper towels"
+        ],
+        [
+          "Sunglasses"
+        ],
+        [
+          "Cushions",
+          "pillows"
+        ],
+        [
+          "Elderly",
+          "grandma",
+          "grandparents"
+        ],
+        [
+          "Hat"
+        ],
+        [
+          "Sunscreen"
+        ],
+        [
+          "Wine"
+        ],
+        [
+          "Cheese"
+        ],
+        [
+          "Games",
+          "frisbee",
+          "ball"
+        ],
+        [
+          "Guitar"
+        ]
+      ],
+      "grounded": [
+        [
+          "Hair",
+          "hairstyle"
+        ],
+        [
+          "Makeup"
+        ],
+        [
+          "Birthday candles"
+        ],
+        [
+          "Fire",
+          "bbq",
+          "barbecue"
+        ],
+        [
+          "Kite"
+        ],
+        [
+          "Shopping"
+        ],
+        [
+          "Newspaper"
+        ],
+        [
+          "Toys"
+        ],
+        [
+          "Flowers"
+        ],
+        [
+          "Gazebo"
+        ],
+        [
+          "Cards",
+          "playing cards"
+        ],
+        [
+          "Radio"
+        ],
+        [
+          "Sandwich bags"
+        ],
+        [
+          "Marshmallows"
+        ],
+        [
+          "Pie"
+        ],
+        [
+          "Watermelon"
+        ],
+        [
+          "Tea"
+        ],
+        [
+          "Medicine"
+        ],
+        [
+          "Map"
+        ],
+        [
+          "Sketchbook"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-breakfast-for-dinner",
+    "text": "Name a breakfast food people might make for dinner.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Pancakes",
+        "pancake",
+        "hotcakes",
+        "crepes"
+      ],
+      [
+        "Eggs",
+        "scrambled eggs",
+        "fried eggs",
+        "eggs on toast"
+      ],
+      [
+        "Omelette",
+        "omelet",
+        "frittata"
+      ],
+      [
+        "Cereal",
+        "cornflakes"
+      ],
+      [
+        "Bacon",
+        "bacon and eggs"
+      ],
+      [
+        "Waffles",
+        "waffle"
+      ],
+      [
+        "Toast",
+        "toasted bread"
+      ],
+      [
+        "French toast"
+      ],
+      [
+        "Breakfast burrito"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Sausages",
+          "sausage",
+          "breakfast sausage"
+        ],
+        [
+          "Hash browns",
+          "hashbrown",
+          "hash"
+        ],
+        [
+          "Porridge",
+          "oatmeal",
+          "oats"
+        ],
+        [
+          "Fry-up",
+          "full english",
+          "cooked breakfast",
+          "big breakfast"
+        ],
+        [
+          "Eggs benedict"
+        ],
+        [
+          "Avocado toast",
+          "avo toast",
+          "avocado on toast"
+        ],
+        [
+          "Bagel",
+          "bagels"
+        ],
+        [
+          "Baked beans",
+          "beans on toast",
+          "beans"
+        ],
+        [
+          "Breakfast sandwich",
+          "egg sandwich",
+          "bacon sandwich",
+          "bacon butty"
+        ],
+        [
+          "Shakshuka"
+        ],
+        [
+          "Muffins",
+          "english muffin"
+        ],
+        [
+          "Grits"
+        ]
+      ],
+      "treetop": [
+        [
+          "Yoghurt",
+          "yogurt"
+        ],
+        [
+          "Granola",
+          "muesli"
+        ],
+        [
+          "Smoothie"
+        ],
+        [
+          "Croissant",
+          "pastries"
+        ],
+        [
+          "Biscuits and gravy"
+        ],
+        [
+          "Quiche"
+        ],
+        [
+          "Chicken and waffles"
+        ],
+        [
+          "Potatoes",
+          "breakfast potatoes"
+        ],
+        [
+          "Black pudding"
+        ],
+        [
+          "Mushrooms on toast"
+        ],
+        [
+          "Congee",
+          "rice porridge"
+        ],
+        [
+          "Huevos rancheros"
+        ]
+      ],
+      "grounded": [
+        [
+          "Kippers"
+        ],
+        [
+          "Chilaquiles"
+        ],
+        [
+          "Steak and eggs"
+        ],
+        [
+          "Corned beef hash"
+        ],
+        [
+          "Fruit salad"
+        ],
+        [
+          "Poached eggs"
+        ],
+        [
+          "Toad in the hole"
+        ],
+        [
+          "Dutch baby"
+        ],
+        [
+          "Crumpets"
+        ],
+        [
+          "Kedgeree"
+        ],
+        [
+          "Pop tarts"
+        ],
+        [
+          "Breakfast pizza"
+        ],
+        [
+          "Natto"
+        ],
+        [
+          "Bircher"
+        ],
+        [
+          "Miso soup"
+        ],
+        [
+          "Bubble and squeak"
+        ],
+        [
+          "Fried rice"
+        ],
+        [
+          "Cinnamon rolls"
+        ],
+        [
+          "Breakfast casserole"
+        ],
+        [
+          "Egg in a hole"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-food-fork-or-hand",
+    "text": "Name a food some people eat with a fork and others eat with their hands.",
+    "difficulty": "very hard",
+    "answers": [
+      [
+        "Pizza",
+        "pizza slice"
+      ],
+      [
+        "Chicken",
+        "fried chicken",
+        "chicken wings",
+        "wings",
+        "drumsticks"
+      ],
+      [
+        "Chips",
+        "fries",
+        "french fries",
+        "hot chips"
+      ],
+      [
+        "Burger",
+        "hamburger"
+      ],
+      [
+        "Salad",
+        "lettuce"
+      ],
+      [
+        "Fruit",
+        "watermelon",
+        "melon"
+      ],
+      [
+        "Ribs",
+        "spare ribs"
+      ],
+      [
+        "Cake",
+        "cake slice"
+      ],
+      [
+        "Tacos",
+        "taco"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Nachos"
+        ],
+        [
+          "Pie",
+          "quiche"
+        ],
+        [
+          "Sushi"
+        ],
+        [
+          "Corn on the cob",
+          "corn"
+        ],
+        [
+          "Sandwich",
+          "sandwiches",
+          "sub"
+        ],
+        [
+          "Lasagne",
+          "lasagna"
+        ],
+        [
+          "Hot dog"
+        ],
+        [
+          "Asparagus"
+        ],
+        [
+          "Pancakes",
+          "waffles"
+        ],
+        [
+          "Prawns",
+          "shrimp"
+        ],
+        [
+          "Steak"
+        ],
+        [
+          "Rice"
+        ]
+      ],
+      "treetop": [
+        [
+          "Dumplings",
+          "gyoza"
+        ],
+        [
+          "Burrito"
+        ],
+        [
+          "Spring rolls"
+        ],
+        [
+          "Sausages",
+          "sausage"
+        ],
+        [
+          "Cheese"
+        ],
+        [
+          "Spaghetti",
+          "pasta",
+          "noodles"
+        ],
+        [
+          "Quesadilla"
+        ],
+        [
+          "Chicken nuggets",
+          "nuggets"
+        ],
+        [
+          "Pickles"
+        ],
+        [
+          "Strawberries"
+        ],
+        [
+          "Olives"
+        ],
+        [
+          "Fish and chips"
+        ]
+      ],
+      "grounded": [
+        [
+          "Lobster",
+          "crab"
+        ],
+        [
+          "Artichoke"
+        ],
+        [
+          "Mango"
+        ],
+        [
+          "Samosa"
+        ],
+        [
+          "Lamb chops",
+          "chops"
+        ],
+        [
+          "Pierogi"
+        ],
+        [
+          "Tamales"
+        ],
+        [
+          "Bao"
+        ],
+        [
+          "Injera",
+          "curry"
+        ],
+        [
+          "Pita",
+          "kebab"
+        ],
+        [
+          "Croissant"
+        ],
+        [
+          "Doughnut",
+          "donut"
+        ],
+        [
+          "Scotch egg"
+        ],
+        [
+          "Falafel"
+        ],
+        [
+          "Pancake rolls"
+        ],
+        [
+          "Biryani"
+        ],
+        [
+          "Mussels"
+        ],
+        [
+          "Pavlova"
+        ],
+        [
+          "Toast"
+        ],
+        [
+          "Calamari"
+        ],
+        [
+          "Eggs"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-salty-after-dessert",
+    "text": "Name a salty snack you might want after eating something very sweet.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Chips",
+        "crisps",
+        "potato chips"
+      ],
+      [
+        "Pretzels",
+        "pretzel"
+      ],
+      [
+        "Popcorn",
+        "salted popcorn"
+      ],
+      [
+        "Nuts",
+        "peanuts",
+        "salted nuts",
+        "cashews",
+        "almonds"
+      ],
+      [
+        "Crackers",
+        "cracker",
+        "saltines"
+      ],
+      [
+        "Fries",
+        "hot chips",
+        "french fries"
+      ],
+      [
+        "Cheese"
+      ],
+      [
+        "Olives"
+      ],
+      [
+        "Corn chips",
+        "tortilla chips",
+        "nachos",
+        "doritos"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Pickles",
+          "pickle",
+          "gherkin"
+        ],
+        [
+          "Rice crackers"
+        ],
+        [
+          "Beef jerky",
+          "jerky"
+        ],
+        [
+          "Pork rinds",
+          "crackling",
+          "pork scratchings"
+        ],
+        [
+          "Salami",
+          "pepperoni",
+          "sausage"
+        ],
+        [
+          "Cheese puffs",
+          "cheetos"
+        ],
+        [
+          "Pistachios"
+        ],
+        [
+          "Sunflower seeds",
+          "seeds"
+        ],
+        [
+          "Edamame"
+        ],
+        [
+          "Ham"
+        ],
+        [
+          "Bacon"
+        ],
+        [
+          "Toast with butter",
+          "buttered toast"
+        ]
+      ],
+      "treetop": [
+        [
+          "Seaweed snacks",
+          "seaweed",
+          "nori"
+        ],
+        [
+          "Vegemite",
+          "marmite"
+        ],
+        [
+          "Peanut butter"
+        ],
+        [
+          "Biltong"
+        ],
+        [
+          "Soup",
+          "ramen"
+        ],
+        [
+          "Salted caramel"
+        ],
+        [
+          "Pita chips"
+        ],
+        [
+          "Twiglets",
+          "cheese sticks"
+        ],
+        [
+          "Hummus"
+        ],
+        [
+          "Salt and vinegar chips"
+        ],
+        [
+          "Pizza"
+        ],
+        [
+          "Pickled onions"
+        ]
+      ],
+      "grounded": [
+        [
+          "Anchovies"
+        ],
+        [
+          "Feta"
+        ],
+        [
+          "Soy sauce"
+        ],
+        [
+          "Lupini beans"
+        ],
+        [
+          "Wasabi peas"
+        ],
+        [
+          "Dried squid"
+        ],
+        [
+          "Cured meat",
+          "prosciutto"
+        ],
+        [
+          "Chicken salt"
+        ],
+        [
+          "Samosa"
+        ],
+        [
+          "Miso"
+        ],
+        [
+          "Soft pretzel"
+        ],
+        [
+          "Sausage roll"
+        ],
+        [
+          "Capers"
+        ],
+        [
+          "Seasoned egg"
+        ],
+        [
+          "Plain salt",
+          "salt"
+        ],
+        [
+          "Fish sauce"
+        ],
+        [
+          "Oysters"
+        ],
+        [
+          "Smoked salmon"
+        ],
+        [
+          "Instant noodles"
+        ],
+        [
+          "Salted plum"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-cup-too-hot",
+    "text": "You pick up a cup that is too hot. What might you do?",
+    "difficulty": "very easy",
+    "answers": [
+      [
+        "Put it down",
+        "set it down",
+        "drop it",
+        "put it back"
+      ],
+      [
+        "Blow on it",
+        "blow"
+      ],
+      [
+        "Wait",
+        "let it cool",
+        "wait for it to cool"
+      ],
+      [
+        "Hold the handle",
+        "use the handle",
+        "grab the handle"
+      ],
+      [
+        "Swear",
+        "yell",
+        "curse",
+        "ouch"
+      ],
+      [
+        "Switch hands",
+        "swap hands"
+      ],
+      [
+        "Use a napkin",
+        "wrap it in a napkin",
+        "use a tissue"
+      ],
+      [
+        "Use a sleeve",
+        "sleeve over hand",
+        "pull sleeve down"
+      ],
+      [
+        "Add milk",
+        "add cold water",
+        "add ice",
+        "add cold milk"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Run hand under cold water",
+          "cold water on hand",
+          "cool hand"
+        ],
+        [
+          "Shake hand",
+          "wave hand",
+          "shake it off"
+        ],
+        [
+          "Use a towel",
+          "tea towel",
+          "cloth"
+        ],
+        [
+          "Use an oven mitt",
+          "oven glove",
+          "pot holder"
+        ],
+        [
+          "Use a coaster",
+          "coaster"
+        ],
+        [
+          "Pour it into another cup",
+          "change cups",
+          "decant"
+        ],
+        [
+          "Blow on fingers",
+          "blow on hand"
+        ],
+        [
+          "Complain",
+          "tell the barista",
+          "send it back"
+        ],
+        [
+          "Suck fingers",
+          "lick fingers"
+        ],
+        [
+          "Ask for a sleeve",
+          "cup sleeve",
+          "cardboard sleeve"
+        ],
+        [
+          "Spill it",
+          "spill"
+        ],
+        [
+          "Sip slowly",
+          "small sips"
+        ]
+      ],
+      "treetop": [
+        [
+          "Hold the rim",
+          "hold the top"
+        ],
+        [
+          "Use a saucer",
+          "saucer"
+        ],
+        [
+          "Put it in the fridge",
+          "freezer"
+        ],
+        [
+          "Stir it",
+          "stir"
+        ],
+        [
+          "Pour into saucer",
+          "drink from saucer"
+        ],
+        [
+          "Hold with fingertips",
+          "fingertips"
+        ],
+        [
+          "Double cup",
+          "double up cups"
+        ],
+        [
+          "Use a straw"
+        ],
+        [
+          "Put it on the table",
+          "bench"
+        ],
+        [
+          "Ice on fingers",
+          "ice"
+        ],
+        [
+          "Laugh"
+        ],
+        [
+          "Hop",
+          "jump"
+        ]
+      ],
+      "grounded": [
+        [
+          "Throw it"
+        ],
+        [
+          "Pour it out"
+        ],
+        [
+          "Use gloves"
+        ],
+        [
+          "Use my shirt",
+          "shirt"
+        ],
+        [
+          "Ear lobe",
+          "touch earlobe"
+        ],
+        [
+          "Put it in a bowl of ice"
+        ],
+        [
+          "Aloe vera"
+        ],
+        [
+          "Drink it anyway"
+        ],
+        [
+          "Use chopsticks"
+        ],
+        [
+          "Pour it on plant"
+        ],
+        [
+          "Microwave"
+        ],
+        [
+          "Use a cup holder"
+        ],
+        [
+          "Juggle"
+        ],
+        [
+          "Burn cream"
+        ],
+        [
+          "Run to sink"
+        ],
+        [
+          "Use a hat"
+        ],
+        [
+          "Put it on the floor"
+        ],
+        [
+          "Ask someone else to carry it"
+        ],
+        [
+          "Tongs"
+        ],
+        [
+          "Hand fan"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-left-on-food-order",
+    "text": "Name an ingredient people often ask a restaurant to leave off their meal.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Onion",
+        "onions",
+        "red onion"
+      ],
+      [
+        "Pickles",
+        "pickle",
+        "gherkin"
+      ],
+      [
+        "Tomato",
+        "tomatoes"
+      ],
+      [
+        "Cheese"
+      ],
+      [
+        "Mayonnaise",
+        "mayo"
+      ],
+      [
+        "Mushrooms",
+        "mushroom"
+      ],
+      [
+        "Chilli",
+        "chili",
+        "jalapenos",
+        "spice",
+        "hot sauce"
+      ],
+      [
+        "Olives",
+        "olive"
+      ],
+      [
+        "Lettuce",
+        "salad"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Coriander",
+          "cilantro"
+        ],
+        [
+          "Nuts",
+          "peanuts"
+        ],
+        [
+          "Sauce",
+          "dressing",
+          "gravy"
+        ],
+        [
+          "Garlic"
+        ],
+        [
+          "Mustard"
+        ],
+        [
+          "Bacon",
+          "meat"
+        ],
+        [
+          "Peppers",
+          "capsicum",
+          "bell peppers"
+        ],
+        [
+          "Anchovies"
+        ],
+        [
+          "Ketchup",
+          "tomato sauce"
+        ],
+        [
+          "Gluten",
+          "bread",
+          "bun"
+        ],
+        [
+          "Dairy",
+          "cream",
+          "butter",
+          "sour cream"
+        ],
+        [
+          "Avocado",
+          "guacamole"
+        ]
+      ],
+      "treetop": [
+        [
+          "Seafood",
+          "prawns",
+          "shrimp"
+        ],
+        [
+          "Eggs",
+          "egg"
+        ],
+        [
+          "Salt"
+        ],
+        [
+          "Sugar"
+        ],
+        [
+          "Beetroot",
+          "beets"
+        ],
+        [
+          "Pineapple"
+        ],
+        [
+          "Ice"
+        ],
+        [
+          "Cucumber"
+        ],
+        [
+          "Croutons"
+        ],
+        [
+          "Spring onions",
+          "scallions",
+          "green onions"
+        ],
+        [
+          "Beans"
+        ],
+        [
+          "Sesame",
+          "sesame seeds"
+        ]
+      ],
+      "grounded": [
+        [
+          "Parsley"
+        ],
+        [
+          "Pine nuts"
+        ],
+        [
+          "Capers"
+        ],
+        [
+          "Raisins"
+        ],
+        [
+          "Ham"
+        ],
+        [
+          "Corn"
+        ],
+        [
+          "Sprouts",
+          "alfalfa"
+        ],
+        [
+          "Truffle oil"
+        ],
+        [
+          "Mint"
+        ],
+        [
+          "Rocket",
+          "arugula"
+        ],
+        [
+          "Gherkin relish",
+          "relish"
+        ],
+        [
+          "Blue cheese"
+        ],
+        [
+          "Coleslaw"
+        ],
+        [
+          "Fried egg"
+        ],
+        [
+          "Pork"
+        ],
+        [
+          "MSG"
+        ],
+        [
+          "Carrots"
+        ],
+        [
+          "Celery"
+        ],
+        [
+          "Feta"
+        ],
+        [
+          "Basil"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-late-night-food-noise",
+    "text": "Name a kitchen sound that might give away a midnight snack.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Fridge door",
+        "fridge",
+        "opening the fridge"
+      ],
+      [
+        "Microwave",
+        "microwave beep",
+        "beep"
+      ],
+      [
+        "Chip packet",
+        "wrapper",
+        "crinkling",
+        "rustling",
+        "bag rustling"
+      ],
+      [
+        "Crunching",
+        "chewing",
+        "munching"
+      ],
+      [
+        "Cupboard",
+        "cupboard door",
+        "cabinet",
+        "pantry door"
+      ],
+      [
+        "Plates",
+        "dishes",
+        "clinking plates"
+      ],
+      [
+        "Cutlery",
+        "fork",
+        "spoon",
+        "cutlery drawer"
+      ],
+      [
+        "Toaster",
+        "toaster popping"
+      ],
+      [
+        "Kettle",
+        "kettle boiling"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Footsteps",
+          "creaky floor",
+          "stairs"
+        ],
+        [
+          "Tap",
+          "running water",
+          "water"
+        ],
+        [
+          "Pots and pans",
+          "pan",
+          "frying"
+        ],
+        [
+          "Light switch",
+          "lights"
+        ],
+        [
+          "Drawer",
+          "drawer opening"
+        ],
+        [
+          "Can opening",
+          "can",
+          "soda can",
+          "fizz"
+        ],
+        [
+          "Ice",
+          "ice cubes",
+          "ice dispenser"
+        ],
+        [
+          "Glass",
+          "glass clinking"
+        ],
+        [
+          "Dog barking",
+          "dog",
+          "cat"
+        ],
+        [
+          "Knife",
+          "chopping"
+        ],
+        [
+          "Bowl"
+        ],
+        [
+          "Something falling",
+          "dropping something",
+          "crash"
+        ]
+      ],
+      "treetop": [
+        [
+          "Cereal pouring",
+          "cereal",
+          "pouring"
+        ],
+        [
+          "Chair scraping",
+          "chair"
+        ],
+        [
+          "Blender"
+        ],
+        [
+          "Bottle opening",
+          "cork",
+          "bottle cap"
+        ],
+        [
+          "Air fryer"
+        ],
+        [
+          "Foil",
+          "tin foil",
+          "aluminium foil"
+        ],
+        [
+          "Sizzling",
+          "bacon sizzling"
+        ],
+        [
+          "Slurping",
+          "sipping"
+        ],
+        [
+          "Burp"
+        ],
+        [
+          "Smoke alarm"
+        ],
+        [
+          "Freezer door",
+          "freezer"
+        ],
+        [
+          "Oven door",
+          "oven"
+        ]
+      ],
+      "grounded": [
+        [
+          "Popcorn popping",
+          "popcorn"
+        ],
+        [
+          "Can opener"
+        ],
+        [
+          "Grater"
+        ],
+        [
+          "Toaster oven"
+        ],
+        [
+          "Whisk"
+        ],
+        [
+          "Laughing"
+        ],
+        [
+          "Sigh"
+        ],
+        [
+          "Ice cream scoop"
+        ],
+        [
+          "Kid giggling"
+        ],
+        [
+          "Tupperware lid",
+          "tupperware"
+        ],
+        [
+          "Cling film"
+        ],
+        [
+          "Sandwich press"
+        ],
+        [
+          "Peeling banana"
+        ],
+        [
+          "Egg cracking"
+        ],
+        [
+          "Coffee machine"
+        ],
+        [
+          "Whispering"
+        ],
+        [
+          "Stomach rumbling"
+        ],
+        [
+          "Rubbish bin",
+          "bin lid"
+        ],
+        [
+          "Fridge hum"
+        ],
+        [
+          "Spray cream",
+          "whipped cream"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-empty-cereal-box",
+    "text": "What might someone eat instead when they find the cereal box empty?",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Toast",
+        "bread"
+      ],
+      [
+        "Eggs",
+        "scrambled eggs",
+        "fried eggs",
+        "boiled egg"
+      ],
+      [
+        "Another cereal",
+        "different cereal",
+        "other cereal",
+        "second box"
+      ],
+      [
+        "Fruit",
+        "banana",
+        "apple"
+      ],
+      [
+        "Yoghurt",
+        "yogurt"
+      ],
+      [
+        "Porridge",
+        "oatmeal",
+        "oats"
+      ],
+      [
+        "Pancakes",
+        "pancake"
+      ],
+      [
+        "Nothing",
+        "skip breakfast",
+        "go hungry"
+      ],
+      [
+        "Leftovers",
+        "last night's dinner",
+        "cold pizza"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Granola",
+          "muesli"
+        ],
+        [
+          "Bagel",
+          "bagels"
+        ],
+        [
+          "Waffles"
+        ],
+        [
+          "Muesli bar",
+          "cereal bar",
+          "granola bar",
+          "breakfast bar"
+        ],
+        [
+          "Crumpets",
+          "english muffin",
+          "muffin"
+        ],
+        [
+          "Smoothie"
+        ],
+        [
+          "Sandwich"
+        ],
+        [
+          "Bacon"
+        ],
+        [
+          "Biscuits",
+          "cookies"
+        ],
+        [
+          "Croissant",
+          "pastry"
+        ],
+        [
+          "Crackers"
+        ],
+        [
+          "Coffee"
+        ]
+      ],
+      "treetop": [
+        [
+          "Fast food",
+          "drive thru",
+          "mcdonald's"
+        ],
+        [
+          "Chips",
+          "crisps"
+        ],
+        [
+          "Chocolate"
+        ],
+        [
+          "Pop tarts",
+          "toaster pastry"
+        ],
+        [
+          "Rice"
+        ],
+        [
+          "Noodles",
+          "instant noodles",
+          "ramen"
+        ],
+        [
+          "Cheese"
+        ],
+        [
+          "Peanut butter toast"
+        ],
+        [
+          "Avocado toast",
+          "avo toast"
+        ],
+        [
+          "Milk",
+          "glass of milk"
+        ],
+        [
+          "Hash browns"
+        ],
+        [
+          "Baked beans",
+          "beans"
+        ]
+      ],
+      "grounded": [
+        [
+          "Ice cream"
+        ],
+        [
+          "Soup"
+        ],
+        [
+          "Cake"
+        ],
+        [
+          "Dry crackers"
+        ],
+        [
+          "Rice cakes"
+        ],
+        [
+          "Protein shake"
+        ],
+        [
+          "Sausage"
+        ],
+        [
+          "Tea"
+        ],
+        [
+          "Nutella",
+          "chocolate spread"
+        ],
+        [
+          "Cereal dust",
+          "crumbs"
+        ],
+        [
+          "Dog food"
+        ],
+        [
+          "Marshmallows"
+        ],
+        [
+          "French toast"
+        ],
+        [
+          "Porridge sachet"
+        ],
+        [
+          "Chocolate milk"
+        ],
+        [
+          "Pizza"
+        ],
+        [
+          "Fruit salad"
+        ],
+        [
+          "Breakfast at a cafe",
+          "cafe"
+        ],
+        [
+          "Dried fruit"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-drink-straw-no",
+    "text": "Name a drink people often drink through a straw.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Milkshake",
+        "shake",
+        "thickshake"
+      ],
+      [
+        "Smoothie"
+      ],
+      [
+        "Soft drink",
+        "soda",
+        "fizzy drink",
+        "pop",
+        "cola",
+        "coke"
+      ],
+      [
+        "Juice",
+        "orange juice",
+        "fruit juice",
+        "juice box"
+      ],
+      [
+        "Iced coffee",
+        "frappe",
+        "frappuccino",
+        "cold brew"
+      ],
+      [
+        "Bubble tea",
+        "boba",
+        "milk tea"
+      ],
+      [
+        "Cocktail",
+        "mixed drink",
+        "mojito",
+        "pina colada"
+      ],
+      [
+        "Water"
+      ],
+      [
+        "Iced tea"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Lemonade"
+        ],
+        [
+          "Slushie",
+          "slushy",
+          "slurpee",
+          "icee"
+        ],
+        [
+          "Coconut water",
+          "coconut"
+        ],
+        [
+          "Chocolate milk",
+          "milk"
+        ],
+        [
+          "Frozen margarita",
+          "margarita"
+        ],
+        [
+          "Protein shake"
+        ],
+        [
+          "Spider",
+          "ice cream soda",
+          "float"
+        ],
+        [
+          "Energy drink"
+        ],
+        [
+          "Long island iced tea"
+        ],
+        [
+          "Pimms",
+          "punch"
+        ],
+        [
+          "Juice pouch",
+          "capri sun"
+        ],
+        [
+          "Hot chocolate"
+        ]
+      ],
+      "treetop": [
+        [
+          "Matcha latte",
+          "matcha"
+        ],
+        [
+          "Kombucha"
+        ],
+        [
+          "Rum and coke",
+          "vodka cranberry"
+        ],
+        [
+          "Sparkling water",
+          "soda water"
+        ],
+        [
+          "Mocktail"
+        ],
+        [
+          "Yerba mate",
+          "mate"
+        ],
+        [
+          "Ginger beer"
+        ],
+        [
+          "Daiquiri"
+        ],
+        [
+          "Horchata"
+        ],
+        [
+          "Sweet tea"
+        ],
+        [
+          "Tea"
+        ],
+        [
+          "Lassi"
+        ]
+      ],
+      "grounded": [
+        [
+          "Soup"
+        ],
+        [
+          "Beer"
+        ],
+        [
+          "Wine"
+        ],
+        [
+          "Coffee",
+          "hot coffee"
+        ],
+        [
+          "Kefir"
+        ],
+        [
+          "Bone broth"
+        ],
+        [
+          "Breast milk",
+          "baby formula"
+        ],
+        [
+          "Sports drink",
+          "gatorade"
+        ],
+        [
+          "Vegetable juice"
+        ],
+        [
+          "Cider"
+        ],
+        [
+          "Shake from a coconut"
+        ],
+        [
+          "Spritz",
+          "aperol spritz"
+        ],
+        [
+          "Yakult"
+        ],
+        [
+          "Milk tea at a cafe"
+        ],
+        [
+          "Sugarcane juice"
+        ],
+        [
+          "Agua fresca"
+        ],
+        [
+          "Champagne"
+        ],
+        [
+          "Medicine"
+        ],
+        [
+          "Tomato juice"
+        ],
+        [
+          "Gin and tonic"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-bathroom-mirror-fog",
+    "text": "Name something people use to clear a foggy bathroom mirror.",
+    "difficulty": "very easy",
+    "answers": [
+      [
+        "Hand",
+        "hands",
+        "palm",
+        "fingers"
+      ],
+      [
+        "Towel",
+        "bath towel",
+        "hand towel"
+      ],
+      [
+        "Tissue",
+        "toilet paper",
+        "paper towel"
+      ],
+      [
+        "Hair dryer",
+        "hairdryer",
+        "blow dryer"
+      ],
+      [
+        "Cloth",
+        "rag",
+        "face washer",
+        "flannel"
+      ],
+      [
+        "Sleeve",
+        "shirt"
+      ],
+      [
+        "Fan",
+        "extractor fan",
+        "exhaust fan"
+      ],
+      [
+        "Open the window",
+        "window",
+        "open a door",
+        "door"
+      ],
+      [
+        "Squeegee"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Wait",
+          "wait for it",
+          "time"
+        ],
+        [
+          "Arm",
+          "forearm"
+        ],
+        [
+          "Shaving foam",
+          "shaving cream"
+        ],
+        [
+          "Soap",
+          "soap film"
+        ],
+        [
+          "Glass cleaner",
+          "windex",
+          "spray"
+        ],
+        [
+          "Cold water",
+          "turn off hot water"
+        ],
+        [
+          "Anti fog spray",
+          "anti-fog"
+        ],
+        [
+          "Wipe",
+          "wipes"
+        ],
+        [
+          "Dressing gown",
+          "robe",
+          "bathrobe"
+        ],
+        [
+          "Microfibre cloth",
+          "microfiber cloth"
+        ],
+        [
+          "Heater"
+        ],
+        [
+          "Newspaper"
+        ]
+      ],
+      "treetop": [
+        [
+          "T-shirt"
+        ],
+        [
+          "Toothpaste"
+        ],
+        [
+          "Squeegee from shower"
+        ],
+        [
+          "Washcloth",
+          "wash cloth"
+        ],
+        [
+          "Sponge"
+        ],
+        [
+          "Vinegar"
+        ],
+        [
+          "Air conditioning",
+          "aircon"
+        ],
+        [
+          "Hairspray"
+        ],
+        [
+          "Elbow"
+        ],
+        [
+          "Sock"
+        ],
+        [
+          "Baby wipe"
+        ],
+        [
+          "Shampoo"
+        ]
+      ],
+      "grounded": [
+        [
+          "Potato"
+        ],
+        [
+          "Dish soap"
+        ],
+        [
+          "Car demister"
+        ],
+        [
+          "Rubbing alcohol"
+        ],
+        [
+          "Credit card"
+        ],
+        [
+          "Ruler"
+        ],
+        [
+          "Pillowcase"
+        ],
+        [
+          "Bath mat"
+        ],
+        [
+          "Knife"
+        ],
+        [
+          "Cooking oil"
+        ],
+        [
+          "Window wiper"
+        ],
+        [
+          "Leaf blower"
+        ],
+        [
+          "Jumper"
+        ],
+        [
+          "Hat"
+        ],
+        [
+          "Heated mirror pad",
+          "mirror heater"
+        ],
+        [
+          "Candle"
+        ],
+        [
+          "Fan heater"
+        ],
+        [
+          "Vodka"
+        ],
+        [
+          "Lemon"
+        ],
+        [
+          "Cat"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-umbrella-saves-item",
+    "text": "If your umbrella could keep only one thing dry besides you, what would it be?",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Phone",
+        "mobile",
+        "cell phone"
+      ],
+      [
+        "Bag",
+        "handbag",
+        "backpack",
+        "purse"
+      ],
+      [
+        "Hair",
+        "hairstyle"
+      ],
+      [
+        "Child",
+        "kid",
+        "baby",
+        "children"
+      ],
+      [
+        "Dog",
+        "pet",
+        "cat"
+      ],
+      [
+        "Shoes",
+        "feet",
+        "boots"
+      ],
+      [
+        "Laptop",
+        "computer",
+        "tablet"
+      ],
+      [
+        "Wallet",
+        "money"
+      ],
+      [
+        "Partner",
+        "spouse",
+        "wife",
+        "husband",
+        "friend",
+        "girlfriend",
+        "boyfriend"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Books",
+          "book",
+          "homework",
+          "papers"
+        ],
+        [
+          "Groceries",
+          "shopping",
+          "food"
+        ],
+        [
+          "Clothes",
+          "outfit",
+          "jacket",
+          "suit"
+        ],
+        [
+          "Makeup",
+          "face"
+        ],
+        [
+          "Glasses",
+          "spectacles"
+        ],
+        [
+          "Camera"
+        ],
+        [
+          "Documents",
+          "passport"
+        ],
+        [
+          "Takeaway",
+          "pizza",
+          "lunch"
+        ],
+        [
+          "Keys"
+        ],
+        [
+          "Coffee",
+          "drink"
+        ],
+        [
+          "Pram",
+          "stroller",
+          "buggy"
+        ],
+        [
+          "Cake"
+        ]
+      ],
+      "treetop": [
+        [
+          "Head"
+        ],
+        [
+          "Flowers",
+          "bouquet"
+        ],
+        [
+          "Cigarette"
+        ],
+        [
+          "Grandma",
+          "grandparent",
+          "mum",
+          "mom"
+        ],
+        [
+          "Headphones"
+        ],
+        [
+          "Present",
+          "gift"
+        ],
+        [
+          "Newspaper"
+        ],
+        [
+          "Guitar",
+          "instrument"
+        ],
+        [
+          "Painting",
+          "artwork"
+        ],
+        [
+          "Hat"
+        ],
+        [
+          "Car"
+        ],
+        [
+          "Phone charger"
+        ]
+      ],
+      "grounded": [
+        [
+          "Bike",
+          "bicycle"
+        ],
+        [
+          "Plant"
+        ],
+        [
+          "Sandwich"
+        ],
+        [
+          "Candles"
+        ],
+        [
+          "Wedding dress"
+        ],
+        [
+          "Tickets"
+        ],
+        [
+          "Letter"
+        ],
+        [
+          "Snowman"
+        ],
+        [
+          "Teddy bear"
+        ],
+        [
+          "Cardboard box",
+          "parcel",
+          "package"
+        ],
+        [
+          "Fire"
+        ],
+        [
+          "Notebook"
+        ],
+        [
+          "Wig"
+        ],
+        [
+          "Socks"
+        ],
+        [
+          "Lunchbox"
+        ],
+        [
+          "Birthday card"
+        ],
+        [
+          "Cat litter"
+        ],
+        [
+          "Popcorn"
+        ],
+        [
+          "Whiteboard"
+        ],
+        [
+          "Bread"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-sound-of-holiday",
+    "text": "Name a sound that makes you feel like you're on holiday.",
+    "difficulty": "very hard",
+    "answers": [
+      [
+        "Waves",
+        "ocean",
+        "sea",
+        "surf"
+      ],
+      [
+        "Birds",
+        "birdsong",
+        "seagulls",
+        "gulls"
+      ],
+      [
+        "Music",
+        "steel drums",
+        "ukulele"
+      ],
+      [
+        "Laughter",
+        "kids laughing",
+        "children playing"
+      ],
+      [
+        "Splashing",
+        "pool",
+        "swimming",
+        "splashing water"
+      ],
+      [
+        "Plane",
+        "aeroplane",
+        "airplane",
+        "jet"
+      ],
+      [
+        "Airport announcements",
+        "boarding call",
+        "announcement"
+      ],
+      [
+        "Ice clinking",
+        "ice in a drink",
+        "clinking glasses",
+        "cheers"
+      ],
+      [
+        "Rain",
+        "rain on a tent"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Cicadas",
+          "crickets",
+          "insects"
+        ],
+        [
+          "Wind",
+          "breeze",
+          "wind in trees",
+          "rustling leaves",
+          "palm trees"
+        ],
+        [
+          "Suitcase wheels",
+          "rolling suitcase",
+          "luggage"
+        ],
+        [
+          "Silence",
+          "quiet",
+          "nothing"
+        ],
+        [
+          "Ice cream van",
+          "ice cream truck"
+        ],
+        [
+          "Campfire",
+          "crackling fire",
+          "fire"
+        ],
+        [
+          "Bells",
+          "church bells"
+        ],
+        [
+          "Train",
+          "train whistle"
+        ],
+        [
+          "Boat",
+          "boat engine",
+          "ferry horn"
+        ],
+        [
+          "Cocktail shaker",
+          "blender"
+        ],
+        [
+          "Waterfall",
+          "river",
+          "stream"
+        ],
+        [
+          "Crowds",
+          "chatter",
+          "market"
+        ]
+      ],
+      "treetop": [
+        [
+          "Bbq sizzling",
+          "barbecue",
+          "sizzling"
+        ],
+        [
+          "Out of office",
+          "email auto reply"
+        ],
+        [
+          "Hotel key card",
+          "key card beep"
+        ],
+        [
+          "Fireworks"
+        ],
+        [
+          "Seatbelt sign",
+          "seatbelt ding"
+        ],
+        [
+          "Foreign language",
+          "different language"
+        ],
+        [
+          "Snow crunching",
+          "skiing"
+        ],
+        [
+          "Popping cork",
+          "champagne",
+          "beer opening"
+        ],
+        [
+          "Horses",
+          "hooves"
+        ],
+        [
+          "Frogs"
+        ],
+        [
+          "Car radio",
+          "road trip music"
+        ],
+        [
+          "Thunder"
+        ]
+      ],
+      "grounded": [
+        [
+          "Sunscreen bottle squirt"
+        ],
+        [
+          "Fan whirring",
+          "ceiling fan"
+        ],
+        [
+          "Air conditioning",
+          "aircon"
+        ],
+        [
+          "Tuk tuk",
+          "scooter",
+          "motorbikes"
+        ],
+        [
+          "Call to prayer"
+        ],
+        [
+          "Mariachi"
+        ],
+        [
+          "Bagpipes"
+        ],
+        [
+          "Cow bells"
+        ],
+        [
+          "Dolphin"
+        ],
+        [
+          "Flip flops",
+          "thongs",
+          "jandals"
+        ],
+        [
+          "Cable car"
+        ],
+        [
+          "Accordion"
+        ],
+        [
+          "Hammock creak"
+        ],
+        [
+          "Camera shutter",
+          "click"
+        ],
+        [
+          "Tent zip",
+          "zipper"
+        ],
+        [
+          "Silence of no alarm",
+          "no alarm"
+        ],
+        [
+          "Sizzling paella"
+        ],
+        [
+          "Gondola singer"
+        ],
+        [
+          "Rollercoaster",
+          "screams"
+        ],
+        [
+          "Slot machines"
+        ]
+      ]
+    }
+  }
+]

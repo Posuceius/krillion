@@ -4,58 +4,135 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101e31">
-  <title>Noillirk - a game of common answers</title>
+  <title>Noillirk - the most common answer climbs highest</title>
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <div class="scene" id="scene" data-stage="garden" data-motion="idle" aria-hidden="true">
-    <div class="scene-plate scene-valley"></div>
-    <div class="scene-plate scene-starlight"></div>
-    <div class="scene-plate scene-garden"></div>
-    <div class="cloud-band cloud-one"><i></i></div>
-    <div class="cloud-band cloud-two"><i></i></div>
-    <div class="cloud-band cloud-three"><i></i></div>
-    <div class="storm-tint"></div>
-    <div class="distant-wisps"><i></i><i></i><i></i></div>
-    <div class="scene-shade"></div>
-  </div>
+  <canvas id="sky-canvas" class="sky-canvas" aria-hidden="true"></canvas>
+
   <main class="page">
     <header class="topbar">
-      <a href="../">All games</a>
-      <button id="home" class="hud-menu" type="button" hidden>Menu</button>
-      <div id="hud-stats" class="hud-stats" hidden><p id="progress" class="eyebrow"></p><p id="score" class="score"></p><p id="altitude" class="score"></p><p id="lives" class="score" hidden></p><div class="meter" aria-hidden="true"><div id="meter-fill"></div></div></div>
+      <div class="topbar-left">
+        <a class="nav-pill" href="../">All games</a>
+        <div class="purse-pill" title="A feather for every metre you climb">
+          <span aria-hidden="true">🪶</span>
+          <span id="feather-count">0</span>
+          <span id="feather-pop" class="feather-pop" hidden></span>
+        </div>
+        <button id="shop-btn" class="nav-pill" type="button">Shop</button>
+      </div>
+      <div class="topbar-right">
+        <button id="sound-toggle" class="icon-btn" type="button" aria-label="Toggle sound" title="Toggle sound">🔊</button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+        <button id="quit-btn" class="quit-btn" type="button" hidden>Quit</button>
+      </div>
     </header>
-    <section id="welcome" class="panel" aria-labelledby="welcome-title">
-      <h1 id="welcome-title">Noillirk<span>.</span></h1>
-      <p class="intro">What comes to mind first? Find the answers on our curated list.</p>
-      <p>Daily and Classic have seven questions. Quick has five, while Endless continues until you run out of lives. You have 25 seconds per question.</p>
-      <div class="choices"><button id="daily" class="primary" type="button">Daily climb</button><button id="quick" type="button">Quick round</button><button id="classic" type="button">Classic</button><button id="endless" type="button">Endless</button></div>
-      <p class="small">Daily questions change at midnight UTC. Progress and quick-round best are saved on this device when available.</p>
-      <p id="best" class="small"></p>
+
+    <div id="hud-bar" class="hud-bar" hidden>
+      <span id="hud-progress" class="hud-chip"></span>
+      <span id="hud-altitude" class="hud-chip hud-strong">0m</span>
+      <span id="hud-score" class="hud-chip">0 pts</span>
+      <span id="hud-balloons" class="hud-chip hud-balloons" hidden aria-label="Balloons remaining"></span>
+    </div>
+
+    <div id="fact-toast" class="fact-toast" role="status" aria-live="polite" hidden></div>
+
+    <section id="welcome" class="panel welcome-panel" aria-labelledby="welcome-title">
+      <p class="kicker">NOILLIRK</p>
+      <h1 id="welcome-title" class="wordmark">The Daily Climb</h1>
+      <p id="mode-subtitle" class="subtitle"></p>
+
+      <div class="mode-tabs" role="tablist" aria-label="Game mode">
+        <button id="tab-daily" class="mode-tab is-active" role="tab" aria-selected="true" type="button" data-mode="daily">Daily</button>
+        <button id="tab-classic" class="mode-tab" role="tab" aria-selected="false" type="button" data-mode="classic">Classic</button>
+        <button id="tab-endless" class="mode-tab" role="tab" aria-selected="false" type="button" data-mode="endless">Endless</button>
+      </div>
+
+      <p id="mode-desc" class="mode-desc"></p>
+
+      <button id="begin-btn" class="primary begin-btn" type="button">▲ Begin ascent</button>
+
+      <p id="daily-countdown" class="meta-line"></p>
+      <p id="best-classic" class="meta-line"></p>
+      <p class="save-note">Progress and feathers are saved in this browser.</p>
     </section>
-    <section id="game" class="game-screen" hidden aria-label="Noillirk round">
-      <div class="question-zone">
-        <div class="question-wrap">
-          <div class="courier-flight" aria-hidden="true"><div class="courier" id="courier"></div><div class="wind wind-one"></div><div class="wind wind-two"></div><div class="spark spark-one"></div><div class="spark spark-two"></div><div class="spark spark-three"></div><div id="flight-tag" class="flight-tag" hidden></div></div>
-          <p id="question-difficulty" class="question-difficulty eyebrow" hidden></p>
-          <h1 id="question" class="question" tabindex="-1" aria-describedby="question-difficulty"></h1>
-          <p class="question-hint">Common answers climb higher</p>
+
+    <section id="game" class="game-screen" hidden aria-label="Noillirk climb">
+      <div class="prompt-stage">
+        <div class="prompt-card">
+          <span id="question-difficulty" class="difficulty-badge" hidden></span>
+          <h2 id="question" class="question" tabindex="-1"></h2>
+        </div>
+        <div id="ready" class="ready-count" role="status" hidden>3</div>
+      </div>
+
+      <div class="answer-tray">
+        <form id="guess-form" hidden>
+          <label class="sr-only" for="guess">Your answer</label>
+          <p id="retry-message" class="retry-message" role="status" hidden></p>
+          <div class="input-row">
+            <div id="timer" class="timer" role="timer" aria-label="Time remaining" aria-live="off">
+              <span id="timer-value">25</span>
+              <span class="sr-only"> seconds remaining</span>
+            </div>
+            <input id="guess" name="guess" placeholder="What would most people say?" autocomplete="off" maxlength="120">
+            <button id="climb" type="submit" class="climb-button">Climb</button>
+            <button id="pass" class="pass-button" type="button">Pass</button>
+          </div>
+        </form>
+
+        <div id="result" class="result-card" hidden>
+          <div class="result-head" role="status" aria-live="polite">
+            <span id="award-tier" class="tier-pill"></span>
+            <h3 id="award-answer" class="award-answer"></h3>
+            <p id="feedback" class="feedback"></p>
+            <div class="award-metrics">
+              <span id="award-altitude"></span>
+              <span id="award-feathers" class="feathers-gain"></span>
+            </div>
+          </div>
+          <details id="board-details" class="board-details">
+            <summary>Show the board (top 9)</summary>
+            <ol id="answers" class="answers-list"></ol>
+          </details>
+          <div class="result-actions">
+            <button id="next" class="primary" type="button">Next</button>
+          </div>
         </div>
       </div>
-      <div id="ready" class="ready" role="status" hidden>Ready...</div>
-      <div class="answer-tray">
-        <form id="guess-form">
-          <label class="sr-only" for="guess">Your answer</label><p id="retry-message" class="retry-message" role="status" hidden></p>
-          <div class="input-row"><div id="timer" class="timer" role="timer" aria-label="Time remaining" aria-live="off"><span id="timer-value">25</span><span class="sr-only"> seconds remaining</span></div><input id="guess" name="guess" placeholder="Your answer" autocomplete="off" required maxlength="120"><button id="pass" class="pass-button" type="button">Pass</button><button id="climb" type="submit" class="climb-button">Climb</button></div>
-        </form>
-        <div id="result" hidden><div role="status" aria-live="polite"><span class="award-icon" aria-hidden="true"></span><h2 id="award-title" class="award-title"></h2><p id="award-answer" class="award-answer"></p><p id="feedback" class="feedback"></p><p id="award-altitude" class="award-altitude"></p></div><details><summary>Show accepted answers</summary><h2>Accepted answers</h2><ol id="answers" class="answers"></ol></details></div>
-      </div>
-      <div class="game-actions">
-        <button id="next" class="primary" type="button" hidden>Next question</button>
-      </div>
     </section>
-    <section id="finish" class="panel" hidden aria-labelledby="finish-title"><h1 id="finish-title" tabindex="-1">Round complete<span>.</span></h1><p id="final-score" class="final-score"></p><p id="finish-stats" class="finish-stats"></p><p id="finish-detail"></p><details id="breakdown-details" class="breakdown-details"><summary>Show round breakdown</summary><ol id="breakdown" class="breakdown"></ol></details><div class="choices"><button id="again" class="primary" type="button">Play quick round</button><button id="menu" type="button">Noillirk menu</button></div></section>
+
+    <section id="finish" class="panel finish-panel" hidden aria-labelledby="finish-title">
+      <p id="finish-mode" class="kicker"></p>
+      <h1 id="finish-title" class="final-altitude" tabindex="-1"></h1>
+      <p id="finish-stats" class="finish-stats"></p>
+      <p id="finish-perfect" class="perfect-banner" hidden>Perfect climb. Every answer was the top answer.</p>
+      <p id="finish-detail" class="meta-line"></p>
+
+      <ol id="breakdown" class="breakdown-list"></ol>
+
+      <div class="finish-actions">
+        <button id="share-btn" class="primary" type="button">Share</button>
+        <button id="again-btn" class="secondary" type="button">Play again</button>
+        <button id="menu-btn" class="secondary" type="button">Menu</button>
+      </div>
+      <p id="share-status" class="share-status" role="status" hidden></p>
+    </section>
   </main>
+
+  <div id="shop-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="shop-title">
+    <div class="modal-card">
+      <header class="modal-header">
+        <div>
+          <h2 id="shop-title">Noillirk Shop</h2>
+          <p id="shop-balance" class="shop-balance">0 feathers</p>
+        </div>
+        <button id="shop-close" class="icon-btn" type="button" aria-label="Close shop">✕</button>
+      </header>
+      <div id="shop-body" class="modal-body"></div>
+    </div>
+  </div>
+
   <script type="module" src="./game.js"></script>
 </body>
 </html>

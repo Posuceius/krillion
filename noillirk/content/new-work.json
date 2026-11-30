@@ -1,0 +1,7742 @@
+[
+  {
+    "id": "survey-work-late-for-work",
+    "text": "Name a reason someone might be late for work.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Traffic",
+        "traffic jam",
+        "stuck in traffic",
+        "rush hour"
+      ],
+      [
+        "Overslept",
+        "slept in",
+        "woke up late",
+        "slept through alarm"
+      ],
+      [
+        "Car trouble",
+        "car broke down",
+        "flat tyre",
+        "flat tire",
+        "car wouldn't start",
+        "breakdown"
+      ],
+      [
+        "Public transport delay",
+        "bus was late",
+        "train was late",
+        "missed the bus",
+        "missed the train",
+        "train delay",
+        "bus delay"
+      ],
+      [
+        "Kids",
+        "children",
+        "school run",
+        "dropping off kids"
+      ],
+      [
+        "Weather",
+        "snow",
+        "rain",
+        "storm",
+        "ice",
+        "fog"
+      ],
+      [
+        "Alarm didn't go off",
+        "alarm failed",
+        "forgot to set alarm",
+        "no alarm"
+      ],
+      [
+        "Accident",
+        "car accident",
+        "crash",
+        "road accident"
+      ],
+      [
+        "Lost keys",
+        "couldn't find keys",
+        "keys"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Sick",
+          "illness",
+          "feeling unwell",
+          "ill"
+        ],
+        [
+          "Doctor's appointment",
+          "dentist",
+          "appointment"
+        ],
+        [
+          "Roadworks",
+          "road works",
+          "construction",
+          "detour"
+        ],
+        [
+          "Hangover",
+          "hungover"
+        ],
+        [
+          "Couldn't find parking",
+          "parking",
+          "no parking"
+        ],
+        [
+          "Got lost",
+          "lost"
+        ],
+        [
+          "Pet",
+          "dog",
+          "cat",
+          "walking the dog"
+        ],
+        [
+          "Forgot something",
+          "went back home",
+          "left phone at home"
+        ],
+        [
+          "Family emergency",
+          "emergency"
+        ],
+        [
+          "Coffee",
+          "stopped for coffee",
+          "coffee queue"
+        ]
+      ],
+      "treetop": [
+        [
+          "Power cut",
+          "power outage",
+          "blackout"
+        ],
+        [
+          "Strike",
+          "transport strike"
+        ],
+        [
+          "Getting gas",
+          "petrol",
+          "fuel",
+          "filling up"
+        ],
+        [
+          "Ran out of gas",
+          "ran out of petrol",
+          "ran out of fuel"
+        ],
+        [
+          "Speeding ticket",
+          "pulled over",
+          "police"
+        ],
+        [
+          "Long shower",
+          "shower"
+        ],
+        [
+          "Picking an outfit",
+          "nothing to wear",
+          "getting dressed"
+        ],
+        [
+          "Phone died",
+          "dead phone"
+        ],
+        [
+          "Wrong bus",
+          "wrong train",
+          "wrong stop"
+        ],
+        [
+          "Breakfast"
+        ]
+      ],
+      "grounded": [
+        [
+          "Locked out",
+          "locked out of house"
+        ],
+        [
+          "Burst pipe",
+          "flooding",
+          "flood"
+        ],
+        [
+          "Waiting for a delivery",
+          "delivery"
+        ],
+        [
+          "Helping a stranger",
+          "helped someone"
+        ],
+        [
+          "Train of thought",
+          "daydreaming"
+        ],
+        [
+          "Wardrobe malfunction",
+          "ripped trousers",
+          "spilled coffee on shirt"
+        ],
+        [
+          "Bike puncture",
+          "flat bike tyre"
+        ],
+        [
+          "Animal on the road",
+          "cows on the road",
+          "ducks crossing"
+        ],
+        [
+          "Level crossing",
+          "train crossing"
+        ],
+        [
+          "Drawbridge",
+          "bridge was up"
+        ],
+        [
+          "Elevator broke",
+          "lift broke",
+          "stuck in lift",
+          "stuck in elevator"
+        ],
+        [
+          "Parade",
+          "road closed",
+          "road closure"
+        ],
+        [
+          "Time change",
+          "daylight saving",
+          "clocks changed"
+        ],
+        [
+          "Jet lag"
+        ],
+        [
+          "Locked keys in car"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-office-supply-home",
+    "text": "Name an office supply people sneak home from work.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Pens",
+        "pen",
+        "biro",
+        "ballpoint"
+      ],
+      [
+        "Paper",
+        "printer paper",
+        "a4 paper",
+        "copy paper"
+      ],
+      [
+        "Sticky notes",
+        "post-it notes",
+        "post-its",
+        "post it"
+      ],
+      [
+        "Stapler",
+        "staples"
+      ],
+      [
+        "Pencils",
+        "pencil"
+      ],
+      [
+        "Paper clips",
+        "paperclip",
+        "clips"
+      ],
+      [
+        "Highlighters",
+        "highlighter"
+      ],
+      [
+        "Notepads",
+        "notepad",
+        "notebook",
+        "legal pad"
+      ],
+      [
+        "Tape",
+        "sticky tape",
+        "sellotape",
+        "scotch tape"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Envelopes",
+          "envelope"
+        ],
+        [
+          "Scissors"
+        ],
+        [
+          "Rubber bands",
+          "elastic bands",
+          "rubber band"
+        ],
+        [
+          "Folders",
+          "file folder",
+          "manila folder"
+        ],
+        [
+          "Erasers",
+          "eraser",
+          "rubber"
+        ],
+        [
+          "Markers",
+          "sharpie",
+          "permanent marker"
+        ],
+        [
+          "Coffee",
+          "tea bags",
+          "sugar sachets"
+        ],
+        [
+          "Toilet paper",
+          "toilet roll"
+        ],
+        [
+          "Glue stick",
+          "glue"
+        ]
+      ],
+      "treetop": [
+        [
+          "USB stick",
+          "flash drive",
+          "usb drive",
+          "thumb drive"
+        ],
+        [
+          "Batteries"
+        ],
+        [
+          "Mouse",
+          "computer mouse"
+        ],
+        [
+          "Charger",
+          "phone charger",
+          "cables"
+        ],
+        [
+          "Binder clips",
+          "bulldog clips"
+        ],
+        [
+          "Ruler"
+        ],
+        [
+          "Calculator"
+        ],
+        [
+          "Hole punch"
+        ],
+        [
+          "Printer ink",
+          "toner",
+          "ink cartridge"
+        ],
+        [
+          "Mugs",
+          "mug",
+          "coffee cup"
+        ]
+      ],
+      "grounded": [
+        [
+          "Whiteboard markers",
+          "dry erase marker"
+        ],
+        [
+          "Laminating pouches"
+        ],
+        [
+          "Correction fluid",
+          "tippex",
+          "white-out",
+          "liquid paper"
+        ],
+        [
+          "Pencil sharpener",
+          "sharpener"
+        ],
+        [
+          "Thumbtacks",
+          "drawing pins",
+          "push pins"
+        ],
+        [
+          "Stamps",
+          "postage stamps"
+        ],
+        [
+          "Bubble wrap"
+        ],
+        [
+          "Name badges",
+          "lanyard"
+        ],
+        [
+          "Keyboard"
+        ],
+        [
+          "Headphones",
+          "headset"
+        ],
+        [
+          "Plant",
+          "office plant"
+        ],
+        [
+          "Cutlery",
+          "spoons",
+          "teaspoons"
+        ],
+        [
+          "Paper towels"
+        ],
+        [
+          "Hand sanitiser",
+          "hand sanitizer"
+        ],
+        [
+          "Desk chair",
+          "chair"
+        ],
+        [
+          "Index cards"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-wallet-besides-cash",
+    "text": "Name something people keep in a wallet besides money.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Bank cards",
+        "credit card",
+        "debit card",
+        "bank card",
+        "cards"
+      ],
+      [
+        "ID",
+        "id card",
+        "identity card"
+      ],
+      [
+        "Driver's licence",
+        "driver's license",
+        "driving licence",
+        "licence",
+        "license"
+      ],
+      [
+        "Photos",
+        "photo",
+        "picture",
+        "family photo"
+      ],
+      [
+        "Receipts",
+        "receipt"
+      ],
+      [
+        "Loyalty cards",
+        "loyalty card",
+        "rewards card",
+        "store card",
+        "points card"
+      ],
+      [
+        "Business cards",
+        "business card"
+      ],
+      [
+        "Coins",
+        "change",
+        "loose change"
+      ],
+      [
+        "Health card",
+        "medicare card",
+        "insurance card",
+        "health insurance card"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Gift cards",
+          "gift card",
+          "voucher"
+        ],
+        [
+          "Transport card",
+          "bus pass",
+          "travel card",
+          "metro card",
+          "oyster card"
+        ],
+        [
+          "Library card"
+        ],
+        [
+          "Membership card",
+          "gym card",
+          "gym membership"
+        ],
+        [
+          "Tickets",
+          "ticket",
+          "bus ticket"
+        ],
+        [
+          "Notes",
+          "note",
+          "folded note"
+        ],
+        [
+          "Stamps",
+          "stamp"
+        ],
+        [
+          "Condom",
+          "condoms"
+        ],
+        [
+          "Keys",
+          "key"
+        ],
+        [
+          "Student card",
+          "student id"
+        ]
+      ],
+      "treetop": [
+        [
+          "Lottery ticket",
+          "lotto ticket"
+        ],
+        [
+          "Coupons",
+          "coupon"
+        ],
+        [
+          "SIM card",
+          "sim"
+        ],
+        [
+          "Emergency contact card"
+        ],
+        [
+          "Blood donor card",
+          "donor card"
+        ],
+        [
+          "Organ donor card"
+        ],
+        [
+          "Social security card",
+          "social insurance card"
+        ],
+        [
+          "Fortune cookie fortune",
+          "fortune"
+        ],
+        [
+          "Plasters",
+          "band-aid",
+          "bandaid"
+        ],
+        [
+          "Work pass",
+          "access card",
+          "security pass",
+          "key card"
+        ]
+      ],
+      "grounded": [
+        [
+          "Guitar pick",
+          "plectrum"
+        ],
+        [
+          "Lucky charm",
+          "good luck charm"
+        ],
+        [
+          "Four leaf clover"
+        ],
+        [
+          "Hair tie",
+          "bobby pin",
+          "hair clip"
+        ],
+        [
+          "Prayer card",
+          "holy card"
+        ],
+        [
+          "Old ticket stub",
+          "concert ticket"
+        ],
+        [
+          "Ultrasound photo",
+          "scan photo"
+        ],
+        [
+          "Paper clip"
+        ],
+        [
+          "Toothpick"
+        ],
+        [
+          "Foreign currency",
+          "foreign coins"
+        ],
+        [
+          "Love letter"
+        ],
+        [
+          "Child's drawing"
+        ],
+        [
+          "Seeds"
+        ],
+        [
+          "Tea bag"
+        ],
+        [
+          "Shopping list",
+          "list"
+        ],
+        [
+          "Pills",
+          "painkillers",
+          "medication"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-phone-not-calls",
+    "text": "Name something people use their phone for besides making calls.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Texting",
+        "text messages",
+        "messaging",
+        "sms",
+        "texts",
+        "chatting"
+      ],
+      [
+        "Social media",
+        "scrolling",
+        "facebook",
+        "instagram",
+        "tiktok"
+      ],
+      [
+        "Taking photos",
+        "photos",
+        "camera",
+        "pictures",
+        "selfies"
+      ],
+      [
+        "Games",
+        "gaming",
+        "playing games"
+      ],
+      [
+        "Internet",
+        "browsing",
+        "web browsing",
+        "googling",
+        "searching"
+      ],
+      [
+        "Music",
+        "listening to music",
+        "playlists"
+      ],
+      [
+        "Email",
+        "emails",
+        "checking email"
+      ],
+      [
+        "Videos",
+        "watching videos",
+        "youtube",
+        "streaming",
+        "watching tv"
+      ],
+      [
+        "Maps",
+        "directions",
+        "gps",
+        "navigation",
+        "sat nav"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Banking",
+          "online banking",
+          "paying bills"
+        ],
+        [
+          "Alarm",
+          "alarm clock",
+          "waking up"
+        ],
+        [
+          "Time",
+          "clock",
+          "checking the time"
+        ],
+        [
+          "Shopping",
+          "online shopping"
+        ],
+        [
+          "Weather",
+          "checking weather"
+        ],
+        [
+          "Calculator",
+          "maths"
+        ],
+        [
+          "Torch",
+          "flashlight"
+        ],
+        [
+          "News",
+          "reading news"
+        ],
+        [
+          "Calendar",
+          "reminders",
+          "diary"
+        ]
+      ],
+      "treetop": [
+        [
+          "Paying",
+          "contactless",
+          "tap to pay",
+          "mobile payments",
+          "wallet"
+        ],
+        [
+          "Reading",
+          "ebooks",
+          "books"
+        ],
+        [
+          "Podcasts"
+        ],
+        [
+          "Dating apps",
+          "dating"
+        ],
+        [
+          "Notes",
+          "note taking",
+          "lists"
+        ],
+        [
+          "Fitness tracking",
+          "step counter",
+          "steps",
+          "workouts"
+        ],
+        [
+          "Mirror",
+          "checking teeth"
+        ],
+        [
+          "Recording",
+          "voice memos",
+          "voice notes"
+        ],
+        [
+          "Ordering food",
+          "food delivery",
+          "takeaway"
+        ],
+        [
+          "Video calls",
+          "facetime",
+          "video chat"
+        ]
+      ],
+      "grounded": [
+        [
+          "Translating",
+          "translation",
+          "translator"
+        ],
+        [
+          "Scanning documents",
+          "scanner"
+        ],
+        [
+          "Spirit level",
+          "level"
+        ],
+        [
+          "Measuring",
+          "tape measure",
+          "ruler"
+        ],
+        [
+          "Magnifying glass",
+          "magnifier"
+        ],
+        [
+          "Remote control",
+          "tv remote"
+        ],
+        [
+          "Identifying plants",
+          "plant id"
+        ],
+        [
+          "Meditation",
+          "meditating"
+        ],
+        [
+          "Doorstop"
+        ],
+        [
+          "Boarding pass",
+          "tickets"
+        ],
+        [
+          "Stargazing",
+          "star map"
+        ],
+        [
+          "Tuner",
+          "tuning guitar"
+        ],
+        [
+          "Bird identification"
+        ],
+        [
+          "Compass"
+        ],
+        [
+          "Learning languages",
+          "language apps"
+        ],
+        [
+          "Home security",
+          "security cameras"
+        ],
+        [
+          "Parking",
+          "paying for parking"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-dreaded-subject",
+    "text": "Name a school subject many students dread.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Maths",
+        "math",
+        "mathematics",
+        "algebra",
+        "calculus"
+      ],
+      [
+        "Physical education",
+        "pe",
+        "gym",
+        "sport",
+        "phys ed"
+      ],
+      [
+        "Chemistry"
+      ],
+      [
+        "Physics"
+      ],
+      [
+        "History"
+      ],
+      [
+        "Science"
+      ],
+      [
+        "Foreign language",
+        "french",
+        "spanish",
+        "german",
+        "languages",
+        "latin"
+      ],
+      [
+        "English",
+        "literature",
+        "english literature"
+      ],
+      [
+        "Biology"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Geometry"
+        ],
+        [
+          "Art"
+        ],
+        [
+          "Music"
+        ],
+        [
+          "Statistics",
+          "stats"
+        ],
+        [
+          "Economics"
+        ],
+        [
+          "Geography"
+        ],
+        [
+          "Accounting"
+        ],
+        [
+          "Religious education",
+          "religion",
+          "re",
+          "religious studies",
+          "scripture"
+        ],
+        [
+          "Computing",
+          "computer science",
+          "it",
+          "ict"
+        ]
+      ],
+      "treetop": [
+        [
+          "Home economics",
+          "cooking",
+          "food tech",
+          "food technology"
+        ],
+        [
+          "Drama"
+        ],
+        [
+          "Writing",
+          "essay writing",
+          "composition"
+        ],
+        [
+          "Grammar"
+        ],
+        [
+          "Philosophy"
+        ],
+        [
+          "Social studies"
+        ],
+        [
+          "Woodwork",
+          "shop class",
+          "design and technology"
+        ],
+        [
+          "Health",
+          "health education"
+        ],
+        [
+          "Spelling"
+        ],
+        [
+          "Trigonometry"
+        ]
+      ],
+      "grounded": [
+        [
+          "Sex education",
+          "sex ed"
+        ],
+        [
+          "Swimming"
+        ],
+        [
+          "Dance"
+        ],
+        [
+          "Calligraphy",
+          "handwriting"
+        ],
+        [
+          "Business studies"
+        ],
+        [
+          "Law",
+          "legal studies"
+        ],
+        [
+          "Psychology"
+        ],
+        [
+          "Sociology"
+        ],
+        [
+          "Astronomy"
+        ],
+        [
+          "Sewing",
+          "textiles"
+        ],
+        [
+          "Typing",
+          "keyboarding"
+        ],
+        [
+          "Classics"
+        ],
+        [
+          "Mandarin",
+          "chinese",
+          "japanese"
+        ],
+        [
+          "Public speaking",
+          "debating"
+        ],
+        [
+          "Agriculture"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-uniform-jobs",
+    "text": "Name a job where people wear a uniform.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Police officer",
+        "police",
+        "cop",
+        "policeman",
+        "policewoman"
+      ],
+      [
+        "Nurse",
+        "nursing"
+      ],
+      [
+        "Firefighter",
+        "fireman",
+        "firefighters"
+      ],
+      [
+        "Soldier",
+        "army",
+        "military",
+        "armed forces",
+        "marines"
+      ],
+      [
+        "Pilot",
+        "airline pilot"
+      ],
+      [
+        "Flight attendant",
+        "air hostess",
+        "steward",
+        "stewardess",
+        "cabin crew"
+      ],
+      [
+        "Doctor",
+        "surgeon"
+      ],
+      [
+        "Chef",
+        "cook"
+      ],
+      [
+        "Security guard",
+        "security"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Fast food worker",
+          "mcdonald's",
+          "fast food"
+        ],
+        [
+          "Waiter",
+          "waitress",
+          "server"
+        ],
+        [
+          "Paramedic",
+          "ambulance driver",
+          "emt"
+        ],
+        [
+          "Mail carrier",
+          "postman",
+          "postie",
+          "mail man",
+          "postal worker"
+        ],
+        [
+          "Sailor",
+          "navy"
+        ],
+        [
+          "Bus driver"
+        ],
+        [
+          "Nurse aide",
+          "carer",
+          "care worker"
+        ],
+        [
+          "Supermarket worker",
+          "cashier",
+          "checkout operator"
+        ],
+        [
+          "Prison guard",
+          "prison officer",
+          "correctional officer"
+        ]
+      ],
+      "treetop": [
+        [
+          "Mechanic"
+        ],
+        [
+          "Delivery driver",
+          "courier"
+        ],
+        [
+          "Hotel porter",
+          "bellboy",
+          "concierge"
+        ],
+        [
+          "Train conductor",
+          "ticket inspector",
+          "conductor"
+        ],
+        [
+          "Judge"
+        ],
+        [
+          "Referee",
+          "umpire"
+        ],
+        [
+          "Dentist"
+        ],
+        [
+          "Pharmacist"
+        ],
+        [
+          "Lifeguard"
+        ],
+        [
+          "Janitor",
+          "cleaner",
+          "custodian"
+        ]
+      ],
+      "grounded": [
+        [
+          "Zookeeper"
+        ],
+        [
+          "Park ranger",
+          "ranger"
+        ],
+        [
+          "Astronaut"
+        ],
+        [
+          "Jockey"
+        ],
+        [
+          "Butler"
+        ],
+        [
+          "Priest",
+          "nun",
+          "vicar"
+        ],
+        [
+          "Scientist",
+          "lab technician"
+        ],
+        [
+          "Bank teller"
+        ],
+        [
+          "Hairdresser"
+        ],
+        [
+          "Construction worker",
+          "builder"
+        ],
+        [
+          "Mascot"
+        ],
+        [
+          "Beekeeper"
+        ],
+        [
+          "Traffic warden",
+          "parking inspector"
+        ],
+        [
+          "Train driver"
+        ],
+        [
+          "Theme park worker"
+        ],
+        [
+          "Athlete",
+          "football player",
+          "sports player",
+          "footballer"
+        ],
+        [
+          "Crossing guard",
+          "lollipop lady"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-quit-a-job",
+    "text": "Name a reason people quit a job.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Low pay",
+        "money",
+        "bad pay",
+        "salary",
+        "poor pay",
+        "better pay"
+      ],
+      [
+        "Bad boss",
+        "boss",
+        "manager",
+        "horrible boss"
+      ],
+      [
+        "Stress",
+        "burnout",
+        "stressful"
+      ],
+      [
+        "Better offer",
+        "new job",
+        "better job",
+        "another job"
+      ],
+      [
+        "Moving",
+        "relocating",
+        "moving house",
+        "moving away"
+      ],
+      [
+        "Long hours",
+        "hours",
+        "overtime"
+      ],
+      [
+        "Co-workers",
+        "colleagues",
+        "coworkers",
+        "toxic workplace",
+        "workplace bullying"
+      ],
+      [
+        "Boredom",
+        "bored",
+        "boring"
+      ],
+      [
+        "Having a baby",
+        "pregnancy",
+        "baby",
+        "maternity"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Retirement",
+          "retiring"
+        ],
+        [
+          "No promotion",
+          "no progression",
+          "career growth",
+          "no opportunities"
+        ],
+        [
+          "Health",
+          "illness",
+          "sick"
+        ],
+        [
+          "Going back to study",
+          "school",
+          "university",
+          "college",
+          "study"
+        ],
+        [
+          "Commute",
+          "long commute"
+        ],
+        [
+          "Family",
+          "family reasons",
+          "caring for family"
+        ],
+        [
+          "Not appreciated",
+          "unappreciated",
+          "undervalued"
+        ],
+        [
+          "Starting a business",
+          "own business",
+          "self employed"
+        ],
+        [
+          "Hate the job",
+          "unhappy",
+          "don't like it"
+        ]
+      ],
+      "treetop": [
+        [
+          "Travel",
+          "travelling",
+          "gap year"
+        ],
+        [
+          "Work-life balance",
+          "no time"
+        ],
+        [
+          "Harassment"
+        ],
+        [
+          "Unsafe",
+          "dangerous",
+          "safety"
+        ],
+        [
+          "Fired",
+          "about to be fired"
+        ],
+        [
+          "Change of career",
+          "career change"
+        ],
+        [
+          "No flexibility",
+          "no remote work"
+        ],
+        [
+          "Lottery",
+          "won the lottery"
+        ],
+        [
+          "Ethics",
+          "disagree with company",
+          "morals"
+        ],
+        [
+          "Shift work",
+          "night shifts"
+        ]
+      ],
+      "grounded": [
+        [
+          "Got married",
+          "marriage"
+        ],
+        [
+          "Mental health"
+        ],
+        [
+          "Company closing",
+          "company in trouble"
+        ],
+        [
+          "Dress code",
+          "uniform"
+        ],
+        [
+          "Followed a partner"
+        ],
+        [
+          "Inherited money",
+          "inheritance"
+        ],
+        [
+          "Joining the army",
+          "military"
+        ],
+        [
+          "Pursuing a dream",
+          "dream"
+        ],
+        [
+          "Bad coffee"
+        ],
+        [
+          "Office move"
+        ],
+        [
+          "Too easy",
+          "underworked"
+        ],
+        [
+          "Sports career"
+        ],
+        [
+          "Noise"
+        ],
+        [
+          "No parking"
+        ],
+        [
+          "Fame",
+          "became famous"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-surprise-bonus",
+    "text": "What might someone spend a surprise work bonus on?",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Holiday",
+        "vacation",
+        "trip",
+        "travel"
+      ],
+      [
+        "Paying bills",
+        "bills",
+        "debt",
+        "paying off debt",
+        "credit card"
+      ],
+      [
+        "Savings",
+        "save it",
+        "saving",
+        "bank it"
+      ],
+      [
+        "Clothes",
+        "new clothes",
+        "shoes",
+        "outfit"
+      ],
+      [
+        "Car",
+        "new car"
+      ],
+      [
+        "Treat yourself",
+        "treat",
+        "something nice"
+      ],
+      [
+        "Nice dinner",
+        "dinner out",
+        "restaurant",
+        "meal out"
+      ],
+      [
+        "Gifts",
+        "presents",
+        "gifts for family"
+      ],
+      [
+        "Electronics",
+        "tv",
+        "new phone",
+        "gadgets",
+        "laptop"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "House deposit",
+          "house",
+          "mortgage"
+        ],
+        [
+          "Jewellery",
+          "jewelry",
+          "watch"
+        ],
+        [
+          "Rent"
+        ],
+        [
+          "Home improvements",
+          "renovation",
+          "new kitchen",
+          "furniture"
+        ],
+        [
+          "Family",
+          "kids"
+        ],
+        [
+          "Spa day",
+          "massage",
+          "pampering"
+        ],
+        [
+          "Drinks",
+          "party",
+          "celebration",
+          "night out"
+        ],
+        [
+          "Shopping"
+        ],
+        [
+          "Investing",
+          "shares",
+          "stocks",
+          "investment"
+        ]
+      ],
+      "treetop": [
+        [
+          "Christmas",
+          "christmas presents"
+        ],
+        [
+          "Concert tickets",
+          "tickets",
+          "show"
+        ],
+        [
+          "Video games",
+          "games console",
+          "console"
+        ],
+        [
+          "Handbag",
+          "designer bag"
+        ],
+        [
+          "Charity",
+          "donation"
+        ],
+        [
+          "School fees",
+          "education",
+          "tuition"
+        ],
+        [
+          "Wedding"
+        ],
+        [
+          "Weekend away",
+          "getaway"
+        ],
+        [
+          "Bike",
+          "motorbike"
+        ],
+        [
+          "Hobby"
+        ]
+      ],
+      "grounded": [
+        [
+          "Pet",
+          "new puppy"
+        ],
+        [
+          "Hot tub"
+        ],
+        [
+          "Tattoo"
+        ],
+        [
+          "Boat"
+        ],
+        [
+          "Lottery tickets"
+        ],
+        [
+          "Gym membership"
+        ],
+        [
+          "Cosmetic surgery"
+        ],
+        [
+          "Guitar",
+          "instrument"
+        ],
+        [
+          "Art"
+        ],
+        [
+          "Camping gear"
+        ],
+        [
+          "Wine",
+          "champagne"
+        ],
+        [
+          "Course",
+          "class"
+        ],
+        [
+          "Paying back parents"
+        ],
+        [
+          "Retirement fund",
+          "pension"
+        ],
+        [
+          "Crypto",
+          "cryptocurrency"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-checkout-impulse",
+    "text": "Name something people grab at the supermarket checkout without planning to.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Chocolate",
+        "chocolate bar",
+        "candy bar"
+      ],
+      [
+        "Gum",
+        "chewing gum"
+      ],
+      [
+        "Sweets",
+        "candy",
+        "lollies",
+        "mints"
+      ],
+      [
+        "Magazine",
+        "magazines",
+        "tabloid"
+      ],
+      [
+        "Drink",
+        "soft drink",
+        "soda",
+        "cold drink",
+        "energy drink",
+        "water"
+      ],
+      [
+        "Batteries"
+      ],
+      [
+        "Chips",
+        "crisps"
+      ],
+      [
+        "Lip balm",
+        "chapstick"
+      ],
+      [
+        "Bags",
+        "shopping bag",
+        "carrier bag"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Lighter",
+          "lighters"
+        ],
+        [
+          "Phone charger",
+          "charger"
+        ],
+        [
+          "Gift card"
+        ],
+        [
+          "Snacks",
+          "snack"
+        ],
+        [
+          "Breath mints"
+        ],
+        [
+          "Flowers"
+        ],
+        [
+          "Lottery ticket",
+          "scratch card"
+        ],
+        [
+          "Cigarettes"
+        ],
+        [
+          "Ice cream"
+        ]
+      ],
+      "treetop": [
+        [
+          "Hand sanitiser",
+          "hand sanitizer"
+        ],
+        [
+          "Tissues"
+        ],
+        [
+          "Hair ties"
+        ],
+        [
+          "Sunglasses"
+        ],
+        [
+          "Cookies",
+          "biscuits"
+        ],
+        [
+          "Newspaper"
+        ],
+        [
+          "Nuts"
+        ],
+        [
+          "Toy",
+          "small toy"
+        ],
+        [
+          "Keyring",
+          "keychain"
+        ],
+        [
+          "Pens"
+        ]
+      ],
+      "grounded": [
+        [
+          "Painkillers",
+          "paracetamol",
+          "headache tablets"
+        ],
+        [
+          "Plasters",
+          "band-aids"
+        ],
+        [
+          "Earphones",
+          "headphones"
+        ],
+        [
+          "Phone case"
+        ],
+        [
+          "Sun cream",
+          "sunscreen"
+        ],
+        [
+          "Toothbrush"
+        ],
+        [
+          "Birthday card",
+          "card"
+        ],
+        [
+          "Puzzle book",
+          "crossword book"
+        ],
+        [
+          "Lip gloss",
+          "lipstick"
+        ],
+        [
+          "Air freshener"
+        ],
+        [
+          "Matches"
+        ],
+        [
+          "Candle"
+        ],
+        [
+          "Popcorn"
+        ],
+        [
+          "Beef jerky"
+        ],
+        [
+          "Glow sticks"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-break-room",
+    "text": "Name something you would find in an office break room.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Coffee machine",
+        "coffee maker",
+        "coffee",
+        "espresso machine"
+      ],
+      [
+        "Fridge",
+        "refrigerator"
+      ],
+      [
+        "Microwave"
+      ],
+      [
+        "Kettle",
+        "hot water"
+      ],
+      [
+        "Table",
+        "tables"
+      ],
+      [
+        "Chairs",
+        "chair",
+        "seats"
+      ],
+      [
+        "Sink"
+      ],
+      [
+        "Mugs",
+        "cups",
+        "coffee cups"
+      ],
+      [
+        "Vending machine"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Water cooler",
+          "water dispenser"
+        ],
+        [
+          "Toaster"
+        ],
+        [
+          "Tea",
+          "tea bags"
+        ],
+        [
+          "Dishwasher"
+        ],
+        [
+          "Notice board",
+          "bulletin board",
+          "cork board"
+        ],
+        [
+          "Snacks",
+          "biscuits",
+          "cookies"
+        ],
+        [
+          "Sugar"
+        ],
+        [
+          "Milk"
+        ],
+        [
+          "Cutlery",
+          "spoons"
+        ]
+      ],
+      "treetop": [
+        [
+          "Couch",
+          "sofa"
+        ],
+        [
+          "TV",
+          "television"
+        ],
+        [
+          "Rubbish bin",
+          "trash can",
+          "bin"
+        ],
+        [
+          "Dish soap",
+          "washing up liquid",
+          "sponge"
+        ],
+        [
+          "Cake",
+          "birthday cake"
+        ],
+        [
+          "Paper towels"
+        ],
+        [
+          "Plates"
+        ],
+        [
+          "Clock"
+        ],
+        [
+          "Fruit bowl",
+          "fruit"
+        ],
+        [
+          "Posters",
+          "signs"
+        ]
+      ],
+      "grounded": [
+        [
+          "Passive aggressive note",
+          "note",
+          "clean up sign"
+        ],
+        [
+          "Lost lunch",
+          "stolen lunch"
+        ],
+        [
+          "Ping pong table",
+          "table tennis"
+        ],
+        [
+          "Pool table"
+        ],
+        [
+          "Foosball",
+          "table football"
+        ],
+        [
+          "Plant",
+          "plants"
+        ],
+        [
+          "Bean bags"
+        ],
+        [
+          "Board games"
+        ],
+        [
+          "First aid kit"
+        ],
+        [
+          "Fire extinguisher"
+        ],
+        [
+          "Newspaper",
+          "magazines"
+        ],
+        [
+          "Calendar"
+        ],
+        [
+          "Lunchbox",
+          "lunch"
+        ],
+        [
+          "Co-workers",
+          "people"
+        ],
+        [
+          "Window"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-leave-phone-by-mistake",
+    "text": "Name somewhere people often leave their phone by mistake.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Car",
+        "in the car"
+      ],
+      [
+        "Restaurant",
+        "cafe",
+        "table"
+      ],
+      [
+        "Bathroom",
+        "toilet",
+        "restroom"
+      ],
+      [
+        "Home",
+        "at home",
+        "house"
+      ],
+      [
+        "Taxi",
+        "cab",
+        "uber"
+      ],
+      [
+        "Work",
+        "office",
+        "desk"
+      ],
+      [
+        "Bus",
+        "train",
+        "public transport"
+      ],
+      [
+        "Couch",
+        "sofa",
+        "down the sofa"
+      ],
+      [
+        "Bed",
+        "in bed",
+        "under the pillow"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Shop",
+          "store",
+          "counter"
+        ],
+        [
+          "Friend's house"
+        ],
+        [
+          "Bar",
+          "pub"
+        ],
+        [
+          "Kitchen",
+          "kitchen bench",
+          "counter top"
+        ],
+        [
+          "Pocket",
+          "coat pocket",
+          "jacket pocket"
+        ],
+        [
+          "Gym"
+        ],
+        [
+          "Plane",
+          "airplane"
+        ],
+        [
+          "Charger",
+          "on the charger"
+        ],
+        [
+          "Cinema",
+          "movie theatre"
+        ]
+      ],
+      "treetop": [
+        [
+          "Beach"
+        ],
+        [
+          "Park",
+          "park bench",
+          "bench"
+        ],
+        [
+          "Fridge"
+        ],
+        [
+          "School",
+          "classroom"
+        ],
+        [
+          "Shopping trolley",
+          "shopping cart"
+        ],
+        [
+          "Handbag",
+          "another bag"
+        ],
+        [
+          "Hotel",
+          "hotel room"
+        ],
+        [
+          "Changing room",
+          "fitting room"
+        ],
+        [
+          "Doctor's office",
+          "waiting room"
+        ],
+        [
+          "Library"
+        ]
+      ],
+      "grounded": [
+        [
+          "Roof of the car",
+          "car roof"
+        ],
+        [
+          "Washing machine",
+          "in the laundry"
+        ],
+        [
+          "Freezer"
+        ],
+        [
+          "Garden"
+        ],
+        [
+          "Swimming pool"
+        ],
+        [
+          "Concert"
+        ],
+        [
+          "Church"
+        ],
+        [
+          "Mailbox",
+          "letterbox"
+        ],
+        [
+          "Petrol station",
+          "gas station"
+        ],
+        [
+          "Airport security",
+          "security tray"
+        ],
+        [
+          "Rubbish bin",
+          "bin"
+        ],
+        [
+          "Ski lift"
+        ],
+        [
+          "Boat"
+        ],
+        [
+          "Dentist chair"
+        ],
+        [
+          "Bookshelf"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-first-day-school",
+    "text": "Name something students bring on the first day of school.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Backpack",
+        "school bag",
+        "bag",
+        "rucksack"
+      ],
+      [
+        "Pencil case",
+        "pencils",
+        "pens",
+        "stationery"
+      ],
+      [
+        "Lunch",
+        "lunchbox",
+        "packed lunch"
+      ],
+      [
+        "Notebooks",
+        "exercise books",
+        "books",
+        "notebook"
+      ],
+      [
+        "Water bottle",
+        "drink bottle",
+        "water"
+      ],
+      [
+        "Snacks",
+        "snack"
+      ],
+      [
+        "New shoes",
+        "shoes"
+      ],
+      [
+        "Calculator"
+      ],
+      [
+        "Uniform",
+        "school uniform"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Laptop",
+          "tablet",
+          "ipad"
+        ],
+        [
+          "Phone"
+        ],
+        [
+          "Folders",
+          "binder",
+          "folder"
+        ],
+        [
+          "Supplies list",
+          "school supplies"
+        ],
+        [
+          "Ruler"
+        ],
+        [
+          "Glue stick"
+        ],
+        [
+          "Hat",
+          "sun hat"
+        ],
+        [
+          "Sports kit",
+          "pe kit",
+          "gym clothes"
+        ],
+        [
+          "Apple for the teacher",
+          "apple"
+        ]
+      ],
+      "treetop": [
+        [
+          "Nerves",
+          "nervousness",
+          "butterflies"
+        ],
+        [
+          "Smile",
+          "good attitude"
+        ],
+        [
+          "Parents",
+          "mum",
+          "mom",
+          "dad"
+        ],
+        [
+          "Money",
+          "lunch money"
+        ],
+        [
+          "Timetable",
+          "schedule"
+        ],
+        [
+          "Highlighters"
+        ],
+        [
+          "Scissors"
+        ],
+        [
+          "Jacket",
+          "coat"
+        ],
+        [
+          "Diary",
+          "planner"
+        ],
+        [
+          "Coloured pencils",
+          "crayons",
+          "colouring pencils"
+        ]
+      ],
+      "grounded": [
+        [
+          "Teddy bear",
+          "soft toy",
+          "comfort toy"
+        ],
+        [
+          "Tissues"
+        ],
+        [
+          "Hand sanitiser",
+          "hand sanitizer"
+        ],
+        [
+          "Sunscreen"
+        ],
+        [
+          "Glasses"
+        ],
+        [
+          "Headphones"
+        ],
+        [
+          "Gift for teacher"
+        ],
+        [
+          "Umbrella"
+        ],
+        [
+          "Name tags"
+        ],
+        [
+          "Labels"
+        ],
+        [
+          "Bike helmet"
+        ],
+        [
+          "Keys"
+        ],
+        [
+          "Lunch card"
+        ],
+        [
+          "Medication",
+          "inhaler"
+        ],
+        [
+          "Raincoat"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-kid-dream-job",
+    "text": "Name a job young children say they want when they grow up.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Firefighter",
+        "fireman"
+      ],
+      [
+        "Police officer",
+        "police",
+        "cop",
+        "policeman"
+      ],
+      [
+        "Doctor"
+      ],
+      [
+        "Astronaut"
+      ],
+      [
+        "Teacher"
+      ],
+      [
+        "Vet",
+        "veterinarian",
+        "animal doctor"
+      ],
+      [
+        "Footballer",
+        "football player",
+        "soccer player",
+        "sports star",
+        "athlete"
+      ],
+      [
+        "Nurse"
+      ],
+      [
+        "Pilot"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Singer",
+          "pop star",
+          "rock star"
+        ],
+        [
+          "Dancer",
+          "ballerina"
+        ],
+        [
+          "Actor",
+          "actress",
+          "movie star"
+        ],
+        [
+          "Scientist"
+        ],
+        [
+          "Chef",
+          "baker",
+          "cook"
+        ],
+        [
+          "Princess"
+        ],
+        [
+          "YouTuber",
+          "influencer",
+          "streamer"
+        ],
+        [
+          "Builder",
+          "construction worker"
+        ],
+        [
+          "Artist",
+          "painter"
+        ]
+      ],
+      "treetop": [
+        [
+          "Zookeeper"
+        ],
+        [
+          "Train driver"
+        ],
+        [
+          "Truck driver",
+          "lorry driver",
+          "bus driver"
+        ],
+        [
+          "Superhero"
+        ],
+        [
+          "Racing driver",
+          "race car driver"
+        ],
+        [
+          "Dinosaur hunter",
+          "palaeontologist",
+          "paleontologist"
+        ],
+        [
+          "Hairdresser"
+        ],
+        [
+          "Soldier"
+        ],
+        [
+          "Farmer"
+        ],
+        [
+          "Spy"
+        ]
+      ],
+      "grounded": [
+        [
+          "Pirate"
+        ],
+        [
+          "Garbage collector",
+          "bin man",
+          "rubbish collector"
+        ],
+        [
+          "Ice cream seller",
+          "ice cream man"
+        ],
+        [
+          "Magician"
+        ],
+        [
+          "Dentist"
+        ],
+        [
+          "President",
+          "prime minister"
+        ],
+        [
+          "Cowboy"
+        ],
+        [
+          "Mermaid"
+        ],
+        [
+          "Inventor"
+        ],
+        [
+          "Lifeguard"
+        ],
+        [
+          "Clown"
+        ],
+        [
+          "Archaeologist"
+        ],
+        [
+          "Video game designer",
+          "game maker"
+        ],
+        [
+          "Shopkeeper",
+          "cashier"
+        ],
+        [
+          "Fairy"
+        ],
+        [
+          "Lego builder"
+        ],
+        [
+          "Lawyer"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-sick-day-excuse",
+    "text": "Name an excuse people give for taking a day off work.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Sick",
+        "ill",
+        "flu",
+        "cold",
+        "unwell",
+        "feeling sick"
+      ],
+      [
+        "Stomach bug",
+        "food poisoning",
+        "upset stomach",
+        "stomach ache",
+        "gastro"
+      ],
+      [
+        "Family emergency",
+        "emergency"
+      ],
+      [
+        "Doctor's appointment",
+        "appointment",
+        "dentist"
+      ],
+      [
+        "Sick child",
+        "kid is sick",
+        "child is sick",
+        "sick kids"
+      ],
+      [
+        "Migraine",
+        "headache"
+      ],
+      [
+        "Car trouble",
+        "car broke down"
+      ],
+      [
+        "Funeral",
+        "death in the family",
+        "bereavement"
+      ],
+      [
+        "Back pain",
+        "bad back",
+        "hurt my back"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Waiting for a plumber",
+          "plumber",
+          "tradesman",
+          "repair man"
+        ],
+        [
+          "Pet emergency",
+          "sick pet",
+          "vet"
+        ],
+        [
+          "Mental health day",
+          "mental health"
+        ],
+        [
+          "Covid",
+          "virus"
+        ],
+        [
+          "Childcare",
+          "no babysitter",
+          "childcare problem"
+        ],
+        [
+          "Toothache"
+        ],
+        [
+          "Fever"
+        ],
+        [
+          "Injury",
+          "broke a leg",
+          "sprained ankle"
+        ],
+        [
+          "Burst pipe",
+          "flood",
+          "leak"
+        ]
+      ],
+      "treetop": [
+        [
+          "Power cut",
+          "power outage"
+        ],
+        [
+          "Weather",
+          "snow",
+          "storm"
+        ],
+        [
+          "Locked out"
+        ],
+        [
+          "Lost voice"
+        ],
+        [
+          "Grandmother died",
+          "grandma"
+        ],
+        [
+          "Moving house",
+          "moving"
+        ],
+        [
+          "Delivery",
+          "waiting for delivery"
+        ],
+        [
+          "Jury duty"
+        ],
+        [
+          "Eye infection",
+          "pink eye",
+          "conjunctivitis"
+        ],
+        [
+          "Allergies",
+          "allergic reaction"
+        ]
+      ],
+      "grounded": [
+        [
+          "Alien abduction"
+        ],
+        [
+          "Hangover"
+        ],
+        [
+          "Wedding"
+        ],
+        [
+          "Court date",
+          "court"
+        ],
+        [
+          "Lost keys"
+        ],
+        [
+          "Stuck abroad",
+          "missed flight"
+        ],
+        [
+          "Bee sting"
+        ],
+        [
+          "Wisdom teeth"
+        ],
+        [
+          "Haircut emergency"
+        ],
+        [
+          "Religious holiday"
+        ],
+        [
+          "Gas leak"
+        ],
+        [
+          "House fire"
+        ],
+        [
+          "Volunteering"
+        ],
+        [
+          "Burglary",
+          "break in"
+        ],
+        [
+          "Exam"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-forget-groceries",
+    "text": "Name something people often forget to buy at the supermarket.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Milk"
+      ],
+      [
+        "Bread"
+      ],
+      [
+        "Eggs"
+      ],
+      [
+        "Toilet paper",
+        "toilet roll",
+        "loo roll"
+      ],
+      [
+        "Butter"
+      ],
+      [
+        "Cheese"
+      ],
+      [
+        "Batteries"
+      ],
+      [
+        "Coffee",
+        "tea"
+      ],
+      [
+        "Toothpaste"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Bin bags",
+          "garbage bags",
+          "trash bags",
+          "rubbish bags"
+        ],
+        [
+          "Onions",
+          "onion"
+        ],
+        [
+          "Salt"
+        ],
+        [
+          "Washing up liquid",
+          "dish soap"
+        ],
+        [
+          "Garlic"
+        ],
+        [
+          "Sugar"
+        ],
+        [
+          "Shampoo"
+        ],
+        [
+          "Laundry detergent",
+          "washing powder"
+        ],
+        [
+          "Fruit"
+        ]
+      ],
+      "treetop": [
+        [
+          "Cling film",
+          "plastic wrap",
+          "glad wrap"
+        ],
+        [
+          "Foil",
+          "aluminium foil",
+          "tin foil"
+        ],
+        [
+          "Lemons"
+        ],
+        [
+          "Pet food",
+          "cat food",
+          "dog food"
+        ],
+        [
+          "Ketchup",
+          "tomato sauce"
+        ],
+        [
+          "Flour"
+        ],
+        [
+          "Vegetables"
+        ],
+        [
+          "Oil",
+          "cooking oil",
+          "olive oil"
+        ],
+        [
+          "Snacks"
+        ],
+        [
+          "Juice",
+          "orange juice"
+        ]
+      ],
+      "grounded": [
+        [
+          "Light bulbs"
+        ],
+        [
+          "Birthday candles"
+        ],
+        [
+          "Matches"
+        ],
+        [
+          "Deodorant"
+        ],
+        [
+          "Tampons",
+          "sanitary pads"
+        ],
+        [
+          "Nappies",
+          "diapers"
+        ],
+        [
+          "Baking powder"
+        ],
+        [
+          "Yeast"
+        ],
+        [
+          "Herbs",
+          "parsley"
+        ],
+        [
+          "Ice"
+        ],
+        [
+          "Mayonnaise"
+        ],
+        [
+          "Rice"
+        ],
+        [
+          "Shopping bags",
+          "bags"
+        ],
+        [
+          "Paper towels",
+          "kitchen roll"
+        ],
+        [
+          "Dental floss"
+        ],
+        [
+          "Sponges"
+        ],
+        [
+          "Candles"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-save-up-for",
+    "text": "Name something people save up for.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "House",
+        "home",
+        "house deposit",
+        "mortgage"
+      ],
+      [
+        "Car",
+        "new car"
+      ],
+      [
+        "Holiday",
+        "vacation",
+        "trip",
+        "travel"
+      ],
+      [
+        "Wedding"
+      ],
+      [
+        "Retirement",
+        "pension"
+      ],
+      [
+        "University",
+        "college",
+        "education",
+        "school fees",
+        "tuition"
+      ],
+      [
+        "Emergencies",
+        "rainy day",
+        "emergency fund"
+      ],
+      [
+        "Phone",
+        "new phone"
+      ],
+      [
+        "Christmas",
+        "christmas presents",
+        "presents"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Baby",
+          "children",
+          "kids"
+        ],
+        [
+          "Computer",
+          "laptop"
+        ],
+        [
+          "TV",
+          "television"
+        ],
+        [
+          "Engagement ring",
+          "ring"
+        ],
+        [
+          "Concert tickets",
+          "tickets"
+        ],
+        [
+          "Furniture",
+          "new sofa"
+        ],
+        [
+          "Clothes",
+          "designer clothes"
+        ],
+        [
+          "Bike",
+          "motorbike"
+        ],
+        [
+          "Games console",
+          "video games"
+        ]
+      ],
+      "treetop": [
+        [
+          "Renovation",
+          "new kitchen",
+          "home improvements"
+        ],
+        [
+          "Birthday"
+        ],
+        [
+          "Watch"
+        ],
+        [
+          "Business",
+          "starting a business"
+        ],
+        [
+          "Holiday home",
+          "beach house"
+        ],
+        [
+          "Boat"
+        ],
+        [
+          "Jewellery",
+          "jewelry"
+        ],
+        [
+          "Camera"
+        ],
+        [
+          "Party"
+        ],
+        [
+          "Gap year"
+        ]
+      ],
+      "grounded": [
+        [
+          "Surgery",
+          "operation",
+          "braces"
+        ],
+        [
+          "Pet",
+          "puppy"
+        ],
+        [
+          "Funeral"
+        ],
+        [
+          "Divorce"
+        ],
+        [
+          "Guitar",
+          "piano",
+          "instrument"
+        ],
+        [
+          "Horse"
+        ],
+        [
+          "Hot tub",
+          "swimming pool"
+        ],
+        [
+          "Moving abroad"
+        ],
+        [
+          "Tattoo"
+        ],
+        [
+          "Art"
+        ],
+        [
+          "Caravan",
+          "campervan",
+          "rv"
+        ],
+        [
+          "Lessons",
+          "driving lessons"
+        ],
+        [
+          "Solar panels"
+        ],
+        [
+          "Dream trip",
+          "world trip"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-common-passwords",
+    "text": "Name something people use to make their password.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Pet's name",
+        "pet",
+        "dog's name",
+        "cat's name"
+      ],
+      [
+        "Birthday",
+        "birth date",
+        "date of birth"
+      ],
+      [
+        "Name",
+        "own name",
+        "their name"
+      ],
+      [
+        "Password",
+        "the word password"
+      ],
+      [
+        "Numbers",
+        "123456",
+        "1234",
+        "12345"
+      ],
+      [
+        "Child's name",
+        "kids' names",
+        "children's names"
+      ],
+      [
+        "Partner's name",
+        "spouse's name",
+        "wife's name",
+        "husband's name"
+      ],
+      [
+        "Favourite team",
+        "football team",
+        "sports team"
+      ],
+      [
+        "Address",
+        "street name",
+        "house number"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Phone number"
+        ],
+        [
+          "Anniversary",
+          "wedding date"
+        ],
+        [
+          "Mother's maiden name",
+          "maiden name"
+        ],
+        [
+          "Year born",
+          "birth year"
+        ],
+        [
+          "Hometown",
+          "place of birth",
+          "city"
+        ],
+        [
+          "Favourite food"
+        ],
+        [
+          "Nickname"
+        ],
+        [
+          "Qwerty",
+          "keyboard pattern"
+        ],
+        [
+          "Favourite band",
+          "singer"
+        ]
+      ],
+      "treetop": [
+        [
+          "Car",
+          "car model",
+          "first car"
+        ],
+        [
+          "Favourite movie",
+          "film"
+        ],
+        [
+          "Favourite colour",
+          "colour"
+        ],
+        [
+          "Lucky number"
+        ],
+        [
+          "School name",
+          "first school"
+        ],
+        [
+          "Special characters",
+          "symbols"
+        ],
+        [
+          "Song lyrics",
+          "lyrics"
+        ],
+        [
+          "Initials"
+        ],
+        [
+          "Favourite book"
+        ],
+        [
+          "Abc",
+          "alphabet"
+        ]
+      ],
+      "grounded": [
+        [
+          "Random words"
+        ],
+        [
+          "Password manager",
+          "generated"
+        ],
+        [
+          "Licence plate",
+          "number plate"
+        ],
+        [
+          "Famous quote",
+          "quote"
+        ],
+        [
+          "Holiday destination"
+        ],
+        [
+          "Pin code"
+        ],
+        [
+          "Grandparent's name"
+        ],
+        [
+          "Childhood friend"
+        ],
+        [
+          "Superhero"
+        ],
+        [
+          "Bible verse"
+        ],
+        [
+          "Ex's name",
+          "ex partner"
+        ],
+        [
+          "Character name",
+          "game character"
+        ],
+        [
+          "Foreign word"
+        ],
+        [
+          "Emoji"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-meeting-annoyances",
+    "text": "Name something annoying people do in meetings.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Talking too much",
+        "rambling",
+        "going on and on",
+        "won't stop talking"
+      ],
+      [
+        "Interrupting",
+        "talking over people",
+        "cutting in"
+      ],
+      [
+        "Being late",
+        "turning up late",
+        "arriving late"
+      ],
+      [
+        "Checking phone",
+        "on their phone",
+        "phone"
+      ],
+      [
+        "Eating",
+        "chewing",
+        "loud eating"
+      ],
+      [
+        "Going off topic",
+        "off topic",
+        "tangents",
+        "sidetracking"
+      ],
+      [
+        "Repeating points",
+        "repeating themselves",
+        "saying the same thing"
+      ],
+      [
+        "Asking pointless questions",
+        "stupid questions",
+        "questions at the end"
+      ],
+      [
+        "Yawning"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Typing",
+          "typing loudly",
+          "on laptop"
+        ],
+        [
+          "Clicking pens",
+          "pen clicking"
+        ],
+        [
+          "Sighing",
+          "huffing"
+        ],
+        [
+          "Whispering",
+          "side conversations",
+          "chatting"
+        ],
+        [
+          "Showing off",
+          "taking credit"
+        ],
+        [
+          "Phone ringing",
+          "phone going off"
+        ],
+        [
+          "Sleeping",
+          "dozing off",
+          "falling asleep"
+        ],
+        [
+          "Arguing",
+          "disagreeing"
+        ],
+        [
+          "Running over time",
+          "going over time"
+        ]
+      ],
+      "treetop": [
+        [
+          "Mansplaining"
+        ],
+        [
+          "Not paying attention",
+          "not listening"
+        ],
+        [
+          "Buzzwords",
+          "jargon",
+          "corporate speak"
+        ],
+        [
+          "Reading slides",
+          "reading off slides"
+        ],
+        [
+          "Tapping",
+          "fidgeting",
+          "foot tapping"
+        ],
+        [
+          "Leaving early"
+        ],
+        [
+          "Being negative",
+          "complaining"
+        ],
+        [
+          "Bringing smelly food"
+        ],
+        [
+          "Sniffing",
+          "coughing"
+        ],
+        [
+          "Unmuted",
+          "not muting"
+        ]
+      ],
+      "grounded": [
+        [
+          "Doodling"
+        ],
+        [
+          "Humming",
+          "whistling"
+        ],
+        [
+          "Cracking knuckles"
+        ],
+        [
+          "Nail clipping",
+          "biting nails"
+        ],
+        [
+          "Taking calls"
+        ],
+        [
+          "Reply all"
+        ],
+        [
+          "Long introductions"
+        ],
+        [
+          "Wearing sunglasses"
+        ],
+        [
+          "Telling jokes",
+          "bad jokes"
+        ],
+        [
+          "Burping"
+        ],
+        [
+          "Hogging snacks"
+        ],
+        [
+          "Scheduling another meeting"
+        ],
+        [
+          "Saying circle back"
+        ],
+        [
+          "Camera off"
+        ],
+        [
+          "Background noise",
+          "dog barking"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-teacher-sayings",
+    "text": "Name something teachers often say to a class.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Be quiet",
+        "quiet please",
+        "silence",
+        "shush",
+        "settle down"
+      ],
+      [
+        "Listen",
+        "listen up",
+        "pay attention",
+        "eyes on me"
+      ],
+      [
+        "Sit down",
+        "take a seat",
+        "in your seats"
+      ],
+      [
+        "Homework",
+        "do your homework",
+        "hand in your homework"
+      ],
+      [
+        "Open your books",
+        "turn to page",
+        "books out"
+      ],
+      [
+        "Any questions",
+        "questions"
+      ],
+      [
+        "Put your hand up",
+        "raise your hand",
+        "hands up"
+      ],
+      [
+        "Good morning",
+        "good morning class",
+        "morning"
+      ],
+      [
+        "No talking",
+        "stop talking"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Phones away",
+          "put your phone away"
+        ],
+        [
+          "Line up"
+        ],
+        [
+          "I'll wait",
+          "i'm waiting"
+        ],
+        [
+          "Who can tell me",
+          "who knows"
+        ],
+        [
+          "Write this down",
+          "take notes",
+          "copy this"
+        ],
+        [
+          "Detention"
+        ],
+        [
+          "Work in pairs",
+          "get into groups",
+          "partner up"
+        ],
+        [
+          "Well done",
+          "good job"
+        ],
+        [
+          "The bell doesn't dismiss you"
+        ]
+      ],
+      "treetop": [
+        [
+          "Show your working",
+          "show your work"
+        ],
+        [
+          "This will be on the test",
+          "it's on the exam"
+        ],
+        [
+          "Eyes on the board",
+          "look at the board"
+        ],
+        [
+          "Don't make me repeat myself",
+          "i won't repeat"
+        ],
+        [
+          "Spit out your gum",
+          "no gum"
+        ],
+        [
+          "Tidy up",
+          "pack up",
+          "clean up"
+        ],
+        [
+          "Read quietly",
+          "silent reading"
+        ],
+        [
+          "Lunchtime",
+          "break time"
+        ],
+        [
+          "Is that your best",
+          "try harder"
+        ],
+        [
+          "You'll thank me later"
+        ]
+      ],
+      "grounded": [
+        [
+          "Respect each other"
+        ],
+        [
+          "Pop quiz",
+          "surprise test"
+        ],
+        [
+          "Walk don't run",
+          "no running"
+        ],
+        [
+          "Use your inside voice",
+          "indoor voice"
+        ],
+        [
+          "It's your own time you're wasting",
+          "wasting your own time"
+        ],
+        [
+          "Name on your paper",
+          "write your name"
+        ],
+        [
+          "Pencils down"
+        ],
+        [
+          "Whose is this"
+        ],
+        [
+          "Stay behind"
+        ],
+        [
+          "Sharing is caring"
+        ],
+        [
+          "Take out a sheet of paper"
+        ],
+        [
+          "We'll start when everyone is quiet"
+        ],
+        [
+          "I was young once"
+        ],
+        [
+          "It's not a race"
+        ],
+        [
+          "Ask three before me"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-cracked-screen",
+    "text": "Name a way people crack their phone screen.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Dropping it",
+        "dropped it",
+        "drop",
+        "falling"
+      ],
+      [
+        "Sitting on it",
+        "sat on it"
+      ],
+      [
+        "Dropping it in the toilet",
+        "toilet"
+      ],
+      [
+        "Throwing it",
+        "threw it",
+        "thrown"
+      ],
+      [
+        "Stepping on it",
+        "stepped on it",
+        "trod on it"
+      ],
+      [
+        "Kids",
+        "toddler",
+        "child"
+      ],
+      [
+        "Dropping it on the road",
+        "pavement",
+        "concrete"
+      ],
+      [
+        "In a pocket with keys",
+        "keys",
+        "in pocket"
+      ],
+      [
+        "Car door",
+        "slammed in door",
+        "shut in door"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Running over it",
+          "car ran over it",
+          "drove over it"
+        ],
+        [
+          "Anger",
+          "threw it in anger",
+          "smashed it"
+        ],
+        [
+          "Pet",
+          "dog chewed it",
+          "cat knocked it"
+        ],
+        [
+          "Falling out of pocket"
+        ],
+        [
+          "Dropping it from the bed",
+          "bed"
+        ],
+        [
+          "Dropping it from a height",
+          "balcony",
+          "stairs"
+        ],
+        [
+          "Sports",
+          "playing football",
+          "ball hit it"
+        ],
+        [
+          "Bike",
+          "cycling fall",
+          "bike crash"
+        ],
+        [
+          "Drunk",
+          "night out"
+        ]
+      ],
+      "treetop": [
+        [
+          "Tripping",
+          "fell over"
+        ],
+        [
+          "Selfie stick"
+        ],
+        [
+          "Bag crushed",
+          "crushed in bag",
+          "heavy bag"
+        ],
+        [
+          "Old age",
+          "wear and tear"
+        ],
+        [
+          "Cold weather",
+          "heat"
+        ],
+        [
+          "Out of hand while texting",
+          "texting while walking"
+        ],
+        [
+          "Rollercoaster",
+          "theme park"
+        ],
+        [
+          "Bumping into wall",
+          "door"
+        ],
+        [
+          "Dropping it while cooking",
+          "kitchen floor"
+        ],
+        [
+          "Gym",
+          "weights"
+        ]
+      ],
+      "grounded": [
+        [
+          "Dropped in the bath",
+          "bath"
+        ],
+        [
+          "Juggling"
+        ],
+        [
+          "Hammer"
+        ],
+        [
+          "Fell off car roof",
+          "car roof"
+        ],
+        [
+          "Hit by a golf ball"
+        ],
+        [
+          "Bird",
+          "seagull"
+        ],
+        [
+          "Washing machine"
+        ],
+        [
+          "Dropping on ice",
+          "ice skating"
+        ],
+        [
+          "Dance floor"
+        ],
+        [
+          "Ski lift",
+          "skiing"
+        ],
+        [
+          "Wedding ring"
+        ],
+        [
+          "Fan blades",
+          "ceiling fan"
+        ],
+        [
+          "Dropped from a plane"
+        ],
+        [
+          "Sumo"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-first-day-job-worries",
+    "text": "What do people worry about on their first day at a new job?",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Making mistakes",
+        "messing up",
+        "getting it wrong"
+      ],
+      [
+        "Fitting in",
+        "being liked",
+        "making friends",
+        "people liking them"
+      ],
+      [
+        "Being late",
+        "getting lost",
+        "arriving on time"
+      ],
+      [
+        "Co-workers",
+        "colleagues",
+        "new people",
+        "meeting people"
+      ],
+      [
+        "Remembering names",
+        "names",
+        "forgetting names"
+      ],
+      [
+        "Boss",
+        "manager",
+        "impressing the boss"
+      ],
+      [
+        "What to wear",
+        "outfit",
+        "clothes",
+        "dress code"
+      ],
+      [
+        "Not knowing what to do",
+        "learning the job",
+        "knowing what to do",
+        "new tasks"
+      ],
+      [
+        "Lunch",
+        "where to eat",
+        "lunch break"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Making a good impression",
+          "first impressions"
+        ],
+        [
+          "Looking stupid",
+          "embarrassing themselves"
+        ],
+        [
+          "Getting fired",
+          "being fired"
+        ],
+        [
+          "Computer systems",
+          "passwords",
+          "technology",
+          "logging in"
+        ],
+        [
+          "Parking",
+          "where to park"
+        ],
+        [
+          "Being too nervous",
+          "anxiety",
+          "nerves"
+        ],
+        [
+          "Toilets",
+          "where the toilet is",
+          "bathroom"
+        ],
+        [
+          "Commute",
+          "getting there",
+          "traffic"
+        ],
+        [
+          "Workload",
+          "too much work"
+        ]
+      ],
+      "treetop": [
+        [
+          "Small talk",
+          "awkward silences"
+        ],
+        [
+          "Asking questions"
+        ],
+        [
+          "Training"
+        ],
+        [
+          "Being judged"
+        ],
+        [
+          "Uniform"
+        ],
+        [
+          "Paperwork",
+          "forms"
+        ],
+        [
+          "Pay",
+          "salary"
+        ],
+        [
+          "Phone calls"
+        ],
+        [
+          "The building",
+          "finding the office"
+        ],
+        [
+          "Hours",
+          "finishing on time"
+        ]
+      ],
+      "grounded": [
+        [
+          "Bad breath"
+        ],
+        [
+          "Sweating"
+        ],
+        [
+          "Spilling coffee"
+        ],
+        [
+          "Tripping over"
+        ],
+        [
+          "Making coffee for everyone",
+          "coffee orders"
+        ],
+        [
+          "Introducing themselves to the team",
+          "speech"
+        ],
+        [
+          "Saying something weird"
+        ],
+        [
+          "Bringing snacks"
+        ],
+        [
+          "Office politics"
+        ],
+        [
+          "Their photo",
+          "id badge photo"
+        ],
+        [
+          "Lift etiquette",
+          "elevator"
+        ],
+        [
+          "Microwave queue"
+        ],
+        [
+          "Knowing the wifi password"
+        ],
+        [
+          "Allergies"
+        ],
+        [
+          "Desk location"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-buy-online",
+    "text": "Name something people often buy online.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Clothes",
+        "clothing",
+        "outfits"
+      ],
+      [
+        "Books",
+        "ebooks"
+      ],
+      [
+        "Shoes",
+        "trainers",
+        "sneakers"
+      ],
+      [
+        "Electronics",
+        "gadgets",
+        "tech"
+      ],
+      [
+        "Groceries",
+        "food shopping",
+        "food"
+      ],
+      [
+        "Takeaway",
+        "food delivery",
+        "takeout",
+        "pizza"
+      ],
+      [
+        "Tickets",
+        "concert tickets",
+        "event tickets",
+        "plane tickets",
+        "flights"
+      ],
+      [
+        "Gifts",
+        "presents"
+      ],
+      [
+        "Makeup",
+        "cosmetics",
+        "beauty products",
+        "skincare"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Phone accessories",
+          "phone case",
+          "charger",
+          "cables"
+        ],
+        [
+          "Furniture"
+        ],
+        [
+          "Toys"
+        ],
+        [
+          "Games",
+          "video games"
+        ],
+        [
+          "Holidays",
+          "hotels",
+          "travel"
+        ],
+        [
+          "Household items",
+          "toilet paper",
+          "cleaning products"
+        ],
+        [
+          "Jewellery",
+          "jewelry"
+        ],
+        [
+          "Pet supplies",
+          "pet food"
+        ],
+        [
+          "Music",
+          "songs"
+        ]
+      ],
+      "treetop": [
+        [
+          "Vitamins",
+          "supplements"
+        ],
+        [
+          "Movies",
+          "films"
+        ],
+        [
+          "Medication",
+          "medicine"
+        ],
+        [
+          "Kitchen gadgets",
+          "kitchen stuff"
+        ],
+        [
+          "Car parts"
+        ],
+        [
+          "Stationery"
+        ],
+        [
+          "Art supplies",
+          "craft supplies"
+        ],
+        [
+          "Sports equipment",
+          "gym gear"
+        ],
+        [
+          "Software",
+          "apps",
+          "subscriptions"
+        ],
+        [
+          "Perfume"
+        ]
+      ],
+      "grounded": [
+        [
+          "Plants",
+          "seeds"
+        ],
+        [
+          "Wedding dress"
+        ],
+        [
+          "Second-hand items",
+          "used items"
+        ],
+        [
+          "Wine"
+        ],
+        [
+          "Coffee beans"
+        ],
+        [
+          "Mattress",
+          "bed"
+        ],
+        [
+          "Glasses",
+          "contact lenses"
+        ],
+        [
+          "Wallpaper"
+        ],
+        [
+          "Tools"
+        ],
+        [
+          "Fabric"
+        ],
+        [
+          "Bike"
+        ],
+        [
+          "Collectibles",
+          "trading cards"
+        ],
+        [
+          "Fishing gear"
+        ],
+        [
+          "Domain name"
+        ],
+        [
+          "Car"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-hide-cash-home",
+    "text": "Name a place people hide cash at home.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Under the mattress",
+        "mattress",
+        "under the bed",
+        "bed"
+      ],
+      [
+        "Sock drawer",
+        "socks",
+        "drawer",
+        "underwear drawer"
+      ],
+      [
+        "Freezer",
+        "fridge"
+      ],
+      [
+        "Cookie jar",
+        "biscuit tin",
+        "jar"
+      ],
+      [
+        "Safe"
+      ],
+      [
+        "Book",
+        "inside a book",
+        "bookshelf"
+      ],
+      [
+        "Shoe box",
+        "shoes",
+        "in a shoe"
+      ],
+      [
+        "Piggy bank",
+        "money box"
+      ],
+      [
+        "Wardrobe",
+        "closet",
+        "coat pocket",
+        "cupboard"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Under the floorboards",
+          "floorboards",
+          "floor"
+        ],
+        [
+          "Behind a picture",
+          "picture frame",
+          "painting"
+        ],
+        [
+          "Envelope",
+          "envelopes"
+        ],
+        [
+          "Pillowcase",
+          "pillow"
+        ],
+        [
+          "Tin can",
+          "coffee tin",
+          "tea tin"
+        ],
+        [
+          "Purse",
+          "old handbag",
+          "wallet"
+        ],
+        [
+          "Jewellery box",
+          "jewelry box"
+        ],
+        [
+          "Toilet cistern",
+          "toilet tank"
+        ],
+        [
+          "Garden",
+          "buried in the garden",
+          "backyard"
+        ]
+      ],
+      "treetop": [
+        [
+          "Freezer bag",
+          "frozen food"
+        ],
+        [
+          "Cereal box"
+        ],
+        [
+          "Attic",
+          "loft"
+        ],
+        [
+          "Garage"
+        ],
+        [
+          "Flower pot",
+          "plant pot"
+        ],
+        [
+          "Under the rug",
+          "carpet",
+          "rug"
+        ],
+        [
+          "Kitchen canister",
+          "flour tin"
+        ],
+        [
+          "Desk drawer"
+        ],
+        [
+          "Behind the fridge"
+        ],
+        [
+          "Vase"
+        ]
+      ],
+      "grounded": [
+        [
+          "Hollowed out book"
+        ],
+        [
+          "Fake can",
+          "diversion safe"
+        ],
+        [
+          "Light fitting"
+        ],
+        [
+          "Air vent",
+          "vent"
+        ],
+        [
+          "Inside a teddy bear",
+          "soft toy"
+        ],
+        [
+          "Couch cushions",
+          "sofa"
+        ],
+        [
+          "Lampshade"
+        ],
+        [
+          "Inside a shoe insole"
+        ],
+        [
+          "Tampon box"
+        ],
+        [
+          "Medicine cabinet"
+        ],
+        [
+          "Mailbox"
+        ],
+        [
+          "Christmas decorations box"
+        ],
+        [
+          "Dog food bag"
+        ],
+        [
+          "Piano"
+        ],
+        [
+          "Behind the skirting board",
+          "skirting board"
+        ],
+        [
+          "Hat"
+        ],
+        [
+          "Curtain hem"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-school-lunchbox",
+    "text": "Name something you would find in a child's school lunchbox.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Sandwich",
+        "sandwiches",
+        "sarnie"
+      ],
+      [
+        "Apple",
+        "fruit",
+        "banana"
+      ],
+      [
+        "Crisps",
+        "chips",
+        "potato chips"
+      ],
+      [
+        "Juice box",
+        "juice",
+        "drink",
+        "water bottle"
+      ],
+      [
+        "Yoghurt",
+        "yogurt"
+      ],
+      [
+        "Biscuits",
+        "cookies"
+      ],
+      [
+        "Chocolate bar",
+        "chocolate",
+        "candy bar",
+        "treat"
+      ],
+      [
+        "Cheese",
+        "cheese stick",
+        "string cheese"
+      ],
+      [
+        "Muesli bar",
+        "granola bar",
+        "cereal bar",
+        "snack bar"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Carrot sticks",
+          "carrots",
+          "vegetables",
+          "veggie sticks"
+        ],
+        [
+          "Grapes"
+        ],
+        [
+          "Crackers"
+        ],
+        [
+          "Raisins",
+          "dried fruit"
+        ],
+        [
+          "Wrap",
+          "roll"
+        ],
+        [
+          "Muffin",
+          "cake"
+        ],
+        [
+          "Note from parents",
+          "lunchbox note",
+          "note"
+        ],
+        [
+          "Popcorn"
+        ],
+        [
+          "Pasta",
+          "leftovers"
+        ]
+      ],
+      "treetop": [
+        [
+          "Napkin",
+          "serviette"
+        ],
+        [
+          "Ham",
+          "meat"
+        ],
+        [
+          "Orange"
+        ],
+        [
+          "Peanut butter sandwich"
+        ],
+        [
+          "Pretzels"
+        ],
+        [
+          "Boiled egg",
+          "egg"
+        ],
+        [
+          "Sushi"
+        ],
+        [
+          "Cucumber"
+        ],
+        [
+          "Fruit snacks",
+          "gummies",
+          "lollies"
+        ],
+        [
+          "Tomatoes",
+          "cherry tomatoes"
+        ]
+      ],
+      "grounded": [
+        [
+          "Fork",
+          "spoon",
+          "cutlery"
+        ],
+        [
+          "Ice pack",
+          "freezer block"
+        ],
+        [
+          "Rice ball"
+        ],
+        [
+          "Pizza slice",
+          "pizza"
+        ],
+        [
+          "Soup",
+          "thermos"
+        ],
+        [
+          "Hummus",
+          "dip"
+        ],
+        [
+          "Sausage roll"
+        ],
+        [
+          "Mango"
+        ],
+        [
+          "Olives"
+        ],
+        [
+          "Seaweed snack",
+          "seaweed"
+        ],
+        [
+          "Pickles"
+        ],
+        [
+          "Spring roll"
+        ],
+        [
+          "Nuts",
+          "peanuts"
+        ],
+        [
+          "Ketchup"
+        ],
+        [
+          "Toy"
+        ],
+        [
+          "Salad"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-needs-charging",
+    "text": "Name a device that needs charging.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Phone",
+        "mobile",
+        "cell phone",
+        "smartphone"
+      ],
+      [
+        "Laptop",
+        "computer",
+        "notebook"
+      ],
+      [
+        "Tablet",
+        "ipad"
+      ],
+      [
+        "Headphones",
+        "earbuds",
+        "earphones",
+        "airpods"
+      ],
+      [
+        "Smartwatch",
+        "watch",
+        "fitness tracker"
+      ],
+      [
+        "Electric car",
+        "ev",
+        "tesla"
+      ],
+      [
+        "Electric toothbrush",
+        "toothbrush"
+      ],
+      [
+        "Game controller",
+        "controller",
+        "gamepad"
+      ],
+      [
+        "Camera"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Speaker",
+          "bluetooth speaker"
+        ],
+        [
+          "E-reader",
+          "kindle"
+        ],
+        [
+          "Power bank",
+          "portable charger"
+        ],
+        [
+          "Electric scooter",
+          "scooter",
+          "e-scooter"
+        ],
+        [
+          "Electric bike",
+          "e-bike"
+        ],
+        [
+          "Vacuum cleaner",
+          "cordless vacuum",
+          "robot vacuum"
+        ],
+        [
+          "Razor",
+          "shaver",
+          "electric razor"
+        ],
+        [
+          "Torch",
+          "flashlight"
+        ],
+        [
+          "Drill",
+          "power drill",
+          "cordless drill"
+        ]
+      ],
+      "treetop": [
+        [
+          "Hair clippers",
+          "trimmer",
+          "clippers"
+        ],
+        [
+          "Drone"
+        ],
+        [
+          "Remote control car",
+          "rc car"
+        ],
+        [
+          "Hearing aid",
+          "hearing aids"
+        ],
+        [
+          "Wireless mouse",
+          "mouse"
+        ],
+        [
+          "Keyboard"
+        ],
+        [
+          "Vape",
+          "e-cigarette"
+        ],
+        [
+          "Baby monitor"
+        ],
+        [
+          "Handheld console",
+          "game console",
+          "nintendo switch"
+        ],
+        [
+          "Cordless phone",
+          "landline"
+        ]
+      ],
+      "grounded": [
+        [
+          "Wheelchair",
+          "mobility scooter"
+        ],
+        [
+          "Golf cart"
+        ],
+        [
+          "Hoverboard"
+        ],
+        [
+          "Lawn mower",
+          "robot lawn mower"
+        ],
+        [
+          "Electric blanket"
+        ],
+        [
+          "Solar lights",
+          "garden lights"
+        ],
+        [
+          "Doorbell camera",
+          "video doorbell"
+        ],
+        [
+          "Walkie talkie"
+        ],
+        [
+          "Massager",
+          "massage gun"
+        ],
+        [
+          "Hair straightener",
+          "cordless straightener"
+        ],
+        [
+          "Milk frother"
+        ],
+        [
+          "Bike light"
+        ],
+        [
+          "Dog collar",
+          "gps tracker"
+        ],
+        [
+          "Pacemaker"
+        ],
+        [
+          "Electric guitar pedal"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-desk-personal-items",
+    "text": "Name a personal item people put on their desk at work.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Family photo",
+        "photo",
+        "picture",
+        "photo frame"
+      ],
+      [
+        "Plant",
+        "pot plant",
+        "cactus",
+        "succulent"
+      ],
+      [
+        "Mug",
+        "coffee mug",
+        "cup"
+      ],
+      [
+        "Water bottle",
+        "bottle",
+        "drink bottle"
+      ],
+      [
+        "Calendar",
+        "desk calendar"
+      ],
+      [
+        "Snacks",
+        "food",
+        "sweets"
+      ],
+      [
+        "Toy",
+        "figurine",
+        "desk toy",
+        "ornament"
+      ],
+      [
+        "Hand cream",
+        "lotion",
+        "moisturiser"
+      ],
+      [
+        "Stress ball"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Lip balm",
+          "chapstick"
+        ],
+        [
+          "Tissues"
+        ],
+        [
+          "Children's drawings",
+          "drawings",
+          "kids art"
+        ],
+        [
+          "Headphones"
+        ],
+        [
+          "Postcards",
+          "cards"
+        ],
+        [
+          "Phone charger",
+          "charger"
+        ],
+        [
+          "Hand sanitiser",
+          "hand sanitizer"
+        ],
+        [
+          "Candle"
+        ],
+        [
+          "Pen holder",
+          "pens"
+        ],
+        [
+          "Clock"
+        ]
+      ],
+      "treetop": [
+        [
+          "Trophy",
+          "award"
+        ],
+        [
+          "Fan",
+          "desk fan"
+        ],
+        [
+          "Diary",
+          "planner",
+          "notebook"
+        ],
+        [
+          "Medication",
+          "painkillers"
+        ],
+        [
+          "Tea",
+          "tea bags"
+        ],
+        [
+          "Sports memorabilia",
+          "team flag",
+          "scarf"
+        ],
+        [
+          "Mirror"
+        ],
+        [
+          "Lamp"
+        ],
+        [
+          "Bobblehead"
+        ],
+        [
+          "Inspirational quote",
+          "quote"
+        ]
+      ],
+      "grounded": [
+        [
+          "Fish tank",
+          "fish"
+        ],
+        [
+          "Rubber duck"
+        ],
+        [
+          "Snow globe"
+        ],
+        [
+          "Lucky charm"
+        ],
+        [
+          "Cushion",
+          "pillow"
+        ],
+        [
+          "Slippers"
+        ],
+        [
+          "Blanket"
+        ],
+        [
+          "Mini fridge"
+        ],
+        [
+          "Crystals",
+          "crystal"
+        ],
+        [
+          "Rubik's cube",
+          "puzzle"
+        ],
+        [
+          "Bonsai tree"
+        ],
+        [
+          "Name plate"
+        ],
+        [
+          "Air purifier"
+        ],
+        [
+          "Perfume"
+        ],
+        [
+          "Magic eight ball"
+        ],
+        [
+          "Hourglass"
+        ],
+        [
+          "Kettle"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-night-jobs",
+    "text": "Name a job where people often work through the night.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Nurse"
+      ],
+      [
+        "Doctor",
+        "surgeon"
+      ],
+      [
+        "Police officer",
+        "police",
+        "cop"
+      ],
+      [
+        "Security guard",
+        "security",
+        "night watchman"
+      ],
+      [
+        "Firefighter",
+        "fireman"
+      ],
+      [
+        "Taxi driver",
+        "cab driver",
+        "uber driver"
+      ],
+      [
+        "Baker"
+      ],
+      [
+        "Paramedic",
+        "ambulance"
+      ],
+      [
+        "Bartender",
+        "barman",
+        "barmaid",
+        "bar staff"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Truck driver",
+          "lorry driver",
+          "trucker"
+        ],
+        [
+          "DJ"
+        ],
+        [
+          "Factory worker",
+          "shift worker"
+        ],
+        [
+          "Cleaner",
+          "janitor",
+          "office cleaner"
+        ],
+        [
+          "Hotel receptionist",
+          "night porter",
+          "receptionist"
+        ],
+        [
+          "Pilot"
+        ],
+        [
+          "Radio host",
+          "radio dj"
+        ],
+        [
+          "Call centre worker",
+          "call center",
+          "emergency dispatcher",
+          "dispatcher"
+        ],
+        [
+          "Bouncer"
+        ]
+      ],
+      "treetop": [
+        [
+          "Flight attendant",
+          "cabin crew"
+        ],
+        [
+          "Petrol station attendant",
+          "gas station attendant",
+          "service station"
+        ],
+        [
+          "Supermarket stacker",
+          "shelf stacker",
+          "night filler"
+        ],
+        [
+          "Prison guard"
+        ],
+        [
+          "Carer",
+          "care worker"
+        ],
+        [
+          "Train driver"
+        ],
+        [
+          "Musician",
+          "band"
+        ],
+        [
+          "Bus driver"
+        ],
+        [
+          "Fisherman"
+        ],
+        [
+          "Milkman"
+        ]
+      ],
+      "grounded": [
+        [
+          "Astronomer"
+        ],
+        [
+          "Rubbish collector",
+          "garbage collector",
+          "bin man"
+        ],
+        [
+          "Street sweeper"
+        ],
+        [
+          "Road worker",
+          "road crew"
+        ],
+        [
+          "Air traffic controller"
+        ],
+        [
+          "Vet"
+        ],
+        [
+          "Lighthouse keeper"
+        ],
+        [
+          "Midwife"
+        ],
+        [
+          "Newspaper printer",
+          "printer"
+        ],
+        [
+          "Night nanny"
+        ],
+        [
+          "Casino dealer",
+          "croupier"
+        ],
+        [
+          "Stock trader"
+        ],
+        [
+          "Funeral director",
+          "undertaker"
+        ],
+        [
+          "Ghost tour guide"
+        ],
+        [
+          "Owl researcher"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-monthly-bills",
+    "text": "Name a bill people pay every month.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Rent"
+      ],
+      [
+        "Electricity",
+        "power",
+        "electric bill",
+        "energy"
+      ],
+      [
+        "Phone bill",
+        "phone",
+        "mobile bill"
+      ],
+      [
+        "Internet",
+        "broadband",
+        "wifi"
+      ],
+      [
+        "Mortgage",
+        "home loan"
+      ],
+      [
+        "Water",
+        "water bill"
+      ],
+      [
+        "Gas",
+        "gas bill"
+      ],
+      [
+        "Car payment",
+        "car loan",
+        "car finance"
+      ],
+      [
+        "Credit card",
+        "credit card bill"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Insurance",
+          "car insurance",
+          "health insurance",
+          "home insurance"
+        ],
+        [
+          "Streaming",
+          "netflix",
+          "subscriptions"
+        ],
+        [
+          "TV",
+          "cable",
+          "tv licence"
+        ],
+        [
+          "Gym membership",
+          "gym"
+        ],
+        [
+          "Council tax",
+          "rates",
+          "property tax"
+        ],
+        [
+          "Childcare",
+          "daycare"
+        ],
+        [
+          "Student loan"
+        ],
+        [
+          "Groceries",
+          "food"
+        ],
+        [
+          "Rubbish collection",
+          "garbage",
+          "trash"
+        ]
+      ],
+      "treetop": [
+        [
+          "School fees"
+        ],
+        [
+          "Loan",
+          "personal loan"
+        ],
+        [
+          "Life insurance"
+        ],
+        [
+          "Music streaming",
+          "spotify"
+        ],
+        [
+          "Phone contract"
+        ],
+        [
+          "Parking",
+          "parking permit"
+        ],
+        [
+          "Transport pass",
+          "travel pass",
+          "bus pass"
+        ],
+        [
+          "Heating",
+          "oil"
+        ],
+        [
+          "Pet insurance"
+        ],
+        [
+          "Strata",
+          "hoa",
+          "service charge"
+        ]
+      ],
+      "grounded": [
+        [
+          "Alarm monitoring",
+          "security system"
+        ],
+        [
+          "Storage unit"
+        ],
+        [
+          "Magazine subscription",
+          "newspaper"
+        ],
+        [
+          "Cleaner",
+          "cleaning service"
+        ],
+        [
+          "Gardener"
+        ],
+        [
+          "Lessons",
+          "music lessons"
+        ],
+        [
+          "Software subscription"
+        ],
+        [
+          "Cloud storage"
+        ],
+        [
+          "Charity donation"
+        ],
+        [
+          "Pocket money",
+          "allowance"
+        ],
+        [
+          "Meal kit"
+        ],
+        [
+          "Dating app"
+        ],
+        [
+          "Window cleaner"
+        ],
+        [
+          "Lottery syndicate"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-mall-shops",
+    "text": "Name a type of shop you would find in a shopping centre.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Clothes shop",
+        "clothing store",
+        "fashion",
+        "boutique"
+      ],
+      [
+        "Shoe shop",
+        "shoes",
+        "shoe store"
+      ],
+      [
+        "Supermarket",
+        "grocery store",
+        "grocer"
+      ],
+      [
+        "Bookshop",
+        "bookstore",
+        "books"
+      ],
+      [
+        "Phone shop",
+        "mobile shop",
+        "phone store"
+      ],
+      [
+        "Electronics store",
+        "electronics",
+        "tech store"
+      ],
+      [
+        "Chemist",
+        "pharmacy",
+        "drugstore"
+      ],
+      [
+        "Jewellery shop",
+        "jeweller",
+        "jewelry store",
+        "jeweler"
+      ],
+      [
+        "Food court",
+        "restaurant",
+        "cafe",
+        "coffee shop"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Department store"
+        ],
+        [
+          "Toy shop",
+          "toy store",
+          "toys"
+        ],
+        [
+          "Sports shop",
+          "sports store"
+        ],
+        [
+          "Hairdresser",
+          "barber",
+          "salon"
+        ],
+        [
+          "Newsagent",
+          "stationery"
+        ],
+        [
+          "Gift shop",
+          "card shop"
+        ],
+        [
+          "Bank"
+        ],
+        [
+          "Cinema",
+          "movie theatre"
+        ],
+        [
+          "Discount store",
+          "dollar store",
+          "pound shop"
+        ]
+      ],
+      "treetop": [
+        [
+          "Optician",
+          "optometrist"
+        ],
+        [
+          "Bakery"
+        ],
+        [
+          "Butcher"
+        ],
+        [
+          "Pet shop",
+          "pet store"
+        ],
+        [
+          "Furniture store",
+          "homewares"
+        ],
+        [
+          "Makeup shop",
+          "cosmetics",
+          "beauty store"
+        ],
+        [
+          "Video game shop",
+          "game store"
+        ],
+        [
+          "Florist"
+        ],
+        [
+          "Nail salon",
+          "nails"
+        ],
+        [
+          "Music shop",
+          "record store"
+        ]
+      ],
+      "grounded": [
+        [
+          "Arcade"
+        ],
+        [
+          "Key cutting",
+          "shoe repair",
+          "cobbler"
+        ],
+        [
+          "Tailor"
+        ],
+        [
+          "Post office"
+        ],
+        [
+          "Dentist"
+        ],
+        [
+          "Gym"
+        ],
+        [
+          "Travel agent"
+        ],
+        [
+          "Liquor store",
+          "bottle shop",
+          "off licence"
+        ],
+        [
+          "Tattoo parlour"
+        ],
+        [
+          "Massage chair"
+        ],
+        [
+          "Dry cleaner"
+        ],
+        [
+          "Lingerie"
+        ],
+        [
+          "Party shop"
+        ],
+        [
+          "Craft shop"
+        ],
+        [
+          "Bowling alley"
+        ],
+        [
+          "Phone repair kiosk"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-detention-reasons",
+    "text": "Name something that could get a student a detention.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Talking in class",
+        "talking",
+        "chatting"
+      ],
+      [
+        "Being late",
+        "lateness",
+        "tardy"
+      ],
+      [
+        "Not doing homework",
+        "no homework",
+        "forgot homework"
+      ],
+      [
+        "Fighting",
+        "fight",
+        "hitting"
+      ],
+      [
+        "Being rude",
+        "cheek",
+        "rudeness",
+        "back chat",
+        "answering back"
+      ],
+      [
+        "Phone in class",
+        "using phone",
+        "phone"
+      ],
+      [
+        "Swearing",
+        "bad language",
+        "cursing"
+      ],
+      [
+        "Cheating",
+        "copying"
+      ],
+      [
+        "Skipping class",
+        "truancy",
+        "bunking",
+        "wagging"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Bullying"
+        ],
+        [
+          "Chewing gum",
+          "gum"
+        ],
+        [
+          "Uniform",
+          "wrong uniform",
+          "dress code"
+        ],
+        [
+          "Throwing things",
+          "paper planes"
+        ],
+        [
+          "Disrupting class",
+          "mucking around",
+          "messing about",
+          "misbehaving"
+        ],
+        [
+          "Vandalism",
+          "graffiti"
+        ],
+        [
+          "Lying"
+        ],
+        [
+          "Running in corridors",
+          "running"
+        ],
+        [
+          "Disrespecting teacher"
+        ]
+      ],
+      "treetop": [
+        [
+          "Smoking",
+          "vaping"
+        ],
+        [
+          "Not paying attention"
+        ],
+        [
+          "Eating in class"
+        ],
+        [
+          "Forgetting books",
+          "no equipment"
+        ],
+        [
+          "Pranks",
+          "practical joke"
+        ],
+        [
+          "Leaving without permission"
+        ],
+        [
+          "Stealing",
+          "theft"
+        ],
+        [
+          "Making noise"
+        ],
+        [
+          "Sleeping in class"
+        ],
+        [
+          "Passing notes"
+        ]
+      ],
+      "grounded": [
+        [
+          "Writing on desk"
+        ],
+        [
+          "Wearing a hat"
+        ],
+        [
+          "Makeup",
+          "jewellery"
+        ],
+        [
+          "Laughing"
+        ],
+        [
+          "Breaking a window"
+        ],
+        [
+          "Pulling fire alarm",
+          "fire alarm"
+        ],
+        [
+          "Spitting"
+        ],
+        [
+          "Hair colour",
+          "dyed hair"
+        ],
+        [
+          "Bringing a pet"
+        ],
+        [
+          "Climbing"
+        ],
+        [
+          "Out of bounds"
+        ],
+        [
+          "Snowball fight"
+        ],
+        [
+          "Water fight"
+        ],
+        [
+          "Headphones in"
+        ],
+        [
+          "Calling teacher mum"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-morning-phone-check",
+    "text": "What is the first thing people check on their phone in the morning?",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Messages",
+        "texts",
+        "whatsapp"
+      ],
+      [
+        "Time",
+        "the time",
+        "clock"
+      ],
+      [
+        "Social media",
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      [
+        "Email",
+        "emails"
+      ],
+      [
+        "Weather",
+        "the forecast"
+      ],
+      [
+        "Notifications",
+        "missed notifications"
+      ],
+      [
+        "News",
+        "headlines"
+      ],
+      [
+        "Missed calls",
+        "calls",
+        "voicemail"
+      ],
+      [
+        "Alarm",
+        "snooze",
+        "turn off alarm"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Calendar",
+          "schedule",
+          "diary"
+        ],
+        [
+          "Battery",
+          "battery level"
+        ],
+        [
+          "Sleep tracker",
+          "sleep score"
+        ],
+        [
+          "Bank account",
+          "balance",
+          "banking"
+        ],
+        [
+          "Date"
+        ],
+        [
+          "Games",
+          "daily puzzle",
+          "wordle"
+        ],
+        [
+          "Traffic",
+          "commute"
+        ],
+        [
+          "Work chat",
+          "slack",
+          "teams"
+        ],
+        [
+          "Steps",
+          "fitness"
+        ]
+      ],
+      "treetop": [
+        [
+          "Snapchat"
+        ],
+        [
+          "Dating apps",
+          "matches"
+        ],
+        [
+          "Stock prices",
+          "stocks",
+          "crypto"
+        ],
+        [
+          "Reddit"
+        ],
+        [
+          "Football scores",
+          "sports scores"
+        ],
+        [
+          "Horoscope"
+        ],
+        [
+          "Group chat"
+        ],
+        [
+          "Train times",
+          "bus times"
+        ],
+        [
+          "Photos"
+        ],
+        [
+          "Duolingo",
+          "language streak"
+        ]
+      ],
+      "grounded": [
+        [
+          "Baby monitor"
+        ],
+        [
+          "Security camera"
+        ],
+        [
+          "Lottery results"
+        ],
+        [
+          "Moon phase"
+        ],
+        [
+          "Pollen count"
+        ],
+        [
+          "Surf report"
+        ],
+        [
+          "Delivery tracking",
+          "parcel"
+        ],
+        [
+          "Bible verse",
+          "devotional"
+        ],
+        [
+          "Meditation app"
+        ],
+        [
+          "Hair in camera"
+        ],
+        [
+          "Messages from partner"
+        ],
+        [
+          "Period tracker"
+        ],
+        [
+          "Air quality"
+        ],
+        [
+          "Auction bids"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-interview-questions",
+    "text": "Name a question you might be asked in a job interview.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Why do you want this job",
+        "why this job",
+        "why do you want to work here"
+      ],
+      [
+        "Tell me about yourself",
+        "about yourself"
+      ],
+      [
+        "What are your strengths",
+        "strengths",
+        "greatest strength"
+      ],
+      [
+        "What are your weaknesses",
+        "weaknesses",
+        "biggest weakness"
+      ],
+      [
+        "Where do you see yourself in five years",
+        "five years",
+        "future plans"
+      ],
+      [
+        "Why should we hire you",
+        "why you"
+      ],
+      [
+        "Previous experience",
+        "experience",
+        "work history",
+        "tell me about your experience"
+      ],
+      [
+        "Salary expectations",
+        "expected salary",
+        "how much do you want"
+      ],
+      [
+        "Do you have any questions",
+        "any questions for us"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Why did you leave your last job",
+          "why are you leaving"
+        ],
+        [
+          "Describe a challenge",
+          "biggest challenge",
+          "difficult situation"
+        ],
+        [
+          "Teamwork",
+          "can you work in a team"
+        ],
+        [
+          "What do you know about us",
+          "about the company"
+        ],
+        [
+          "When can you start",
+          "start date",
+          "availability"
+        ],
+        [
+          "Qualifications",
+          "education"
+        ],
+        [
+          "Greatest achievement",
+          "proudest achievement"
+        ],
+        [
+          "Hobbies",
+          "interests"
+        ],
+        [
+          "How do you handle stress",
+          "stress"
+        ]
+      ],
+      "treetop": [
+        [
+          "Describe yourself in three words",
+          "three words"
+        ],
+        [
+          "Conflict with a colleague",
+          "conflict"
+        ],
+        [
+          "References"
+        ],
+        [
+          "Do you work well under pressure",
+          "pressure"
+        ],
+        [
+          "A time you failed",
+          "failure"
+        ],
+        [
+          "Why the gap in your cv",
+          "gap in resume"
+        ],
+        [
+          "Are you willing to relocate",
+          "relocate"
+        ],
+        [
+          "Leadership",
+          "leadership experience"
+        ],
+        [
+          "Are you a team player"
+        ],
+        [
+          "Can you work weekends",
+          "weekends"
+        ]
+      ],
+      "grounded": [
+        [
+          "If you were an animal what would you be",
+          "animal"
+        ],
+        [
+          "Sell me this pen",
+          "pen"
+        ],
+        [
+          "How many golf balls fit in a plane"
+        ],
+        [
+          "Do you drive",
+          "licence"
+        ],
+        [
+          "Favourite book"
+        ],
+        [
+          "What motivates you"
+        ],
+        [
+          "Biggest mistake"
+        ],
+        [
+          "Who is your role model",
+          "role model"
+        ],
+        [
+          "Are you applying elsewhere",
+          "other interviews"
+        ],
+        [
+          "Overtime"
+        ],
+        [
+          "Criminal record"
+        ],
+        [
+          "Can you lift heavy things"
+        ],
+        [
+          "What would your friends say about you"
+        ],
+        [
+          "Pet peeves"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-interview-outfit",
+    "text": "Name something people wear to a job interview.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Suit",
+        "business suit"
+      ],
+      [
+        "Tie",
+        "neck tie"
+      ],
+      [
+        "Shirt",
+        "dress shirt",
+        "button up shirt",
+        "collared shirt"
+      ],
+      [
+        "Smart shoes",
+        "dress shoes",
+        "heels",
+        "polished shoes",
+        "shoes"
+      ],
+      [
+        "Trousers",
+        "pants",
+        "slacks",
+        "dress pants"
+      ],
+      [
+        "Blazer",
+        "jacket",
+        "suit jacket"
+      ],
+      [
+        "Skirt",
+        "pencil skirt"
+      ],
+      [
+        "Dress"
+      ],
+      [
+        "Watch"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Blouse"
+        ],
+        [
+          "Smile"
+        ],
+        [
+          "Makeup"
+        ],
+        [
+          "Perfume",
+          "aftershave",
+          "cologne"
+        ],
+        [
+          "Jewellery",
+          "jewelry",
+          "earrings",
+          "necklace"
+        ],
+        [
+          "Belt"
+        ],
+        [
+          "Tights",
+          "stockings",
+          "pantyhose"
+        ],
+        [
+          "Glasses"
+        ],
+        [
+          "Socks"
+        ]
+      ],
+      "treetop": [
+        [
+          "Cardigan"
+        ],
+        [
+          "Jumper",
+          "sweater"
+        ],
+        [
+          "Waistcoat",
+          "vest"
+        ],
+        [
+          "Cufflinks"
+        ],
+        [
+          "Name badge"
+        ],
+        [
+          "Hair gel"
+        ],
+        [
+          "Pearls"
+        ],
+        [
+          "Deodorant"
+        ],
+        [
+          "Coat",
+          "overcoat"
+        ],
+        [
+          "Loafers"
+        ]
+      ],
+      "grounded": [
+        [
+          "Bow tie"
+        ],
+        [
+          "Lucky socks",
+          "lucky underwear"
+        ],
+        [
+          "Pocket square"
+        ],
+        [
+          "Turtleneck"
+        ],
+        [
+          "Scarf"
+        ],
+        [
+          "Brooch"
+        ],
+        [
+          "Tie clip"
+        ],
+        [
+          "Uniform"
+        ],
+        [
+          "Nail polish"
+        ],
+        [
+          "Suspenders",
+          "braces"
+        ],
+        [
+          "Hat"
+        ],
+        [
+          "Trench coat"
+        ],
+        [
+          "Lanyard"
+        ],
+        [
+          "Sneakers",
+          "trainers"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-computer-problems",
+    "text": "Name a problem people have with their computer.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Running slow",
+        "slow",
+        "slow computer",
+        "lagging",
+        "laggy"
+      ],
+      [
+        "Virus",
+        "malware",
+        "viruses"
+      ],
+      [
+        "Freezing",
+        "frozen",
+        "crashes",
+        "crashing",
+        "hangs"
+      ],
+      [
+        "Won't turn on",
+        "won't start",
+        "won't boot",
+        "dead"
+      ],
+      [
+        "Internet not working",
+        "no internet",
+        "wifi problems",
+        "connection"
+      ],
+      [
+        "Battery",
+        "battery dies",
+        "battery life"
+      ],
+      [
+        "Updates",
+        "forced updates",
+        "updating"
+      ],
+      [
+        "Blue screen",
+        "blue screen of death"
+      ],
+      [
+        "Forgotten password",
+        "password",
+        "locked out"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Overheating",
+          "too hot",
+          "fan noise",
+          "loud fan"
+        ],
+        [
+          "Printer won't connect",
+          "printer"
+        ],
+        [
+          "Storage full",
+          "out of space",
+          "full hard drive",
+          "no space"
+        ],
+        [
+          "Pop ups",
+          "adverts",
+          "ads"
+        ],
+        [
+          "Broken screen",
+          "cracked screen",
+          "screen"
+        ],
+        [
+          "Keyboard",
+          "keys sticking",
+          "spilled drink"
+        ],
+        [
+          "Spinning wheel",
+          "loading",
+          "buffering"
+        ],
+        [
+          "Lost files",
+          "deleted files",
+          "lost work"
+        ],
+        [
+          "Mouse not working",
+          "mouse"
+        ]
+      ],
+      "treetop": [
+        [
+          "Hacked",
+          "hacking"
+        ],
+        [
+          "Charger broken",
+          "not charging"
+        ],
+        [
+          "Sound not working",
+          "no sound",
+          "audio"
+        ],
+        [
+          "Software won't install",
+          "apps crashing",
+          "program crashing"
+        ],
+        [
+          "Too many tabs"
+        ],
+        [
+          "Spam",
+          "junk email"
+        ],
+        [
+          "Webcam not working",
+          "camera"
+        ],
+        [
+          "Dead pixels"
+        ],
+        [
+          "Unwanted toolbar"
+        ],
+        [
+          "Outdated",
+          "too old",
+          "obsolete"
+        ]
+      ],
+      "grounded": [
+        [
+          "Cat on keyboard"
+        ],
+        [
+          "Sticky mouse"
+        ],
+        [
+          "Ransomware"
+        ],
+        [
+          "Driver errors",
+          "drivers"
+        ],
+        [
+          "Bluetooth won't pair"
+        ],
+        [
+          "Font too small"
+        ],
+        [
+          "Dust"
+        ],
+        [
+          "Clock wrong"
+        ],
+        [
+          "Caps lock stuck",
+          "caps lock"
+        ],
+        [
+          "Ghost cursor"
+        ],
+        [
+          "Touchpad"
+        ],
+        [
+          "Hard drive clicking"
+        ],
+        [
+          "Dodgy usb port",
+          "usb"
+        ],
+        [
+          "Microphone muted"
+        ],
+        [
+          "Wrong language"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-chores-pocket-money",
+    "text": "Name a chore children do to earn pocket money.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Washing dishes",
+        "dishes",
+        "washing up",
+        "doing the dishes"
+      ],
+      [
+        "Cleaning their room",
+        "tidying their room",
+        "tidying up"
+      ],
+      [
+        "Vacuuming",
+        "hoovering"
+      ],
+      [
+        "Taking out the rubbish",
+        "taking out the trash",
+        "bins",
+        "putting bins out"
+      ],
+      [
+        "Mowing the lawn",
+        "mowing",
+        "cutting grass"
+      ],
+      [
+        "Making their bed",
+        "making the bed"
+      ],
+      [
+        "Washing the car",
+        "cleaning the car",
+        "car wash"
+      ],
+      [
+        "Feeding the pet",
+        "feeding the dog",
+        "walking the dog",
+        "pet care"
+      ],
+      [
+        "Laundry",
+        "folding clothes",
+        "washing clothes"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Dusting"
+        ],
+        [
+          "Setting the table",
+          "laying the table"
+        ],
+        [
+          "Gardening",
+          "weeding",
+          "raking leaves"
+        ],
+        [
+          "Loading the dishwasher",
+          "emptying the dishwasher",
+          "dishwasher"
+        ],
+        [
+          "Cleaning the bathroom",
+          "cleaning the toilet"
+        ],
+        [
+          "Sweeping"
+        ],
+        [
+          "Mopping"
+        ],
+        [
+          "Cooking",
+          "helping cook",
+          "making dinner"
+        ],
+        [
+          "Babysitting",
+          "minding siblings"
+        ]
+      ],
+      "treetop": [
+        [
+          "Ironing"
+        ],
+        [
+          "Shopping",
+          "carrying shopping",
+          "unpacking groceries"
+        ],
+        [
+          "Cleaning windows",
+          "windows"
+        ],
+        [
+          "Watering plants"
+        ],
+        [
+          "Cleaning out the cat litter",
+          "litter box"
+        ],
+        [
+          "Polishing shoes"
+        ],
+        [
+          "Shovelling snow",
+          "snow"
+        ],
+        [
+          "Recycling"
+        ],
+        [
+          "Hanging washing",
+          "hanging out washing"
+        ],
+        [
+          "Wiping the table"
+        ]
+      ],
+      "grounded": [
+        [
+          "Picking up dog poo",
+          "dog poop"
+        ],
+        [
+          "Cleaning the fridge"
+        ],
+        [
+          "Cleaning the gutters"
+        ],
+        [
+          "Washing the dog"
+        ],
+        [
+          "Cleaning the pool"
+        ],
+        [
+          "Collecting eggs",
+          "chickens"
+        ],
+        [
+          "Sorting socks"
+        ],
+        [
+          "Getting the mail",
+          "collecting post"
+        ],
+        [
+          "Massages",
+          "back rub"
+        ],
+        [
+          "Fixing computers",
+          "tech support"
+        ],
+        [
+          "Painting the fence"
+        ],
+        [
+          "Homework"
+        ],
+        [
+          "Good grades"
+        ],
+        [
+          "Practising piano"
+        ],
+        [
+          "Recycling cans"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-return-reasons",
+    "text": "Name a reason someone returns something to a shop.",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Wrong size",
+        "doesn't fit",
+        "too small",
+        "too big"
+      ],
+      [
+        "Broken",
+        "faulty",
+        "damaged",
+        "doesn't work",
+        "defective"
+      ],
+      [
+        "Don't like it",
+        "changed mind",
+        "didn't like it"
+      ],
+      [
+        "Unwanted gift",
+        "gift",
+        "present"
+      ],
+      [
+        "Wrong colour",
+        "colour"
+      ],
+      [
+        "Found it cheaper",
+        "cheaper elsewhere",
+        "better price"
+      ],
+      [
+        "Not as described",
+        "not what expected",
+        "looks different"
+      ],
+      [
+        "Missing parts",
+        "parts missing",
+        "incomplete"
+      ],
+      [
+        "Wrong item",
+        "wrong product"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Too expensive",
+          "buyer's remorse",
+          "can't afford"
+        ],
+        [
+          "Bought twice",
+          "duplicate",
+          "already have one"
+        ],
+        [
+          "Out of date",
+          "expired",
+          "gone off"
+        ],
+        [
+          "Poor quality",
+          "cheap quality",
+          "falls apart"
+        ],
+        [
+          "Doesn't suit me",
+          "unflattering"
+        ],
+        [
+          "Stain",
+          "dirty",
+          "marked"
+        ],
+        [
+          "Allergic reaction"
+        ],
+        [
+          "Not needed",
+          "don't need it"
+        ],
+        [
+          "Smells funny",
+          "smell"
+        ]
+      ],
+      "treetop": [
+        [
+          "Doesn't match",
+          "doesn't go"
+        ],
+        [
+          "Hole",
+          "ripped",
+          "torn"
+        ],
+        [
+          "Uncomfortable"
+        ],
+        [
+          "Wrong model"
+        ],
+        [
+          "Overcharged",
+          "price error"
+        ],
+        [
+          "Bad fit"
+        ],
+        [
+          "Recall",
+          "product recall"
+        ],
+        [
+          "Too heavy"
+        ],
+        [
+          "Too loud"
+        ],
+        [
+          "Wobbly"
+        ]
+      ],
+      "grounded": [
+        [
+          "Partner disapproves"
+        ],
+        [
+          "Worn once",
+          "wore it once"
+        ],
+        [
+          "Event cancelled"
+        ],
+        [
+          "Bad smell from food"
+        ],
+        [
+          "Insects"
+        ],
+        [
+          "Assembly too hard"
+        ],
+        [
+          "Wrong voltage"
+        ],
+        [
+          "Pet chewed it"
+        ],
+        [
+          "Doesn't fit in car"
+        ],
+        [
+          "Discount ended"
+        ],
+        [
+          "Shrunk"
+        ],
+        [
+          "Faded"
+        ],
+        [
+          "Exchange for credit"
+        ],
+        [
+          "Wedding off"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-printer-problems",
+    "text": "Name something that goes wrong with an office printer.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Paper jam",
+        "jammed",
+        "jam"
+      ],
+      [
+        "Out of ink",
+        "no ink",
+        "out of toner",
+        "toner",
+        "ink"
+      ],
+      [
+        "Out of paper",
+        "no paper"
+      ],
+      [
+        "Won't connect",
+        "offline",
+        "not connecting",
+        "network"
+      ],
+      [
+        "Smudged prints",
+        "smudges",
+        "streaks",
+        "lines"
+      ],
+      [
+        "Won't print",
+        "not printing",
+        "nothing happens"
+      ],
+      [
+        "Queue stuck",
+        "print queue",
+        "stuck job"
+      ],
+      [
+        "Error message",
+        "error",
+        "error code"
+      ],
+      [
+        "Broken",
+        "breaks down",
+        "out of order"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Slow",
+          "too slow"
+        ],
+        [
+          "Prints blank pages",
+          "blank pages"
+        ],
+        [
+          "Wrong tray",
+          "tray problems"
+        ],
+        [
+          "Prints wrong colours",
+          "colours wrong",
+          "faded"
+        ],
+        [
+          "Crumpled paper",
+          "creased"
+        ],
+        [
+          "Double printing",
+          "prints twice",
+          "duplicates"
+        ],
+        [
+          "Someone else's printing",
+          "collecting wrong pages"
+        ],
+        [
+          "Driver problems",
+          "drivers"
+        ],
+        [
+          "Won't scan",
+          "scanner"
+        ]
+      ],
+      "treetop": [
+        [
+          "Overheating"
+        ],
+        [
+          "Loud noises",
+          "grinding",
+          "noisy"
+        ],
+        [
+          "Prints wrong size",
+          "wrong size"
+        ],
+        [
+          "Paper feed",
+          "not feeding"
+        ],
+        [
+          "Low ink warnings"
+        ],
+        [
+          "Prints gibberish",
+          "random symbols"
+        ],
+        [
+          "Sleep mode",
+          "won't wake"
+        ],
+        [
+          "Staples jam",
+          "stapler jammed"
+        ],
+        [
+          "Password",
+          "login",
+          "id card"
+        ],
+        [
+          "Queue jumping",
+          "people pushing in"
+        ]
+      ],
+      "grounded": [
+        [
+          "Prints upside down"
+        ],
+        [
+          "Smells",
+          "burning smell"
+        ],
+        [
+          "Leaks toner"
+        ],
+        [
+          "Breaks when urgent",
+          "urgent"
+        ],
+        [
+          "Kicks the printer",
+          "people hitting it"
+        ],
+        [
+          "Hungry for cartridges"
+        ],
+        [
+          "Prints 100 copies"
+        ],
+        [
+          "Spider inside"
+        ],
+        [
+          "Paper cuts"
+        ],
+        [
+          "Ghosting",
+          "ghost images"
+        ],
+        [
+          "Margins cut off"
+        ],
+        [
+          "Prints envelopes wrong"
+        ],
+        [
+          "Duplex fails"
+        ],
+        [
+          "Cleaning cycle"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-teacher-leaves-room",
+    "text": "Name something students do when the teacher leaves the room.",
+    "difficulty": "medium",
+    "answers": [
+      [
+        "Talk",
+        "chat",
+        "talking",
+        "chatting"
+      ],
+      [
+        "Use their phones",
+        "phones",
+        "check phone",
+        "texting"
+      ],
+      [
+        "Throw things",
+        "paper planes",
+        "throwing paper"
+      ],
+      [
+        "Mess around",
+        "muck about",
+        "play around",
+        "misbehave"
+      ],
+      [
+        "Get out of their seats",
+        "walk around",
+        "stand up",
+        "swap seats"
+      ],
+      [
+        "Shout",
+        "yell",
+        "get loud",
+        "make noise"
+      ],
+      [
+        "Copy homework",
+        "cheat",
+        "copy answers"
+      ],
+      [
+        "Laugh",
+        "giggle"
+      ],
+      [
+        "Gossip"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Play games",
+          "games"
+        ],
+        [
+          "Eat",
+          "snacks",
+          "eat sweets"
+        ],
+        [
+          "Draw on the board",
+          "write on whiteboard",
+          "whiteboard"
+        ],
+        [
+          "Keep working",
+          "carry on working",
+          "study"
+        ],
+        [
+          "Sleep",
+          "nap",
+          "put head down"
+        ],
+        [
+          "Dance",
+          "music"
+        ],
+        [
+          "Pranks",
+          "practical jokes"
+        ],
+        [
+          "Pass notes",
+          "notes"
+        ],
+        [
+          "Look out the door",
+          "lookout",
+          "keep watch"
+        ]
+      ],
+      "treetop": [
+        [
+          "Fight",
+          "wrestle"
+        ],
+        [
+          "Look at teacher's desk",
+          "snoop"
+        ],
+        [
+          "Do nothing",
+          "sit quietly"
+        ],
+        [
+          "Draw",
+          "doodle"
+        ],
+        [
+          "Open windows"
+        ],
+        [
+          "Hide"
+        ],
+        [
+          "Take selfies",
+          "photos"
+        ],
+        [
+          "Pretend to be the teacher",
+          "impressions"
+        ],
+        [
+          "Braid hair",
+          "do hair"
+        ],
+        [
+          "Change the clock"
+        ]
+      ],
+      "grounded": [
+        [
+          "Sing"
+        ],
+        [
+          "Climb on desks",
+          "stand on tables"
+        ],
+        [
+          "Leave the room",
+          "escape"
+        ],
+        [
+          "Rearrange desks"
+        ],
+        [
+          "Arm wrestle"
+        ],
+        [
+          "Tidy up"
+        ],
+        [
+          "Read"
+        ],
+        [
+          "Flip bottles",
+          "bottle flip"
+        ],
+        [
+          "Play cards"
+        ],
+        [
+          "Spin chairs"
+        ],
+        [
+          "Order takeaway"
+        ],
+        [
+          "Call parents"
+        ],
+        [
+          "Hide the teacher's chair"
+        ],
+        [
+          "Make a fort"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-after-retirement",
+    "text": "Name something people look forward to doing after they retire.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Travel",
+        "travelling",
+        "see the world",
+        "holidays"
+      ],
+      [
+        "Golf",
+        "playing golf"
+      ],
+      [
+        "Gardening",
+        "garden"
+      ],
+      [
+        "Relaxing",
+        "rest",
+        "doing nothing",
+        "taking it easy"
+      ],
+      [
+        "Grandchildren",
+        "spending time with grandkids",
+        "babysitting"
+      ],
+      [
+        "Sleeping in",
+        "lie in",
+        "sleep"
+      ],
+      [
+        "Fishing"
+      ],
+      [
+        "Reading",
+        "books"
+      ],
+      [
+        "Spending time with family",
+        "family"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Hobbies",
+          "new hobby"
+        ],
+        [
+          "Volunteering",
+          "charity work"
+        ],
+        [
+          "Cruise",
+          "going on cruises"
+        ],
+        [
+          "Cooking",
+          "baking"
+        ],
+        [
+          "Caravan trip",
+          "road trip",
+          "camping"
+        ],
+        [
+          "Painting",
+          "art"
+        ],
+        [
+          "Walking",
+          "hiking"
+        ],
+        [
+          "Learning something new",
+          "taking classes",
+          "study"
+        ],
+        [
+          "Moving to the beach",
+          "beach",
+          "seaside"
+        ]
+      ],
+      "treetop": [
+        [
+          "Bowls",
+          "lawn bowls"
+        ],
+        [
+          "Knitting",
+          "sewing",
+          "crafts"
+        ],
+        [
+          "Watching tv",
+          "tv"
+        ],
+        [
+          "Exercise",
+          "gym",
+          "yoga"
+        ],
+        [
+          "Writing a book",
+          "writing"
+        ],
+        [
+          "Moving house",
+          "downsizing"
+        ],
+        [
+          "Clubs",
+          "social clubs"
+        ],
+        [
+          "DIY",
+          "home projects"
+        ],
+        [
+          "Learning an instrument",
+          "piano",
+          "guitar"
+        ],
+        [
+          "Sport",
+          "tennis"
+        ]
+      ],
+      "grounded": [
+        [
+          "Bird watching"
+        ],
+        [
+          "Bingo"
+        ],
+        [
+          "Model trains"
+        ],
+        [
+          "Part-time job"
+        ],
+        [
+          "Starting a business"
+        ],
+        [
+          "Fixing cars",
+          "restoring cars"
+        ],
+        [
+          "Dancing",
+          "ballroom"
+        ],
+        [
+          "Chess"
+        ],
+        [
+          "Wine tasting"
+        ],
+        [
+          "Beekeeping"
+        ],
+        [
+          "Puzzles",
+          "crosswords"
+        ],
+        [
+          "Genealogy",
+          "family tree"
+        ],
+        [
+          "Pickleball"
+        ],
+        [
+          "Learning languages"
+        ],
+        [
+          "Building a shed"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-dangerous-jobs",
+    "text": "Name a dangerous job.",
+    "difficulty": "hard",
+    "answers": [
+      [
+        "Firefighter",
+        "fireman"
+      ],
+      [
+        "Police officer",
+        "police",
+        "cop"
+      ],
+      [
+        "Soldier",
+        "army",
+        "military"
+      ],
+      [
+        "Miner",
+        "coal miner",
+        "mining"
+      ],
+      [
+        "Construction worker",
+        "builder",
+        "construction"
+      ],
+      [
+        "Stuntman",
+        "stunt double",
+        "stunt performer"
+      ],
+      [
+        "Fisherman",
+        "deep sea fishing",
+        "fishing"
+      ],
+      [
+        "Bomb disposal",
+        "bomb squad"
+      ],
+      [
+        "Electrician"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Lumberjack",
+          "logger",
+          "tree surgeon",
+          "arborist"
+        ],
+        [
+          "Window cleaner",
+          "skyscraper window cleaner"
+        ],
+        [
+          "Astronaut"
+        ],
+        [
+          "Pilot"
+        ],
+        [
+          "Racing driver",
+          "race car driver"
+        ],
+        [
+          "Security guard",
+          "bodyguard"
+        ],
+        [
+          "Oil rig worker",
+          "oil rig"
+        ],
+        [
+          "Scaffolder",
+          "roofer"
+        ],
+        [
+          "Paramedic"
+        ]
+      ],
+      "treetop": [
+        [
+          "Lion tamer",
+          "animal trainer"
+        ],
+        [
+          "Bull rider",
+          "rodeo"
+        ],
+        [
+          "Zookeeper"
+        ],
+        [
+          "Deep sea diver",
+          "diver"
+        ],
+        [
+          "Crocodile handler",
+          "snake handler"
+        ],
+        [
+          "Truck driver"
+        ],
+        [
+          "Lifeguard"
+        ],
+        [
+          "Boxer",
+          "fighter",
+          "mma"
+        ],
+        [
+          "Journalist",
+          "war reporter",
+          "war correspondent"
+        ],
+        [
+          "Prison guard"
+        ]
+      ],
+      "grounded": [
+        [
+          "Volcanologist"
+        ],
+        [
+          "Storm chaser"
+        ],
+        [
+          "Test pilot"
+        ],
+        [
+          "Shark researcher"
+        ],
+        [
+          "Bullfighter",
+          "matador"
+        ],
+        [
+          "Mountain guide",
+          "sherpa"
+        ],
+        [
+          "Demolition worker"
+        ],
+        [
+          "Crab fisherman"
+        ],
+        [
+          "Spy"
+        ],
+        [
+          "Bounty hunter"
+        ],
+        [
+          "Taxi driver"
+        ],
+        [
+          "Tightrope walker"
+        ],
+        [
+          "Circus performer"
+        ],
+        [
+          "Skydiving instructor"
+        ],
+        [
+          "Farmer"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "survey-work-lost-wallet-first",
+    "text": "What is the first thing you would do if you lost your wallet?",
+    "difficulty": "easy",
+    "answers": [
+      [
+        "Cancel cards",
+        "cancel bank cards",
+        "call the bank",
+        "freeze cards",
+        "block cards"
+      ],
+      [
+        "Retrace steps",
+        "look for it",
+        "search",
+        "go back"
+      ],
+      [
+        "Panic",
+        "freak out",
+        "cry"
+      ],
+      [
+        "Call the police",
+        "police",
+        "report it"
+      ],
+      [
+        "Check pockets",
+        "check bag"
+      ],
+      [
+        "Ask around",
+        "ask people"
+      ],
+      [
+        "Call the shop",
+        "call the restaurant",
+        "ring the place"
+      ],
+      [
+        "Lost and found",
+        "lost property"
+      ],
+      [
+        "Swear",
+        "curse"
+      ]
+    ],
+    "offBoard": {
+      "kite": [
+        [
+          "Check bank account",
+          "check balance",
+          "banking app"
+        ],
+        [
+          "Tell partner",
+          "call family",
+          "call mum"
+        ],
+        [
+          "Check the car"
+        ],
+        [
+          "Track it",
+          "airtag",
+          "tracker"
+        ],
+        [
+          "Replace licence",
+          "replace id"
+        ],
+        [
+          "Social media post",
+          "post online"
+        ],
+        [
+          "Sit down",
+          "calm down",
+          "breathe"
+        ],
+        [
+          "Check home"
+        ],
+        [
+          "Retrace with cctv",
+          "check cameras"
+        ]
+      ],
+      "treetop": [
+        [
+          "Borrow money"
+        ],
+        [
+          "Pray"
+        ],
+        [
+          "Check bins"
+        ],
+        [
+          "Walk home",
+          "get bus home"
+        ],
+        [
+          "Change passwords"
+        ],
+        [
+          "Call a friend"
+        ],
+        [
+          "Get a new wallet"
+        ],
+        [
+          "Report to work"
+        ],
+        [
+          "Search the couch"
+        ],
+        [
+          "Wait for someone to return it"
+        ]
+      ],
+      "grounded": [
+        [
+          "Call a psychic"
+        ],
+        [
+          "Put up posters",
+          "flyers"
+        ],
+        [
+          "Offer reward"
+        ],
+        [
+          "Hire a detective"
+        ],
+        [
+          "Cancel library card"
+        ],
+        [
+          "Check under the car seat"
+        ],
+        [
+          "Blame the dog"
+        ],
+        [
+          "Check washing machine"
+        ],
+        [
+          "Check the fridge"
+        ],
+        [
+          "Hypnosis"
+        ],
+        [
+          "Ask a neighbour"
+        ],
+        [
+          "Order takeaway"
+        ],
+        [
+          "Shrug it off"
+        ],
+        [
+          "Laugh"
+        ]
+      ]
+    }
+  }
+]

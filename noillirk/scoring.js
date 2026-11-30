@@ -1,37 +1,63 @@
+import { TIERS, BOARD_SIZE, FEATHERS_PER_POINT, tierById, tierForBoardPlace } from './tiers.js';
+import { altitudeForScore, formatAltitude } from './altitude.js';
+
 export const RANK_POINTS = [100, 64, 64, 64, 32, 32, 32, 32, 32];
 export const STARTING_LIVES = 3;
+export const STARTING_BALLOONS = 3;
 export const OFF_BOARD_TIERS = new Map([
-  ['cloud_nine', { title: 'Glide', points: 32 }],
-  ['kite', { title: 'Kite', points: 16 }],
-  ['treetop', { title: 'Treetop', points: 8 }],
-  ['grounded', { title: 'Grounded', points: 4 }],
+  ['cloud_nine', { title: TIERS.cloudNine.name, points: TIERS.cloudNine.points }],
+  ['kite', { title: TIERS.kite.name, points: TIERS.kite.points }],
+  ['treetop', { title: TIERS.treetop.name, points: TIERS.treetop.points }],
+  ['grounded', { title: TIERS.grounded.name, points: TIERS.grounded.points }],
 ]);
 
-const LANDMARKS = [[0, 0], [16, 2], [132, 62], [156, 116], [230, 828], [276, 1548], [412, 6000], [452, 7513], [700, 14000], [1800, 100000]];
+export { altitudeForScore, formatAltitude };
 
 export function pointsForRank(rank) {
   return RANK_POINTS[rank] ?? 0;
 }
 
-export function pointsForResult(result) {
-  return OFF_BOARD_TIERS.get(result.tier)?.points ?? pointsForRank(result.rank);
+export function tierForResult(result) {
+  if (!result) return TIERS.noLift;
+  if (result.tier) return OFF_BOARD_TIERS.has(result.tier) ? (tierById(result.tier) ?? TIERS.noLift) : TIERS.noLift;
+  if (Number.isInteger(result.rank) && result.rank >= 0 && result.rank < BOARD_SIZE) {
+    return tierForBoardPlace(result.rank);
+  }
+  return TIERS.noLift;
 }
 
-export function altitudeForScore(score) {
-  const value = Math.max(0, score);
-  for (let i = 1; i < LANDMARKS.length; i++) {
-    const [upperScore, upperHeight] = LANDMARKS[i];
-    if (value <= upperScore) {
-      const [lowerScore, lowerHeight] = LANDMARKS[i - 1];
-      return Math.round(lowerHeight + (upperHeight - lowerHeight) * (value - lowerScore) / (upperScore - lowerScore));
-    }
-  }
-  const [lastScore, lastHeight] = LANDMARKS[LANDMARKS.length - 1];
-  const [previousScore, previousHeight] = LANDMARKS[LANDMARKS.length - 2];
-  return Math.round(lastHeight + (value - lastScore) * (lastHeight - previousHeight) / (lastScore - previousScore));
+export function pointsForResult(result) {
+  return tierForResult(result).points;
+}
+
+export function feathersForResult(result) {
+  return pointsForResult(result) * FEATHERS_PER_POINT;
 }
 
 export function livesAfterRank(lives, rank) {
   if (rank < 0) return Math.max(0, lives - 1);
   return rank === 0 ? Math.min(STARTING_LIVES, lives + 1) : lives;
+}
+
+export function balloonsAfterResult(balloons, result) {
+  const tier = tierForResult(result);
+  if (tier.id === 'noLift') return Math.max(0, balloons - 1);
+  if (tier.id === 'skyHigh') return Math.min(STARTING_BALLOONS, balloons + 1);
+  return balloons;
+}
+
+export function buildShareText({ mode, dailyNumber, score, results, url }) {
+  const squares = results.map(r => tierForResult(r).square).join('');
+  const alt = formatAltitude(score);
+  const header = mode === 'daily'
+    ? `The Daily Climb · No. ${dailyNumber} · ${alt}`
+    : mode === 'endless'
+      ? `Endless Climb · ${results.length} prompts · ${alt}`
+      : `Classic Climb · ${alt}`;
+  const isPerfect = (mode === 'daily' || mode === 'classic') &&
+    results.length === 7 && results.every(r => tierForResult(r).id === 'skyHigh');
+  const lines = ['Noillirk 🎈', header, squares];
+  if (isPerfect) lines.push('Perfect climb. Every answer was the top answer.');
+  lines.push(mode === 'daily' ? `Climb today's prompts: ${url}` : `Play Noillirk: ${url}`);
+  return lines.join('\n');
 }

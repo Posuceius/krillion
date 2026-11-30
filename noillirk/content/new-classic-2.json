@@ -1,0 +1,632 @@
+[
+  {
+    "id": "survey-classic-things-hot",
+    "text": "Name something that is usually served hot.",
+    "difficulty": "easy",
+    "answers": [
+      ["Coffee"],
+      ["Soup"],
+      ["Tea"],
+      ["Pizza"],
+      ["Hot chocolate", "cocoa"],
+      ["Pasta", "spaghetti"],
+      ["Steak", "roast"],
+      ["Fries", "chips"],
+      ["Burger", "hamburger"]
+    ],
+    "offBoard": {
+      "kite": [["Curry"], ["Noodles", "ramen"], ["Oatmeal", "porridge"], ["Toast"], ["Pie", "meat pie"], ["Rice"], ["Chilli", "stew"], ["Eggs"], ["Pancakes"], ["Lasagne"]],
+      "treetop": [["Casserole"], ["Grilled cheese", "toastie"], ["Garlic bread"], ["Dumplings"], ["Tacos"], ["Baguette"], ["Baked potato"], ["Wings"], ["Risotto"], ["Fish and chips"]],
+      "grounded": [["Fondue"], ["Mulled wine"], ["Sake"], ["Cider"], ["Quiche"], ["Paella"], ["Goulash"], ["Pho"], ["Biryani"], ["Polenta"]]
+    }
+  },
+  {
+    "id": "survey-classic-first-date",
+    "text": "Name a classic first-date activity.",
+    "difficulty": "easy",
+    "answers": [
+      ["Dinner", "restaurant", "eat out"],
+      ["Coffee", "cafe", "coffee shop"],
+      ["Movie", "cinema"],
+      ["Drinks", "bar", "pub"],
+      ["Walk", "walk in the park", "park"],
+      ["Bowling"],
+      ["Mini golf", "crazy golf"],
+      ["Museum", "art gallery"],
+      ["Ice cream", "dessert"]
+    ],
+    "offBoard": {
+      "kite": [["Picnic"], ["Beach"], ["Concert", "live music"], ["Zoo", "aquarium"], ["Comedy show", "comedy club"], ["Hike", "hiking"], ["Trivia night", "pub quiz"], ["Arcade"], ["Market", "farmers market"], ["Ice skating"]],
+      "treetop": [["Escape room"], ["Board game cafe"], ["Cooking class"], ["Pottery", "painting"], ["Botanical gardens"], ["Bookshop", "bookstore"], ["Karaoke"], ["Billiards", "pool"], ["Bike ride"], ["Ferry ride"]],
+      "grounded": [["Planetarium"], ["Stargazing"], ["Roller skating"], ["Rock climbing"], ["Wine tasting"], ["Theatre"], ["Drive in"], ["Kayaking"], ["Axe throwing"], ["Flea market"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-loud-at-home",
+    "text": "Name a household chore people dislike most.",
+    "difficulty": "medium",
+    "answers": [
+      ["Washing dishes", "dishes", "doing the dishes"],
+      ["Laundry", "folding laundry", "ironing"],
+      ["Cleaning the bathroom", "cleaning the toilet", "toilet"],
+      ["Vacuuming", "hoovering"],
+      ["Taking out the trash", "taking out the rubbish", "bins"],
+      ["Mopping", "sweeping", "floors"],
+      ["Dusting"],
+      ["Mowing the lawn", "weeding", "gardening"],
+      ["Cleaning the oven", "cleaning the fridge"]
+    ],
+    "offBoard": {
+      "kite": [["Changing sheets", "making the bed"], ["Grocery shopping", "shopping"], ["Cooking", "meal prep"], ["Cleaning windows", "windows"], ["Unloading dishwasher", "dishwasher"], ["Cleaning litter box", "litter box"], ["Scrubbing shower", "shower"], ["Tidying", "decluttering"]],
+      "treetop": [["Raking leaves"], ["Shovelling snow"], ["Cleaning gutters"], ["Wiping counters"], ["Washing car"], ["Sorting mail", "paying bills"], ["Organising closet"], ["Cleaning skirting boards"]],
+      "grounded": [["Defrosting freezer"], ["Polishing silver"], ["Washing curtains"], ["Cleaning blinds"], ["Scrubbing grout"], ["Descaling kettle"], ["Flipping mattress"], ["Emptying vacuum"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-yellow",
+    "text": "Name something that is yellow.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Banana", "bananas"],
+      ["Sun", "the sun"],
+      ["Lemon", "lemons"],
+      ["School bus", "taxi", "cab"],
+      ["Sunflower", "daffodil", "dandelion"],
+      ["Cheese", "butter"],
+      ["Corn", "sweetcorn"],
+      ["Rubber duck", "duck", "duckling", "chick"],
+      ["Bee", "bumblebee"]
+    ],
+    "offBoard": {
+      "kite": [["Mustard"], ["Gold"], ["Pineapple"], ["Egg yolk", "yolk"], ["Highlighter"], ["Post it", "sticky note"], ["SpongeBob", "pikachu", "minion"], ["Traffic light", "caution sign"], ["Raincoat"], ["Canary"]],
+      "treetop": [["Tennis ball"], ["Honey"], ["Bell pepper", "capsicum"], ["Squash"], ["Marigold"], ["Giraffe"], ["Star"], ["Emoji", "smiley face"], ["Hard hat"], ["Submarine"]],
+      "grounded": [["Saffron"], ["Turmeric"], ["Sulphur"], ["Amber"], ["Buttercup"], ["Mango"], ["Custard"], ["Pollen"], ["Crayon"], ["Pencil"]]
+    }
+  },
+  {
+    "id": "survey-classic-musical-instrument",
+    "text": "Name a musical instrument.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Guitar"],
+      ["Piano"],
+      ["Drums", "drum"],
+      ["Violin"],
+      ["Flute"],
+      ["Trumpet"],
+      ["Saxophone", "sax"],
+      ["Cello"],
+      ["Clarinet"]
+    ],
+    "offBoard": {
+      "kite": [["Bass", "bass guitar"], ["Ukulele"], ["Harp"], ["Harmonica"], ["Trombone"], ["Keyboard", "organ"], ["Banjo"], ["Accordion"], ["Tambourine"], ["Recorder"]],
+      "treetop": [["Oboe"], ["Tuba"], ["French horn"], ["Xylophone"], ["Triangle"], ["Bagpipes"], ["Mandolin"], ["Viola"], ["Bongos"], ["Cymbals"]],
+      "grounded": [["Bassoon"], ["Sitar"], ["Didgeridoo"], ["Harpsichord"], ["Theremin"], ["Marimba"], ["Kalimba"], ["Ocarina"], ["Lute"], ["Kazoo"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-green",
+    "text": "Name something that is green.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Grass"],
+      ["Trees", "leaves", "leaf", "plants"],
+      ["Frog", "frogs"],
+      ["Broccoli"],
+      ["Money", "dollar", "cash"],
+      ["Apple", "green apple", "lime"],
+      ["Spinach", "lettuce", "salad"],
+      ["Peas", "cucumber"],
+      ["Emerald", "traffic light", "green light"]
+    ],
+    "offBoard": {
+      "kite": [["Avocado"], ["Cactus"], ["Turtle", "lizard", "crocodile"], ["Shrek", "hulk", "kermit", "yoda"], ["Celery"], ["Kiwi"], ["Moss"], ["Clover", "shamrock"], ["Cabbage"], ["Olive"]],
+      "treetop": [["Mint"], ["Basil"], ["Pear"], ["Grape", "grapes"], ["Chalkboard"], ["Pool table"], ["Jade"], ["Caterpillar"], ["Grasshopper"], ["Seaweed"]],
+      "grounded": [["Pistachio"], ["Matcha"], ["Wasabi"], ["Pesto"], ["Artichoke"], ["Asparagus"], ["Zucchini"], ["Fern"], ["Algae"], ["Malachite"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-in-fridge-door",
+    "text": "Name a condiment people put on a burger.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Ketchup", "tomato sauce"],
+      ["Mustard"],
+      ["Mayonnaise", "mayo"],
+      ["BBQ sauce", "barbecue sauce"],
+      ["Relish", "pickle relish"],
+      ["Burger sauce", "special sauce", "thousand island"],
+      ["Hot sauce", "chilli sauce", "sriracha"],
+      ["Aioli", "garlic sauce"],
+      ["Ranch"]
+    ],
+    "offBoard": {
+      "kite": [["Chipotle", "chipotle mayo"], ["Honey mustard"], ["Sweet chilli"], ["Worcestershire sauce"], ["Tartar sauce"], ["Teriyaki"], ["Steak sauce", "a1"], ["Salsa"], ["Guacamole"], ["Pesto"]],
+      "treetop": [["Blue cheese"], ["Buffalo sauce"], ["Hoisin"], ["Chutney"], ["Brown sauce", "hp sauce"], ["Tzatziki"], ["Horseradish"], ["Vinegar"], ["Cheese sauce"], ["Gravy"]],
+      "grounded": [["Chimichurri"], ["Harissa"], ["Tahini"], ["Gochujang"], ["Dijon"], ["Remoulade"], ["Peppercorn sauce"], ["Yum yum sauce"], ["Satay"], ["Marmite"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-soft",
+    "text": "Name something that is soft.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Pillow"],
+      ["Blanket"],
+      ["Cotton", "cotton ball"],
+      ["Cat", "kitten", "puppy", "dog", "fur"],
+      ["Cloud", "clouds"],
+      ["Teddy bear", "plushie", "stuffed animal"],
+      ["Feather", "feathers"],
+      ["Bed", "mattress"],
+      ["Towel", "sweater", "wool"]
+    ],
+    "offBoard": {
+      "kite": [["Marshmallow"], ["Velvet", "silk", "fleece"], ["Rabbit", "bunny", "sheep"], ["Bread", "cake"], ["Butter"], ["Snow"], ["Grass", "moss"], ["Hair"], ["Skin", "baby skin"], ["Socks"]],
+      "treetop": [["Sponge"], ["Tissue", "toilet paper"], ["Carpet", "rug"], ["Sand"], ["Clay", "play doh"], ["Cheese", "brie"], ["Banana"], ["Slippers"], ["Chinchilla"], ["Alpaca"]],
+      "grounded": [["Cashmere"], ["Mohair"], ["Down"], ["Chiffon"], ["Suede"], ["Tofu"], ["Mousse"], ["Foam"], ["Pudding"], ["Dandelion"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-smell-good",
+    "text": "Name something that smells really good.",
+    "difficulty": "easy",
+    "answers": [
+      ["Coffee", "fresh coffee"],
+      ["Fresh bread", "baking bread", "bread", "bakery"],
+      ["Flowers", "roses", "lavender"],
+      ["Cookies", "fresh cookies", "cake"],
+      ["Rain", "petrichor", "after rain"],
+      ["Fresh cut grass", "cut grass", "grass"],
+      ["Bacon"],
+      ["Perfume", "cologne"],
+      ["Vanilla", "candle", "scented candle"]
+    ],
+    "offBoard": {
+      "kite": [["Clean laundry", "fresh laundry"], ["Pizza"], ["Garlic", "cooking garlic"], ["Cinnamon"], ["Campfire", "woodsmoke"], ["Ocean", "sea air"], ["New car"], ["Old books", "new book"], ["Pine", "christmas tree"], ["Soap", "shampoo"]],
+      "treetop": [["Lemon", "orange", "citrus"], ["Mint"], ["Popcorn"], ["BBQ", "barbecue"], ["Chocolate"], ["Baby", "new baby"], ["Petrol", "gasoline"], ["Leather"], ["Eucalyptus"], ["Jasmine"]],
+      "grounded": [["Sandalwood"], ["Cedar"], ["Rosemary"], ["Basil"], ["Fresh paint"], ["Matches"], ["Chai"], ["Cardamom"], ["Honey"], ["Almond"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-fly",
+    "text": "Name something that flies.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Bird", "birds"],
+      ["Airplane", "plane", "aeroplane", "jet"],
+      ["Helicopter"],
+      ["Bee", "butterfly", "fly", "insects", "bugs"],
+      ["Kite"],
+      ["Balloon", "hot air balloon"],
+      ["Bat", "bats"],
+      ["Drone"],
+      ["Rocket", "spaceship"]
+    ],
+    "offBoard": {
+      "kite": [["Superman", "superhero"], ["Blimp", "airship"], ["Glider", "hang glider"], ["Paper plane"], ["Frisbee"], ["Dragon", "fairy"], ["Mosquito", "dragonfly", "moth"], ["Owl", "eagle", "pigeon"], ["Time"], ["Ball"]],
+      "treetop": [["Flying squirrel"], ["Flying fish"], ["Paraglider"], ["Parachute"], ["Arrow"], ["Boomerang"], ["UFO", "flying saucer"], ["Broomstick", "witch"], ["Pegasus"], ["Seeds", "dandelion"]],
+      "grounded": [["Pterodactyl"], ["Zeppelin"], ["Biplane"], ["Jetpack"], ["Shuttlecock"], ["Feather"], ["Flag"], ["Sparks"], ["Rumours"], ["Albatross"]]
+    }
+  },
+  {
+    "id": "survey-classic-superpower-want",
+    "text": "Name a superpower people most wish they had.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Flying", "flight", "fly"],
+      ["Invisibility", "turn invisible"],
+      ["Teleportation", "teleport"],
+      ["Mind reading", "telepathy", "read minds"],
+      ["Time travel", "stop time", "control time"],
+      ["Super strength", "strength"],
+      ["Super speed", "speed"],
+      ["Telekinesis", "move things with mind"],
+      ["Healing", "immortality"]
+    ],
+    "offBoard": {
+      "kite": [["Shapeshifting", "shape shift"], ["Speak all languages", "talk to animals"], ["X ray vision", "laser eyes"], ["Control weather"], ["Fire", "control fire", "water"], ["Clone yourself", "duplication"], ["See the future", "precognition"], ["Stretch", "elasticity"]],
+      "treetop": [["Breathe underwater"], ["Walk through walls"], ["Invincibility", "force field"], ["Super intelligence"], ["Luck"], ["Shrink", "grow"], ["Control gravity"], ["Memory", "never forget"]],
+      "grounded": [["Never need sleep"], ["Photographic memory"], ["Heal others"], ["Control plants"], ["Electricity"], ["Magnetism"], ["Portals"], ["Illusions"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-in-zoo",
+    "text": "Name an animal you expect to see at a zoo.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Lion"],
+      ["Elephant"],
+      ["Giraffe"],
+      ["Monkey", "gorilla", "chimpanzee"],
+      ["Tiger"],
+      ["Zebra"],
+      ["Penguin"],
+      ["Bear", "polar bear", "panda"],
+      ["Hippo", "rhino", "hippopotamus", "rhinoceros"]
+    ],
+    "offBoard": {
+      "kite": [["Kangaroo", "koala"], ["Snake", "crocodile", "alligator"], ["Flamingo"], ["Meerkat"], ["Seal", "sea lion", "otter"], ["Cheetah", "leopard", "jaguar"], ["Wolf"], ["Camel"], ["Tortoise", "turtle"], ["Parrot"]],
+      "treetop": [["Sloth"], ["Red panda"], ["Hyena"], ["Orangutan"], ["Ostrich", "emu"], ["Peacock"], ["Lemur"], ["Bison", "buffalo"], ["Antelope", "gazelle"], ["Komodo dragon"]],
+      "grounded": [["Tapir"], ["Capybara"], ["Okapi"], ["Fennec fox"], ["Anteater"], ["Armadillo"], ["Wombat"], ["Cassowary"], ["Gibbon"], ["Lynx"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-at-gym",
+    "text": "Name a piece of equipment at a gym.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Treadmill"],
+      ["Dumbbells", "weights", "free weights"],
+      ["Bench", "bench press"],
+      ["Exercise bike", "bike", "stationary bike", "spin bike"],
+      ["Rowing machine", "rower"],
+      ["Barbell"],
+      ["Elliptical", "cross trainer"],
+      ["Pull up bar"],
+      ["Kettlebell", "kettlebells"]
+    ],
+    "offBoard": {
+      "kite": [["Squat rack", "power rack"], ["Cable machine"], ["Leg press"], ["Yoga mat", "mat"], ["Jump rope", "skipping rope"], ["Medicine ball", "exercise ball"], ["Stairmaster"], ["Smith machine"], ["Resistance bands"], ["Foam roller"]],
+      "treetop": [["Lat pulldown"], ["Punching bag", "heavy bag"], ["Battle ropes"], ["Plyo box"], ["Dip station"], ["Ab wheel"], ["Sled"], ["Pec deck"], ["Leg curl"], ["Towel"]],
+      "grounded": [["SkiErg"], ["Assault bike"], ["Gymnastic rings"], ["Parallel bars"], ["Chalk"], ["Weight belt"], ["Grip strengthener"], ["Bosu ball"], ["Sandbag"], ["GHD"]]
+    }
+  },
+  {
+    "id": "survey-classic-coffee-order",
+    "text": "Name a popular coffee shop drink.",
+    "difficulty": "easy",
+    "answers": [
+      ["Latte"],
+      ["Cappuccino"],
+      ["Americano", "long black"],
+      ["Espresso"],
+      ["Flat white"],
+      ["Mocha"],
+      ["Iced coffee", "iced latte", "cold brew"],
+      ["Hot chocolate"],
+      ["Tea", "chai", "chai latte", "matcha"]
+    ],
+    "offBoard": {
+      "kite": [["Macchiato", "caramel macchiato"], ["Frappuccino", "frappe"], ["Black coffee", "filter coffee", "drip coffee"], ["Cortado"], ["Piccolo"], ["Pumpkin spice latte"], ["Ristretto"], ["Affogato"], ["Smoothie"], ["Milkshake"]],
+      "treetop": [["Nitro cold brew"], ["Dirty chai"], ["Irish coffee"], ["Turkish coffee"], ["Vietnamese coffee"], ["Decaf"], ["London fog"], ["Herbal tea", "green tea"], ["Babycino"], ["Pour over"]],
+      "grounded": [["Gibraltar"], ["Breve"], ["Red eye"], ["Lungo"], ["Mazagran"], ["Bicerin"], ["Cubano"], ["Vienna"], ["Oat latte"], ["Kombucha"]]
+    }
+  },
+  {
+    "id": "survey-classic-sport-ball",
+    "text": "Name a sport played with a ball.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Football", "soccer"],
+      ["Basketball"],
+      ["Tennis"],
+      ["Baseball"],
+      ["Golf"],
+      ["Rugby"],
+      ["Cricket"],
+      ["Volleyball"],
+      ["American football", "nfl"]
+    ],
+    "offBoard": {
+      "kite": [["Table tennis", "ping pong"], ["Bowling", "ten pin bowling"], ["Hockey", "field hockey"], ["Squash"], ["Handball"], ["Netball"], ["Pool", "snooker", "billiards"], ["Dodgeball"], ["Softball"], ["Water polo"]],
+      "treetop": [["Lacrosse"], ["Polo"], ["Croquet"], ["Bocce", "lawn bowls", "petanque"], ["Padel", "pickleball"], ["Racquetball"], ["Kickball"], ["Gaelic football"], ["Hurling"], ["AFL", "australian rules"]],
+      "grounded": [["Jai alai"], ["Sepak takraw"], ["Tetherball"], ["Wallball"], ["Rounders"], ["Fistball"], ["Korfball"], ["Goalball"], ["Beach soccer"], ["Futsal"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-in-toolbox",
+    "text": "Name something you find in a toolbox.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Hammer"],
+      ["Screwdriver"],
+      ["Wrench", "spanner"],
+      ["Pliers"],
+      ["Tape measure", "measuring tape"],
+      ["Nails", "screws"],
+      ["Drill"],
+      ["Saw"],
+      ["Level", "spirit level"]
+    ],
+    "offBoard": {
+      "kite": [["Allen key", "hex key"], ["Utility knife", "box cutter", "stanley knife"], ["Duct tape", "tape"], ["Socket set", "ratchet"], ["Sandpaper"], ["Chisel"], ["Clamp"], ["Glue", "wood glue"], ["Washers", "bolts", "nuts"], ["Torch", "flashlight"]],
+      "treetop": [["Wire cutters", "wire strippers"], ["Pencil"], ["Safety glasses", "gloves"], ["File"], ["Mallet"], ["Crowbar"], ["Stud finder"], ["Multimeter"], ["Zip ties"], ["WD 40"]],
+      "grounded": [["Caliper"], ["Awl"], ["Plumb bob"], ["Countersink"], ["Trowel"], ["Putty knife"], ["Rivet gun"], ["Tin snips"], ["Soldering iron"], ["Shim"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-in-garden",
+    "text": "Name something you see in a backyard or garden.",
+    "difficulty": "easy",
+    "answers": [
+      ["Grass", "lawn"],
+      ["Flowers", "flowerbed", "roses"],
+      ["Trees", "tree"],
+      ["Fence"],
+      ["Shed"],
+      ["Barbecue", "bbq", "grill"],
+      ["Patio", "deck", "table", "chairs"],
+      ["Hose", "garden hose", "watering can"],
+      ["Birds", "bushes", "hedges", "plants"]
+    ],
+    "offBoard": {
+      "kite": [["Lawnmower"], ["Trampoline", "swing", "swingset"], ["Pool", "pond"], ["Vegetable patch", "veggies", "tomatoes"], ["Pot plants", "pots"], ["Gnome", "birdbath"], ["Wheelbarrow"], ["Clothesline", "washing line"], ["Hammock"], ["Fire pit"]],
+      "treetop": [["Compost bin"], ["Greenhouse"], ["Deckchair", "bench"], ["Path", "stepping stones"], ["Sprinkler"], ["Trellis", "pergola"], ["Spade", "rake", "shovel"], ["Doghouse"], ["Wind chimes"], ["Fairy lights"]],
+      "grounded": [["Sundial"], ["Cold frame"], ["Bird feeder"], ["Rain barrel"], ["Beehive"], ["Rockery"], ["Arbour"], ["Mulch"], ["Espalier"], ["Potting bench"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-under-water",
+    "text": "Name something you might find at the bottom of the ocean.",
+    "difficulty": "easy",
+    "answers": [
+      ["Shipwreck", "sunken ship", "ships"],
+      ["Sand"],
+      ["Treasure", "gold", "treasure chest"],
+      ["Fish", "anglerfish"],
+      ["Coral", "coral reef"],
+      ["Rocks", "stones"],
+      ["Shells", "seashells"],
+      ["Crab", "lobster", "starfish", "octopus"],
+      ["Seaweed", "kelp", "plants"]
+    ],
+    "offBoard": {
+      "kite": [["Plastic", "rubbish", "trash"], ["Titanic"], ["Submarine"], ["Anchor"], ["Pearl", "oysters", "clams"], ["Shark", "whale", "squid"], ["Volcano", "hydrothermal vents"], ["Cables", "internet cables"], ["Bones", "skeletons"], ["Jellyfish"]],
+      "treetop": [["Sea urchin"], ["Anemone"], ["Eel"], ["Stingray"], ["Sponge"], ["Fossils"], ["Oil"], ["Sunken plane"], ["Lost rings", "coins"], ["Trench"]],
+      "grounded": [["Manganese nodules"], ["Tube worms"], ["Isopod"], ["Sea cucumber"], ["Brine pool"], ["Benthic ooze"], ["Nautilus"], ["Coelacanth"], ["Ship bell"], ["Cannon"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-make-laugh",
+    "text": "Name something that reliably makes people laugh.",
+    "difficulty": "medium",
+    "answers": [
+      ["Jokes", "a good joke", "dad jokes"],
+      ["Comedy", "stand up", "comedian"],
+      ["Funny movie", "comedy movie", "tv show", "sitcom"],
+      ["Memes", "funny videos", "tiktok"],
+      ["Friends", "inside jokes"],
+      ["Pets", "dogs", "cats", "animals"],
+      ["Kids", "babies", "children"],
+      ["Tickling", "being tickled"],
+      ["Someone falling", "bloopers", "fails"]
+    ],
+    "offBoard": {
+      "kite": [["Farts", "farting"], ["Sarcasm", "puns"], ["Cartoons", "comics"], ["Impressions"], ["Pranks"], ["Clowns"], ["Contagious laughter", "other people laughing"], ["Embarrassing stories"], ["Board games"], ["Podcasts"]],
+      "treetop": [["Slapstick"], ["Roasts"], ["Autocorrect fails"], ["Weird faces", "goofing around"], ["Voice cracks"], ["Mistakes", "typos"], ["Drunk friends"], ["Bloopers"], ["Parodies"], ["Riddles"]],
+      "grounded": [["Laughing gas"], ["Improvisation"], ["Satire"], ["Limericks"], ["Pantomime"], ["Ventriloquist"], ["Juggling fail"], ["Irony"], ["Absurdity"], ["Slipping on ice"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-in-sky",
+    "text": "Name something you see when you look up at the sky.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Clouds", "cloud"],
+      ["Sun", "the sun"],
+      ["Stars", "star"],
+      ["Moon", "the moon"],
+      ["Birds", "bird"],
+      ["Airplane", "plane", "planes", "contrails"],
+      ["Rainbow"],
+      ["Blue", "blue sky"],
+      ["Helicopter", "balloon", "hot air balloon"]
+    ],
+    "offBoard": {
+      "kite": [["Lightning"], ["Rain", "snow"], ["Kite"], ["Sunset", "sunrise"], ["Satellite", "iss"], ["Shooting star", "meteor"], ["Planets", "venus", "mars"], ["Drone"], ["Blimp"], ["Aurora", "northern lights"]],
+      "treetop": [["Fireworks"], ["Fog", "smog"], ["Trees", "branches"], ["Buildings", "skyscrapers"], ["Power lines"], ["Bats"], ["Insects"], ["Comet"], ["Eclipse"], ["Milky Way"]],
+      "grounded": [["Parachutist"], ["Glider"], ["Zeppelin"], ["Sun halo"], ["Sundog"], ["Noctilucent clouds"], ["Rocket"], ["UFO"], ["Flock"], ["Smoke"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-collect",
+    "text": "Name something people like to collect as a hobby.",
+    "difficulty": "easy",
+    "answers": [
+      ["Stamps"],
+      ["Coins"],
+      ["Cards", "pokemon cards", "trading cards", "baseball cards"],
+      ["Books"],
+      ["Vinyl", "records", "vinyl records"],
+      ["Shoes", "sneakers"],
+      ["Comics", "comic books"],
+      ["Art", "paintings"],
+      ["Action figures", "funko pops", "toys", "lego"]
+    ],
+    "offBoard": {
+      "kite": [["Rocks", "crystals", "minerals"], ["Shells", "seashells"], ["Magnets", "fridge magnets"], ["Postcards"], ["Watches"], ["Wine"], ["Antiques"], ["Mugs"], ["Plants"], ["Cars", "model cars"]],
+      "treetop": [["Snow globes"], ["Pins", "badges", "enamel pins"], ["Keychains"], ["Dolls"], ["Video games"], ["CDs", "dvds"], ["Jewellery"], ["Fossils"], ["Teacups"], ["Board games"]],
+      "grounded": [["Thimbles"], ["Spoons"], ["Bottle caps"], ["Matchbooks"], ["Marbles"], ["Fountain pens"], ["Typewriters"], ["Cameras"], ["Maps"], ["Autographs"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-on-pizza-box",
+    "text": "Name a popular type of pasta.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Spaghetti"],
+      ["Penne"],
+      ["Macaroni"],
+      ["Fettuccine"],
+      ["Lasagne", "lasagna"],
+      ["Ravioli"],
+      ["Fusilli", "spirals"],
+      ["Linguine"],
+      ["Tortellini"]
+    ],
+    "offBoard": {
+      "kite": [["Rigatoni"], ["Farfalle", "bow tie", "bowtie"], ["Tagliatelle"], ["Gnocchi"], ["Orzo"], ["Shells", "conchiglie"], ["Angel hair", "capellini"], ["Bucatini"], ["Pappardelle"], ["Cannelloni"]],
+      "treetop": [["Orecchiette"], ["Ziti"], ["Rotini"], ["Cavatappi"], ["Gemelli"], ["Manicotti"], ["Ditalini"], ["Vermicelli"], ["Ramen"], ["Udon"]],
+      "grounded": [["Trofie"], ["Busiate"], ["Radiatori"], ["Casarecce"], ["Paccheri"], ["Cavatelli"], ["Agnolotti"], ["Fregola"], ["Stelline"], ["Mafaldine"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-in-hospital",
+    "text": "Name something you see in a hospital.",
+    "difficulty": "easy",
+    "answers": [
+      ["Doctor", "doctors"],
+      ["Nurse", "nurses"],
+      ["Bed", "hospital bed"],
+      ["Wheelchair"],
+      ["Stethoscope"],
+      ["IV drip", "iv", "drip"],
+      ["Patients", "patient"],
+      ["Ambulance"],
+      ["Syringe", "needle", "medicine"]
+    ],
+    "offBoard": {
+      "kite": [["Heart monitor", "monitor", "beeping machine"], ["Scrubs", "lab coat"], ["X ray", "mri", "scanner"], ["Mask", "gloves"], ["Bandages", "casts", "crutches"], ["Stretcher", "gurney"], ["Waiting room"], ["Hand sanitiser"], ["Clipboards", "charts"], ["Curtains"]],
+      "treetop": [["Defibrillator"], ["Thermometer"], ["Blood pressure cuff"], ["Oxygen tank"], ["Flowers", "get well cards"], ["Reception", "pharmacy"], ["Cafeteria"], ["Operating room"], ["Scalpel"], ["Gown"]],
+      "grounded": [["Otoscope"], ["Reflex hammer"], ["Tourniquet"], ["Bedpan"], ["Catheter"], ["Ventilator"], ["Ultrasound"], ["Pager"], ["Sharps bin"], ["Call button"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-on-farm",
+    "text": "Name something you see on a farm.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Cow", "cows", "cattle"],
+      ["Tractor"],
+      ["Barn"],
+      ["Chicken", "chickens", "rooster"],
+      ["Pig", "pigs"],
+      ["Sheep"],
+      ["Horse", "horses"],
+      ["Hay", "hay bales", "straw"],
+      ["Fence", "crops", "fields", "corn"]
+    ],
+    "offBoard": {
+      "kite": [["Farmer"], ["Goat", "goats"], ["Duck", "ducks", "geese"], ["Dog", "sheepdog"], ["Mud"], ["Silo"], ["Windmill"], ["Scarecrow"], ["Vegetables", "wheat"], ["Paddock"]],
+      "treetop": [["Donkey", "mule"], ["Llama", "alpaca"], ["Turkey"], ["Cat", "barn cat"], ["Trough"], ["Stable"], ["Greenhouse"], ["Orchard"], ["Combine harvester"], ["Plough"]],
+      "grounded": [["Wheelbarrow"], ["Pitchfork"], ["Milking parlour"], ["Gate"], ["Pond"], ["Beehive"], ["Well"], ["Coop"], ["Calf"], ["Lamb"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-christmas",
+    "text": "Name something people associate with Christmas.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Tree", "christmas tree"],
+      ["Santa", "santa claus", "father christmas"],
+      ["Presents", "gifts"],
+      ["Snow"],
+      ["Lights", "christmas lights"],
+      ["Reindeer", "rudolph"],
+      ["Stockings", "stocking"],
+      ["Family", "dinner", "turkey", "ham"],
+      ["Carols", "christmas music", "songs"]
+    ],
+    "offBoard": {
+      "kite": [["Ornaments", "baubles", "tinsel"], ["Wreath"], ["Elf", "elves"], ["Sleigh"], ["Mistletoe"], ["Gingerbread", "cookies", "mince pies"], ["Candy cane"], ["Fireplace", "chimney"], ["Snowman"], ["Eggnog"]],
+      "treetop": [["Advent calendar"], ["Star", "angel"], ["Nativity"], ["Wrapping paper"], ["Crackers", "christmas crackers"], ["Mulled wine"], ["Pudding", "christmas pudding"], ["Holly"], ["Cards", "christmas cards"], ["Sweater", "ugly sweater"]],
+      "grounded": [["Frankincense"], ["Nutcracker"], ["Poinsettia"], ["Yule log"], ["Bells"], ["Grinch"], ["Boxing Day"], ["North Pole"], ["Cranberry sauce"], ["Cider"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-in-bedroom",
+    "text": "Name something in almost every bedroom.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Bed"],
+      ["Pillow", "pillows"],
+      ["Wardrobe", "closet", "dresser", "chest of drawers"],
+      ["Lamp", "bedside lamp"],
+      ["Nightstand", "bedside table"],
+      ["Blanket", "duvet", "doona", "quilt"],
+      ["Mirror"],
+      ["Alarm clock", "clock"],
+      ["Curtains", "blinds", "window"]
+    ],
+    "offBoard": {
+      "kite": [["Rug", "carpet"], ["Clothes", "laundry basket"], ["Chair", "desk"], ["Phone charger", "charger"], ["Books", "bookshelf"], ["TV"], ["Fan", "air conditioner"], ["Posters", "art", "pictures"], ["Sheets"], ["Slippers"]],
+      "treetop": [["Trash can", "bin"], ["Plant"], ["Jewellery box"], ["Tissues"], ["Water glass", "water bottle"], ["Coat hangers"], ["Cushions"], ["Headboard"], ["Mattress"], ["Socks"]],
+      "grounded": [["Humidifier"], ["Diffuser"], ["Vanity"], ["Trunk"], ["Tapestry"], ["Reading light"], ["Hamper"], ["Coat rack"], ["Bench"], ["Stool"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-sweet-drink",
+    "text": "Name a popular non-alcoholic drink.",
+    "difficulty": "easy",
+    "answers": [
+      ["Water"],
+      ["Coffee"],
+      ["Tea"],
+      ["Coke", "cola", "soda", "soft drink"],
+      ["Orange juice", "juice", "apple juice"],
+      ["Milk"],
+      ["Lemonade"],
+      ["Smoothie", "milkshake"],
+      ["Hot chocolate", "iced tea"]
+    ],
+    "offBoard": {
+      "kite": [["Sprite", "fanta", "pepsi"], ["Sparkling water", "soda water"], ["Energy drink", "red bull"], ["Ginger ale", "ginger beer"], ["Sports drink", "gatorade"], ["Root beer"], ["Kombucha"], ["Coconut water"], ["Chocolate milk"], ["Cordial", "squash"]],
+      "treetop": [["Tonic water"], ["Apple cider"], ["Matcha"], ["Bubble tea", "boba"], ["Cranberry juice", "grape juice"], ["Dr Pepper"], ["Mountain Dew"], ["Mocktail"], ["Lassi"], ["Horchata"]],
+      "grounded": [["Kefir"], ["Kvass"], ["Shrub"], ["Sarsaparilla"], ["Cream soda"], ["Mate"], ["Hibiscus tea"], ["Almond milk"], ["Oat milk"], ["Barley water"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-in-forest",
+    "text": "Name something you might see on a walk in the woods.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Trees", "tree"],
+      ["Birds", "bird"],
+      ["Leaves", "fallen leaves"],
+      ["Squirrel", "squirrels"],
+      ["Mushrooms", "fungi", "toadstools"],
+      ["Deer"],
+      ["Rocks", "stones", "boulders"],
+      ["Stream", "creek", "river"],
+      ["Flowers", "ferns", "moss", "bushes"]
+    ],
+    "offBoard": {
+      "kite": [["Trail", "path"], ["Sticks", "branches", "logs"], ["Bugs", "insects", "ants", "spiders"], ["Pinecones", "acorns"], ["Fox", "rabbit", "hare"], ["Hikers", "dogs"], ["Butterflies"], ["Bridge"], ["Signpost"], ["Berries"]],
+      "treetop": [["Owl"], ["Woodpecker"], ["Frog", "toad"], ["Snake", "lizard"], ["Bear"], ["Waterfall"], ["Bench"], ["Cobwebs", "spider web"], ["Tree stump"], ["Bark"]],
+      "grounded": [["Lichen"], ["Badger"], ["Hedgehog"], ["Moose", "elk"], ["Wild boar"], ["Cairn"], ["Hollow log"], ["Puddle"], ["Feather"], ["Antlers"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-expensive",
+    "text": "Name something people save up for years to buy.",
+    "difficulty": "very easy",
+    "answers": [
+      ["House", "home", "apartment", "property"],
+      ["Car", "vehicle"],
+      ["Holiday", "vacation", "trip", "travel"],
+      ["Wedding"],
+      ["Education", "college", "university", "tuition"],
+      ["Retirement"],
+      ["Ring", "engagement ring", "jewellery", "watch"],
+      ["Boat", "yacht"],
+      ["Renovation", "furniture", "kitchen"]
+    ],
+    "offBoard": {
+      "kite": [["Business", "starting a business"], ["Computer", "laptop", "pc"], ["Motorcycle", "bike"], ["Land", "farm"], ["Instrument", "piano", "guitar"], ["Camera"], ["TV"], ["Medical", "braces", "surgery"], ["Caravan", "campervan"], ["Designer bag"]],
+      "treetop": [["Art", "painting"], ["Pool"], ["Solar panels"], ["Horse"], ["Plane"], ["Watch", "rolex"], ["Couch", "sofa"], ["Gym equipment"], ["Tattoo"], ["Season tickets"]],
+      "grounded": [["Greenhouse"], ["Sauna"], ["Wine cellar"], ["Espresso machine"], ["Telescope"], ["Sailing boat"], ["Cabin"], ["Hot tub"], ["Workshop"], ["Tractor"]]
+    }
+  },
+  {
+    "id": "survey-classic-things-in-library",
+    "text": "Name something you find in a public library.",
+    "difficulty": "very easy",
+    "answers": [
+      ["Books", "book"],
+      ["Librarian", "librarians"],
+      ["Computers", "computer"],
+      ["Tables", "desks", "chairs"],
+      ["Bookshelves", "shelves"],
+      ["Magazines", "newspapers"],
+      ["Quiet", "silence", "quiet signs"],
+      ["Study rooms", "students", "people reading"],
+      ["DVDs", "audiobooks", "cds"]
+    ],
+    "offBoard": {
+      "kite": [["Printer", "photocopier", "scanner"], ["Wifi"], ["Kids section", "picture books"], ["Library cards", "checkout desk"], ["Bookmarks"], ["Map", "atlas", "globe"], ["Board games"], ["Noticeboard", "flyers"], ["Microfilm", "archives"], ["Book return", "drop box"]],
+      "treetop": [["Beanbags", "couches"], ["Charging stations"], ["Puzzles"], ["Comics", "manga"], ["Dictionaries", "encyclopaedias"], ["Trolley", "book cart"], ["Reference desk"], ["Meeting room"], ["Water fountain"], ["Art"]],
+      "grounded": [["Card catalogue"], ["Reading lamps"], ["Magnifying glass"], ["Seed library"], ["3d printer"], ["Tool library"], ["Braille books"], ["Bookends"], ["Headphones"], ["Scanner"]]
+    }
+  }
+]
