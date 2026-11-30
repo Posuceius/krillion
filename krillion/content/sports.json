@@ -1,0 +1,1592 @@
+[
+  {
+    "id": "sports2-team-gear",
+    "text": "Name something worn by a team athlete",
+    "tiers": [
+      [
+        "shirt",
+        "shorts",
+        "shoes"
+      ],
+      [
+        "socks",
+        "jersey"
+      ],
+      [
+        "helmet",
+        "gloves"
+      ],
+      [
+        "shin guards",
+        "mouthguard"
+      ],
+      [
+        "wristband",
+        "headband"
+      ],
+      [
+        "compression sleeve"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-team-courts",
+    "text": "Name a line marked on a sports court",
+    "tiers": [
+      [
+        "sideline|touchline",
+        "baseline",
+        "center line"
+      ],
+      [
+        "free throw line",
+        "service line"
+      ],
+      [
+        "three point line",
+        "goal line"
+      ],
+      [
+        "attack line",
+        "penalty line"
+      ],
+      [
+        "halfway line",
+        "crease"
+      ],
+      [
+        "restraining line"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-team-passing",
+    "text": "Name a way to pass a ball",
+    "tiers": [
+      [
+        "throw",
+        "kick",
+        "bounce"
+      ],
+      [
+        "chest pass",
+        "overhead pass"
+      ],
+      [
+        "underhand pass",
+        "side pass"
+      ],
+      [
+        "header",
+        "back pass"
+      ],
+      [
+        "lateral pass",
+        "one touch pass"
+      ],
+      [
+        "alley oop"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-team-coach-signals",
+    "text": "Name a way a coach communicates during a match",
+    "tiers": [
+      [
+        "shouting",
+        "hand signal",
+        "whistle"
+      ],
+      [
+        "speech",
+        "clipboard"
+      ],
+      [
+        "timeout",
+        "gesture"
+      ],
+      [
+        "radio",
+        "play call"
+      ],
+      [
+        "team talk",
+        "substitution board"
+      ],
+      [
+        "signal cards"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-team-outcome",
+    "text": "Name something awarded for winning sport",
+    "tiers": [
+      [
+        "medal",
+        "trophy",
+        "cup"
+      ],
+      [
+        "ribbon",
+        "prize money"
+      ],
+      [
+        "championship ring",
+        "certificate"
+      ],
+      [
+        "plaque",
+        "belt"
+      ],
+      [
+        "shield",
+        "garland"
+      ],
+      [
+        "silver salver"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-water-gear",
+    "text": "Name something used at a swimming pool",
+    "tiers": [
+      [
+        "swimsuit",
+        "goggles",
+        "towel"
+      ],
+      [
+        "swim cap",
+        "flippers|fins"
+      ],
+      [
+        "kickboard",
+        "pool noodle"
+      ],
+      [
+        "diving board",
+        "lane rope"
+      ],
+      [
+        "lifebuoy",
+        "stopwatch"
+      ],
+      [
+        "pull buoy"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-water-activities",
+    "text": "Name a sport done in water",
+    "tiers": [
+      [
+        "swimming",
+        "diving",
+        "water polo"
+      ],
+      [
+        "surfing",
+        "rowing"
+      ],
+      [
+        "kayaking",
+        "sailing"
+      ],
+      [
+        "water skiing",
+        "synchronized swimming|artistic swimming"
+      ],
+      [
+        "paddleboarding",
+        "open water swimming"
+      ],
+      [
+        "underwater hockey"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-water-strokes",
+    "text": "Name a way to swim",
+    "tiers": [
+      [
+        "freestyle|front crawl|crawl",
+        "breaststroke",
+        "backstroke"
+      ],
+      [
+        "butterfly",
+        "dog paddle"
+      ],
+      [
+        "sidestroke",
+        "trudgen"
+      ],
+      [
+        "elementary backstroke",
+        "underwater swimming"
+      ],
+      [
+        "combat sidestroke",
+        "sculling"
+      ],
+      [
+        "fin swimming"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-water-boats",
+    "text": "Name a boat used in sport",
+    "tiers": [
+      [
+        "kayak",
+        "canoe",
+        "sailboat"
+      ],
+      [
+        "rowing shell",
+        "dinghy"
+      ],
+      [
+        "yacht",
+        "dragon boat"
+      ],
+      [
+        "surf ski",
+        "catamaran"
+      ],
+      [
+        "outrigger canoe",
+        "skiff"
+      ],
+      [
+        "sailing hydrofoil"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-water-venues",
+    "text": "Name a place people swim",
+    "tiers": [
+      [
+        "pool",
+        "ocean",
+        "lake"
+      ],
+      [
+        "river",
+        "beach"
+      ],
+      [
+        "pond",
+        "water park"
+      ],
+      [
+        "reservoir",
+        "lagoon"
+      ],
+      [
+        "indoor pool",
+        "open water course"
+      ],
+      [
+        "tidal pool"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-race-crossings",
+    "text": "Name something a runner may cross during a race",
+    "tiers": [
+      [
+        "finish line",
+        "starting line",
+        "road"
+      ],
+      [
+        "bridge",
+        "hurdle"
+      ],
+      [
+        "stream",
+        "trail"
+      ],
+      [
+        "street",
+        "finish tape"
+      ],
+      [
+        "checkpoint",
+        "timing mat"
+      ],
+      [
+        "railway crossing"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-race-start",
+    "text": "Name something used to start a race",
+    "tiers": [
+      [
+        "whistle",
+        "starting gun",
+        "flag"
+      ],
+      [
+        "horn",
+        "bell"
+      ],
+      [
+        "countdown",
+        "traffic lights"
+      ],
+      [
+        "clapper",
+        "starting blocks"
+      ],
+      [
+        "electronic beep",
+        "hand signal"
+      ],
+      [
+        "starting gate"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-race-driver-wear",
+    "text": "Name something a race driver may wear",
+    "tiers": [
+      [
+        "helmet",
+        "gloves",
+        "racing suit"
+      ],
+      [
+        "shoes",
+        "balaclava"
+      ],
+      [
+        "seatbelt",
+        "earplugs"
+      ],
+      [
+        "fireproof underwear",
+        "neck restraint"
+      ],
+      [
+        "socks",
+        "cooling vest"
+      ],
+      [
+        "fireproof top"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-race-places",
+    "text": "Name a place where a race is held",
+    "tiers": [
+      [
+        "track",
+        "road",
+        "stadium"
+      ],
+      [
+        "pool",
+        "circuit"
+      ],
+      [
+        "river",
+        "velodrome"
+      ],
+      [
+        "velodrome track",
+        "mountain trail"
+      ],
+      [
+        "airfield",
+        "regatta course"
+      ],
+      [
+        "speedway"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-race-support",
+    "text": "Name something found at a race finish",
+    "tiers": [
+      [
+        "finish line",
+        "medal",
+        "clock"
+      ],
+      [
+        "crowd",
+        "water"
+      ],
+      [
+        "referee",
+        "photographer"
+      ],
+      [
+        "banner",
+        "scoreboard"
+      ],
+      [
+        "timing mat",
+        "podium"
+      ],
+      [
+        "photo finish camera"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-winter-gear",
+    "text": "Name something worn for skiing",
+    "tiers": [
+      [
+        "skis",
+        "helmet",
+        "goggles"
+      ],
+      [
+        "gloves",
+        "jacket"
+      ],
+      [
+        "boots",
+        "scarf"
+      ],
+      [
+        "thermals",
+        "ski pants"
+      ],
+      [
+        "socks",
+        "face mask"
+      ],
+      [
+        "avalanche beacon"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-winter-challenges",
+    "text": "Name a challenge faced by a snow athlete",
+    "tiers": [
+      [
+        "cold",
+        "wind",
+        "ice"
+      ],
+      [
+        "fog",
+        "fatigue"
+      ],
+      [
+        "altitude",
+        "sun glare"
+      ],
+      [
+        "wet clothing",
+        "dehydration"
+      ],
+      [
+        "frostbite",
+        "equipment failure"
+      ],
+      [
+        "changing snow"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-winter-ice",
+    "text": "Name something found at an ice rink",
+    "tiers": [
+      [
+        "ice",
+        "skates",
+        "boards"
+      ],
+      [
+        "goal net",
+        "bench"
+      ],
+      [
+        "hockey stick",
+        "helmet"
+      ],
+      [
+        "rink markings",
+        "scoreboard"
+      ],
+      [
+        "zamboni|ice resurfacer",
+        "penalty box"
+      ],
+      [
+        "faceoff circle"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-winter-snow",
+    "text": "Name something used in a snow sport",
+    "tiers": [
+      [
+        "snowboard",
+        "skis",
+        "ski poles"
+      ],
+      [
+        "sled",
+        "helmet"
+      ],
+      [
+        "goggles",
+        "snowshoes"
+      ],
+      [
+        "ski boots",
+        "bindings"
+      ],
+      [
+        "ice axe",
+        "crampons"
+      ],
+      [
+        "climbing skins"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-winter-places",
+    "text": "Name a place to do a winter sport",
+    "tiers": [
+      [
+        "ski slope",
+        "ice rink",
+        "mountain"
+      ],
+      [
+        "snow park",
+        "frozen lake"
+      ],
+      [
+        "ski resort",
+        "bobsleigh track"
+      ],
+      [
+        "cross country trail",
+        "ski jump"
+      ],
+      [
+        "halfpipe",
+        "curling rink"
+      ],
+      [
+        "mogul course"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-rackets-gear",
+    "text": "Name something in a tennis bag",
+    "tiers": [
+      [
+        "racket|racquet",
+        "tennis balls",
+        "water bottle"
+      ],
+      [
+        "towel",
+        "shoes"
+      ],
+      [
+        "wristband",
+        "hat"
+      ],
+      [
+        "grip tape",
+        "sunscreen"
+      ],
+      [
+        "spare strings",
+        "sweatband"
+      ],
+      [
+        "vibration dampener"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-rackets-shots",
+    "text": "Name a tennis shot",
+    "tiers": [
+      [
+        "serve",
+        "forehand",
+        "backhand"
+      ],
+      [
+        "volley",
+        "lob"
+      ],
+      [
+        "smash",
+        "drop shot"
+      ],
+      [
+        "slice",
+        "topspin shot"
+      ],
+      [
+        "half volley",
+        "passing shot"
+      ],
+      [
+        "tweener"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-rackets-sports",
+    "text": "Name a game played with a racket",
+    "tiers": [
+      [
+        "tennis",
+        "badminton",
+        "squash"
+      ],
+      [
+        "table tennis|ping pong",
+        "padel"
+      ],
+      [
+        "racquetball",
+        "real tennis"
+      ],
+      [
+        "frontenis",
+        "beach tennis"
+      ],
+      [
+        "platform tennis",
+        "speedminton"
+      ],
+      [
+        "soft tennis"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-rackets-court",
+    "text": "Name something on a tennis court",
+    "tiers": [
+      [
+        "net",
+        "lines",
+        "players"
+      ],
+      [
+        "baseline",
+        "service box"
+      ],
+      [
+        "umpire chair",
+        "scoreboard"
+      ],
+      [
+        "bench",
+        "ball"
+      ],
+      [
+        "net post",
+        "center mark"
+      ],
+      [
+        "singles sideline"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-rackets-scores",
+    "text": "Name a number in a tennis score",
+    "tiers": [
+      [
+        "love",
+        "fifteen",
+        "thirty"
+      ],
+      [
+        "forty",
+        "one"
+      ],
+      [
+        "two",
+        "three"
+      ],
+      [
+        "four",
+        "five"
+      ],
+      [
+        "six",
+        "seven"
+      ],
+      [
+        "eight"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-ball-shapes",
+    "text": "Name a sport that uses a round ball",
+    "tiers": [
+      [
+        "football|soccer",
+        "basketball",
+        "tennis"
+      ],
+      [
+        "golf",
+        "volleyball"
+      ],
+      [
+        "baseball",
+        "cricket"
+      ],
+      [
+        "table tennis|ping pong",
+        "handball"
+      ],
+      [
+        "bowling",
+        "water polo"
+      ],
+      [
+        "squash"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-ball-nohands",
+    "text": "Name a sport where players kick a ball",
+    "tiers": [
+      [
+        "football|soccer",
+        "rugby",
+        "australian rules football"
+      ],
+      [
+        "american football",
+        "gaelic football"
+      ],
+      [
+        "sepak takraw",
+        "futsal"
+      ],
+      [
+        "beach soccer",
+        "kickball"
+      ],
+      [
+        "footvolley",
+        "footgolf"
+      ],
+      [
+        "bossaball"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-ball-equipment",
+    "text": "Name something used to inflate a ball",
+    "tiers": [
+      [
+        "pump",
+        "needle",
+        "air"
+      ],
+      [
+        "air compressor",
+        "pressure gauge"
+      ],
+      [
+        "valve adapter",
+        "lubricant"
+      ],
+      [
+        "inflation hose",
+        "electric pump"
+      ],
+      [
+        "portable compressor",
+        "ball sealant"
+      ],
+      [
+        "pressure release tool"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-ball-catch",
+    "text": "Name a sport where catching a ball matters",
+    "tiers": [
+      [
+        "baseball",
+        "cricket",
+        "american football"
+      ],
+      [
+        "basketball",
+        "rugby"
+      ],
+      [
+        "netball",
+        "handball"
+      ],
+      [
+        "softball",
+        "volleyball"
+      ],
+      [
+        "gaelic football",
+        "dodgeball"
+      ],
+      [
+        "rounders"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-ball-bats",
+    "text": "Name a sport played with a bat",
+    "tiers": [
+      [
+        "baseball",
+        "cricket",
+        "table tennis|ping pong"
+      ],
+      [
+        "softball",
+        "rounders"
+      ],
+      [
+        "tee ball",
+        "stickball"
+      ],
+      [
+        "pesapallo",
+        "brannball"
+      ],
+      [
+        "vigoro",
+        "lapta"
+      ],
+      [
+        "town ball"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-combat-protection",
+    "text": "Name protective equipment used in a combat sport",
+    "tiers": [
+      [
+        "boxing gloves",
+        "helmet",
+        "mouthguard"
+      ],
+      [
+        "shin guards",
+        "headgear"
+      ],
+      [
+        "chest protector",
+        "groin guard"
+      ],
+      [
+        "hand wraps",
+        "face mask"
+      ],
+      [
+        "fencing mask",
+        "body protector"
+      ],
+      [
+        "gum shield case"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-combat-actions",
+    "text": "Name a move in a combat sport",
+    "tiers": [
+      [
+        "punch",
+        "kick",
+        "block"
+      ],
+      [
+        "throw",
+        "grapple"
+      ],
+      [
+        "dodge",
+        "jab"
+      ],
+      [
+        "hook",
+        "uppercut"
+      ],
+      [
+        "takedown",
+        "parry"
+      ],
+      [
+        "feint"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-combat-places",
+    "text": "Name somewhere a combat sport takes place",
+    "tiers": [
+      [
+        "ring",
+        "mat",
+        "gym"
+      ],
+      [
+        "arena",
+        "dojo"
+      ],
+      [
+        "stadium",
+        "training hall"
+      ],
+      [
+        "boxing club",
+        "fencing piste"
+      ],
+      [
+        "tournament venue",
+        "martial arts studio"
+      ],
+      [
+        "octagon"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-combat-contest",
+    "text": "Name someone at a combat sports event",
+    "tiers": [
+      [
+        "referee",
+        "judge",
+        "timekeeper"
+      ],
+      [
+        "coach",
+        "doctor"
+      ],
+      [
+        "scorekeeper",
+        "inspector"
+      ],
+      [
+        "cornerman",
+        "ring announcer"
+      ],
+      [
+        "marshal",
+        "medical officer"
+      ],
+      [
+        "chief referee"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-combat-gloves",
+    "text": "Name equipment used in boxing",
+    "tiers": [
+      [
+        "gloves",
+        "punching bag",
+        "ring"
+      ],
+      [
+        "hand wraps",
+        "mouthguard"
+      ],
+      [
+        "headgear",
+        "jump rope"
+      ],
+      [
+        "speed bag",
+        "focus mitts"
+      ],
+      [
+        "boxing shoes",
+        "groin protector"
+      ],
+      [
+        "double end bag"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-fitness-gym",
+    "text": "Name something found in a gym",
+    "tiers": [
+      [
+        "treadmill",
+        "jump rope",
+        "exercise bike"
+      ],
+      [
+        "dumbbells",
+        "mat"
+      ],
+      [
+        "bench",
+        "barbell"
+      ],
+      [
+        "rowing machine",
+        "kettlebell"
+      ],
+      [
+        "resistance band",
+        "pull up bar"
+      ],
+      [
+        "medicine ball"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-fitness-body",
+    "text": "Name a bodyweight exercise",
+    "tiers": [
+      [
+        "push up",
+        "squat",
+        "sit up"
+      ],
+      [
+        "plank",
+        "lunge"
+      ],
+      [
+        "burpee",
+        "jumping jack"
+      ],
+      [
+        "pull up",
+        "crunch"
+      ],
+      [
+        "mountain climber",
+        "wall sit"
+      ],
+      [
+        "bear crawl"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-fitness-warmup",
+    "text": "Name a warmup activity before exercise",
+    "tiers": [
+      [
+        "stretching",
+        "jogging",
+        "walking"
+      ],
+      [
+        "jumping jacks",
+        "arm circles"
+      ],
+      [
+        "skipping",
+        "high knees"
+      ],
+      [
+        "lunges",
+        "leg swings"
+      ],
+      [
+        "light cycling",
+        "side steps"
+      ],
+      [
+        "ankle circles"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-fitness-flex",
+    "text": "Name something used in a yoga class",
+    "tiers": [
+      [
+        "mat",
+        "water bottle",
+        "towel"
+      ],
+      [
+        "yoga block",
+        "strap"
+      ],
+      [
+        "blanket",
+        "bolster"
+      ],
+      [
+        "chair",
+        "cushion"
+      ],
+      [
+        "foam roller",
+        "meditation cushion"
+      ],
+      [
+        "yoga wheel"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-fitness-outside",
+    "text": "Name an activity that can be exercise",
+    "tiers": [
+      [
+        "walking",
+        "running",
+        "swimming"
+      ],
+      [
+        "cycling",
+        "dancing"
+      ],
+      [
+        "hiking",
+        "yoga"
+      ],
+      [
+        "rowing",
+        "skipping"
+      ],
+      [
+        "gardening",
+        "climbing"
+      ],
+      [
+        "orienteering"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-field-goals",
+    "text": "Name something used to mark a sports field",
+    "tiers": [
+      [
+        "lines",
+        "cones",
+        "flags"
+      ],
+      [
+        "goalposts",
+        "paint"
+      ],
+      [
+        "chalk",
+        "tape"
+      ],
+      [
+        "corner flag",
+        "stakes"
+      ],
+      [
+        "field markers",
+        "spray paint"
+      ],
+      [
+        "line marking machine"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-field-official",
+    "text": "Name an official at a sports match",
+    "tiers": [
+      [
+        "referee",
+        "umpire",
+        "judge"
+      ],
+      [
+        "linesperson",
+        "timekeeper"
+      ],
+      [
+        "scorekeeper",
+        "official"
+      ],
+      [
+        "assistant referee",
+        "match commissioner"
+      ],
+      [
+        "starter",
+        "video referee"
+      ],
+      [
+        "touch judge"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-field-results",
+    "text": "Name an outcome recorded for a match",
+    "tiers": [
+      [
+        "win",
+        "loss",
+        "draw"
+      ],
+      [
+        "forfeit",
+        "abandonment"
+      ],
+      [
+        "no contest",
+        "tie"
+      ],
+      [
+        "disqualification",
+        "walkover"
+      ],
+      [
+        "no result",
+        "technical draw"
+      ],
+      [
+        "technical decision"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-field-surface",
+    "text": "Name a surface used for sport",
+    "tiers": [
+      [
+        "grass",
+        "wood",
+        "ice"
+      ],
+      [
+        "clay",
+        "sand"
+      ],
+      [
+        "artificial turf",
+        "rubber"
+      ],
+      [
+        "concrete",
+        "water"
+      ],
+      [
+        "snow",
+        "asphalt"
+      ],
+      [
+        "cinder"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-field-weather",
+    "text": "Name weather that interrupts outdoor sport",
+    "tiers": [
+      [
+        "rain",
+        "snow",
+        "lightning"
+      ],
+      [
+        "hail",
+        "fog"
+      ],
+      [
+        "high wind",
+        "thunder"
+      ],
+      [
+        "extreme heat",
+        "heavy rain"
+      ],
+      [
+        "ice",
+        "dust storm"
+      ],
+      [
+        "smoke"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-sport-fans",
+    "text": "Name something a sports fan might bring",
+    "tiers": [
+      [
+        "ticket",
+        "scarf",
+        "flag"
+      ],
+      [
+        "hat",
+        "team shirt"
+      ],
+      [
+        "drink",
+        "binoculars"
+      ],
+      [
+        "banner",
+        "foam finger"
+      ],
+      [
+        "raincoat",
+        "cushion"
+      ],
+      [
+        "stadium blanket"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-sport-venue",
+    "text": "Name something found in a stadium",
+    "tiers": [
+      [
+        "seats",
+        "field",
+        "scoreboard"
+      ],
+      [
+        "stands",
+        "lights"
+      ],
+      [
+        "entrance",
+        "concession stand"
+      ],
+      [
+        "locker room",
+        "toilets"
+      ],
+      [
+        "press box",
+        "turnstile"
+      ],
+      [
+        "dugout"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-sport-transport",
+    "text": "Name a way an athlete gets to a match",
+    "tiers": [
+      [
+        "car",
+        "bus",
+        "train"
+      ],
+      [
+        "plane",
+        "walking"
+      ],
+      [
+        "bicycle",
+        "taxi"
+      ],
+      [
+        "team coach",
+        "ferry"
+      ],
+      [
+        "subway",
+        "tram"
+      ],
+      [
+        "chartered flight"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-sport-practice",
+    "text": "Name something a coach does at practice",
+    "tiers": [
+      [
+        "teach",
+        "demonstrate",
+        "encourage"
+      ],
+      [
+        "plan drills",
+        "give feedback"
+      ],
+      [
+        "time exercises",
+        "organize teams"
+      ],
+      [
+        "correct technique",
+        "choose players"
+      ],
+      [
+        "warm up",
+        "review video"
+      ],
+      [
+        "run scrimmage"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-sport-recovery",
+    "text": "Name something an athlete does after a game",
+    "tiers": [
+      [
+        "rest",
+        "drink water",
+        "stretch"
+      ],
+      [
+        "shower",
+        "eat"
+      ],
+      [
+        "cool down",
+        "sleep"
+      ],
+      [
+        "ice an injury",
+        "change clothes"
+      ],
+      [
+        "massage",
+        "walk"
+      ],
+      [
+        "foam roll"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-sport-score",
+    "text": "Name a way to keep score in sport",
+    "tiers": [
+      [
+        "scoreboard",
+        "pen and paper",
+        "phone app"
+      ],
+      [
+        "score sheet",
+        "computer"
+      ],
+      [
+        "manual counter",
+        "whiteboard"
+      ],
+      [
+        "chalkboard",
+        "referee notes"
+      ],
+      [
+        "electronic display",
+        "tally marks"
+      ],
+      [
+        "scorebook"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-sport-cycling",
+    "text": "Name something used by a cyclist",
+    "tiers": [
+      [
+        "bicycle",
+        "helmet",
+        "water bottle"
+      ],
+      [
+        "shoes",
+        "lights"
+      ],
+      [
+        "pump",
+        "gloves"
+      ],
+      [
+        "reflector",
+        "bell"
+      ],
+      [
+        "repair kit",
+        "lock"
+      ],
+      [
+        "chain tool"
+      ]
+    ]
+  },
+  {
+    "id": "sports2-sport-golf",
+    "text": "Name something used on a golf course",
+    "tiers": [
+      [
+        "club",
+        "ball",
+        "tee"
+      ],
+      [
+        "golf bag",
+        "glove"
+      ],
+      [
+        "golf cart",
+        "flag"
+      ],
+      [
+        "putter",
+        "marker"
+      ],
+      [
+        "scorecard",
+        "divot tool"
+      ],
+      [
+        "rangefinder"
+      ]
+    ]
+  }
+]

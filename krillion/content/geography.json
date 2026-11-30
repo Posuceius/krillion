@@ -1,0 +1,1758 @@
+[
+  {
+    "id": "geo2-capital-vowel",
+    "text": "Name a national capital that starts with A, E, I, O, or U.",
+    "tiers": [
+      [
+        "Amsterdam",
+        "Athens",
+        "Ottawa"
+      ],
+      [
+        "Oslo",
+        "Abu Dhabi"
+      ],
+      [
+        "Ankara",
+        "Accra",
+        "Addis Ababa",
+        "Islamabad"
+      ],
+      [
+        "Abuja",
+        "Amman",
+        "Astana",
+        "Algiers"
+      ],
+      [
+        "Ashgabat",
+        "Apia",
+        "Andorra la Vella",
+        "Asunción",
+        "Ulaanbaatar|Ulan Bator",
+        "Antananarivo"
+      ],
+      [
+        "Ouagadougou"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "geo2-capitals-in-b",
+    "text": "Name a national capital that starts with the letter B.",
+    "tiers": [
+      [
+        "Berlin",
+        "Beijing",
+        "Bangkok"
+      ],
+      [
+        "Buenos Aires",
+        "Brussels"
+      ],
+      [
+        "Budapest",
+        "Brasília",
+        "Bogotá",
+        "Bern|Berne"
+      ],
+      [
+        "Bucharest",
+        "Baghdad",
+        "Beirut",
+        "Belgrade",
+        "Bratislava"
+      ],
+      [
+        "Baku",
+        "Bishkek",
+        "Bamako",
+        "Bangui",
+        "Banjul",
+        "Bissau",
+        "Brazzaville",
+        "Bridgetown",
+        "Basseterre",
+        "Belmopan"
+      ],
+      [
+        "Bandar Seri Begawan"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "geo2-sea-capitals",
+    "text": "Name a national capital on a coastal harbour, bay, or strait.",
+    "tiers": [
+      [
+        "Tokyo",
+        "Copenhagen",
+        "Stockholm"
+      ],
+      [
+        "Oslo",
+        "Dublin"
+      ],
+      [
+        "Helsinki",
+        "Singapore",
+        "Wellington",
+        "Lisbon"
+      ],
+      [
+        "Havana",
+        "Manila",
+        "Tallinn",
+        "Reykjavík",
+        "Algiers"
+      ],
+      [
+        "Muscat",
+        "Suva",
+        "Port Louis",
+        "Dakar",
+        "Port Moresby"
+      ],
+      [
+        "Nukuʻalofa|Nukualofa"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-capital-not-largest",
+    "text": "Name a national capital with fewer residents than another city in the same country.",
+    "tiers": [
+      [
+        "Washington DC|Washington D C|Washington",
+        "Canberra",
+        "Ottawa"
+      ],
+      [
+        "Bern|Berne",
+        "Ankara"
+      ],
+      [
+        "Brasília",
+        "Wellington",
+        "Abuja",
+        "Rabat"
+      ],
+      [
+        "Islamabad",
+        "New Delhi|Delhi",
+        "Pretoria",
+        "Dodoma"
+      ],
+      [
+        "Naypyidaw|Nay Pyi Taw",
+        "Yamoussoukro",
+        "Sucre",
+        "Belmopan",
+        "Palikir"
+      ],
+      [
+        "Ngerulmud"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-old-and-walled-capital",
+    "text": "Name a current national capital with a fortified old town or surviving historic city walls.",
+    "tiers": [
+      [
+        "Rome",
+        "Beijing",
+        "Paris"
+      ],
+      [
+        "Madrid",
+        "Athens"
+      ],
+      [
+        "Tallinn",
+        "Valletta",
+        "Vienna",
+        "Prague"
+      ],
+      [
+        "Rabat",
+        "Seoul",
+        "Dublin",
+        "Luxembourg City|Luxembourg"
+      ],
+      [
+        "Baku",
+        "Cairo",
+        "Sana'a",
+        "Tripoli",
+        "Tunis"
+      ],
+      [
+        "Nicosia"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-two-cities-one-river",
+    "text": "Name a city that sits on the banks of the Danube.",
+    "tiers": [
+      [
+        "Vienna|Wien",
+        "Budapest",
+        "Bratislava"
+      ],
+      [
+        "Belgrade",
+        "Linz"
+      ],
+      [
+        "Regensburg",
+        "Ulm",
+        "Passau"
+      ],
+      [
+        "Novi Sad",
+        "Vukovar",
+        "Smederevo"
+      ],
+      [
+        "Galați",
+        "Ruse",
+        "Giurgiu"
+      ],
+      [
+        "Drobeta-Turnu Severin"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-cross-a-border-by-water",
+    "text": "Name a river that forms part of the border between two countries.",
+    "tiers": [
+      [
+        "Rio Grande|Río Bravo",
+        "Danube",
+        "Rhine"
+      ],
+      [
+        "Mekong",
+        "Jordan River|Jordan"
+      ],
+      [
+        "Saint Lawrence River|St Lawrence River|Saint Lawrence",
+        "Oder|Odra",
+        "Amur"
+      ],
+      [
+        "Zambezi",
+        "Senegal River|Senegal",
+        "Douro|Duero"
+      ],
+      [
+        "Bidasoa River|Bidasoa",
+        "Prut",
+        "Morava"
+      ],
+      [
+        "Maritsa|Evros|Meriç"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-where-boats-wait",
+    "text": "Name a canal or shipping channel that links major waterways or a city port to the sea.",
+    "tiers": [
+      [
+        "Panama Canal",
+        "Suez Canal",
+        "Kiel Canal"
+      ],
+      [
+        "Corinth Canal",
+        "Manchester Ship Canal"
+      ],
+      [
+        "Welland Canal",
+        "Houston Ship Channel",
+        "Cape Cod Canal"
+      ],
+      [
+        "New Waterway|Nieuwe Waterweg",
+        "North Sea Canal",
+        "Ghent–Terneuzen Canal"
+      ],
+      [
+        "Saimaa Canal",
+        "Main–Danube Canal",
+        "Göta Canal"
+      ],
+      [
+        "Chesapeake and Delaware Canal|C and D Canal"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-looks-like-a-lake",
+    "text": "Name a named lake or inland sea that crosses an international border.",
+    "tiers": [
+      [
+        "Lake Superior",
+        "Lake Victoria",
+        "Lake Geneva|Lac Léman|Lake Leman"
+      ],
+      [
+        "Lake Titicaca",
+        "Lake Ontario"
+      ],
+      [
+        "Lake Huron",
+        "Lake Erie",
+        "Lake Tanganyika",
+        "Dead Sea"
+      ],
+      [
+        "Lake Chad",
+        "Lake Malawi|Lake Nyasa|Lake Niassa",
+        "Lake Constance|Bodensee",
+        "Caspian Sea"
+      ],
+      [
+        "Lake Peipus|Peipsi",
+        "Lake of the Woods",
+        "Lake Skadar|Lake Shkodër",
+        "Lake Ohrid"
+      ],
+      [
+        "Lake Prespa|Great Prespa Lake"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-waterfall-city-or-park",
+    "text": "Name a named waterfall that is a recognised visitor attraction.",
+    "tiers": [
+      [
+        "Niagara Falls|Niagara",
+        "Victoria Falls|Mosi-oa-Tunya",
+        "Angel Falls|Salto Ángel"
+      ],
+      [
+        "Iguazú Falls|Iguassu Falls",
+        "Yosemite Falls"
+      ],
+      [
+        "Gullfoss",
+        "Skógafoss",
+        "Rhine Falls|Rheinfall"
+      ],
+      [
+        "Plitvice Great Waterfall|Veliki Slap",
+        "Multnomah Falls",
+        "Montmorency Falls"
+      ],
+      [
+        "Kaieteur Falls",
+        "Dettifoss",
+        "Gocta Waterfall",
+        "Tugela Falls"
+      ],
+      [
+        "Sutherland Falls"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-bridge-to-the-island",
+    "text": "Name an island connected to a mainland by a permanent road or railway link.",
+    "tiers": [
+      [
+        "Manhattan",
+        "Montreal Island|Island of Montreal",
+        "Long Island New York|Long Island"
+      ],
+      [
+        "Prince Edward Island|PEI",
+        "Singapore Island|Pulau Ujong|Singapore"
+      ],
+      [
+        "Hong Kong Island",
+        "Fyn|Funen",
+        "Galveston Island|Galveston"
+      ],
+      [
+        "Mount Desert Island",
+        "Sanibel Island|Sanibel",
+        "Isle of Skye|Skye",
+        "Anglesey|Isle of Anglesey"
+      ],
+      [
+        "Isle of Sheppey|Sheppey",
+        "Öland",
+        "Awaji Island|Awaji"
+      ],
+      [
+        "Chincoteague Island|Chincoteague"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-two-shores-two-countries",
+    "text": "Name an island divided between two or more countries or separately administered territories.",
+    "tiers": [
+      [
+        "Ireland",
+        "Borneo",
+        "New Guinea"
+      ],
+      [
+        "Hispaniola",
+        "Cyprus"
+      ],
+      [
+        "Timor",
+        "Saint Martin Island|Saint Martin"
+      ],
+      [
+        "Isla Grande de Tierra del Fuego|Tierra del Fuego",
+        "Usedom|Uznam",
+        "Sebatik Island|Sebatik"
+      ],
+      [
+        "Koiluoto",
+        "Hans Island|Tartupaluk",
+        "Märket Island|Märket"
+      ],
+      [
+        "Passport Island"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-island-cities",
+    "text": "Name a city whose historic or modern centre is on an island.",
+    "tiers": [
+      [
+        "New York City|New York",
+        "Venice",
+        "Hong Kong"
+      ],
+      [
+        "Singapore",
+        "Stockholm"
+      ],
+      [
+        "Copenhagen",
+        "Montreal",
+        "Helsinki"
+      ],
+      [
+        "Nassau",
+        "Charlottetown",
+        "Victoria British Columbia|Victoria BC",
+        "Auckland"
+      ],
+      [
+        "Port of Spain",
+        "Kochi|Cochin",
+        "Galveston"
+      ],
+      [
+        "Zanzibar City|Zanzibar"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-inside-the-med",
+    "text": "Name a populated island in the Mediterranean Sea.",
+    "tiers": [
+      [
+        "Sicily",
+        "Cyprus",
+        "Crete"
+      ],
+      [
+        "Sardinia",
+        "Malta"
+      ],
+      [
+        "Corsica",
+        "Majorca|Mallorca",
+        "Ibiza|Eivissa",
+        "Rhodes"
+      ],
+      [
+        "Corfu|Kerkyra",
+        "Santorini|Thira",
+        "Menorca|Minorca",
+        "Lesbos|Lesvos"
+      ],
+      [
+        "Elba",
+        "Djerba|Jerba",
+        "Lipari",
+        "Hvar",
+        "Paros"
+      ],
+      [
+        "Pantelleria"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-atlantic-drive",
+    "text": "Name a U.S. state with ocean frontage on the Atlantic side, including tidal bays and sounds.",
+    "tiers": [
+      [
+        "Florida",
+        "New York",
+        "New Jersey"
+      ],
+      [
+        "Massachusetts",
+        "Maine"
+      ],
+      [
+        "North Carolina",
+        "South Carolina",
+        "Virginia"
+      ],
+      [
+        "Georgia",
+        "Maryland",
+        "Rhode Island"
+      ],
+      [
+        "Delaware",
+        "Connecticut"
+      ],
+      [
+        "New Hampshire"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-visit-an-ancient-city",
+    "text": "Name an ancient city whose remains you can visit as part of a UNESCO World Heritage Site.",
+    "tiers": [
+      [
+        "Pompeii",
+        "Petra",
+        "Machu Picchu"
+      ],
+      [
+        "Chichén Itzá",
+        "Ephesus"
+      ],
+      [
+        "Teotihuacan",
+        "Troy|Troia",
+        "Angkor Thom",
+        "Herculaneum"
+      ],
+      [
+        "Palmyra",
+        "Caral",
+        "Baalbek",
+        "Mycenae",
+        "Ancient City of Qalhat|Qalhat"
+      ],
+      [
+        "Persepolis",
+        "Chan Chan",
+        "Paestum",
+        "Monte Albán"
+      ],
+      [
+        "Kerkuane"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-old-wall-walking",
+    "text": "Name a town or city where you can still see much of its historic defensive walls.",
+    "tiers": [
+      [
+        "Rome",
+        "York",
+        "Dubrovnik"
+      ],
+      [
+        "Jerusalem",
+        "Carcassonne"
+      ],
+      [
+        "Ávila",
+        "Lucca",
+        "Québec City|Quebec",
+        "Xi'an"
+      ],
+      [
+        "Tallinn",
+        "Valletta",
+        "Chester",
+        "Rothenburg ob der Tauber"
+      ],
+      [
+        "Derry|Londonderry",
+        "Visby",
+        "Conwy",
+        "Óbidos"
+      ],
+      [
+        "Aigues-Mortes"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-landmark-in-a-cave",
+    "text": "Name a named cave or cavern that people can tour or visit.",
+    "tiers": [
+      [
+        "Mammoth Cave",
+        "Carlsbad Caverns",
+        "Waitomo Glowworm Caves|Waitomo Caves"
+      ],
+      [
+        "Cave of Altamira replica|Altamira Museum",
+        "Jenolan Caves"
+      ],
+      [
+        "Postojna Cave|Postojna",
+        "Škocjan Caves",
+        "Lehman Caves"
+      ],
+      [
+        "Cango Caves",
+        "Blue Grotto|Grotta Azzurra",
+        "Reed Flute Cave",
+        "Doolin Cave"
+      ],
+      [
+        "Jewel Cave",
+        "Niah Caves",
+        "Batu Caves",
+        "Aggtelek's Baradla Cave|Baradla Cave"
+      ],
+      [
+        "Grotte de Saint-Marcel|Saint Marcel Cave"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-clock-above-town",
+    "text": "Name a famous clock tower a visitor could point to on a city skyline.",
+    "tiers": [
+      [
+        "Big Ben|Elizabeth Tower",
+        "Prague Astronomical Clock|Orloj",
+        "Philadelphia City Hall Tower"
+      ],
+      [
+        "Zytglogge|Bern Clock Tower",
+        "Mecca Royal Clock Tower|Abraj Al Bait"
+      ],
+      [
+        "Spasskaya Tower|Kremlin Clock Tower",
+        "Glockenspiel at the New Town Hall|Rathaus-Glockenspiel",
+        "Peace Tower Ottawa|Peace Tower"
+      ],
+      [
+        "Rajabai Clock Tower",
+        "Torre dei Lamberti Verona|Torre dei Lamberti",
+        "Hong Kong Clock Tower|Tsim Sha Tsui Clock Tower"
+      ],
+      [
+        "Victoria Terminus Clock Tower|CSMT Clock Tower",
+        "Sapporo Clock Tower",
+        "Torre dell'Orologio Venice|St Mark's Clocktower"
+      ],
+      [
+        "Ghanta Ghar in Jodhpur|Jodhpur Clock Tower"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-tour-a-palace",
+    "text": "Name a former or current royal palace you can visit as a tourist.",
+    "tiers": [
+      [
+        "Buckingham Palace",
+        "Palace of Versailles|Versailles",
+        "Forbidden City"
+      ],
+      [
+        "Windsor Castle",
+        "Royal Palace of Madrid"
+      ],
+      [
+        "Schönbrunn Palace|Schonbrunn",
+        "Topkapı Palace|Topkapi Palace",
+        "Hampton Court Palace"
+      ],
+      [
+        "Alhambra",
+        "Grand Palace Bangkok|Grand Palace",
+        "Stockholm Palace",
+        "Royal Palace of Caserta|Caserta"
+      ],
+      [
+        "Gyeongbokgung",
+        "Laxmi Vilas Palace",
+        "Mysore Palace",
+        "Catherine Palace"
+      ],
+      [
+        "Deoksugung"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-different-country-same-city",
+    "text": "Name a town or a pair of adjoining towns that sits on both sides of a national border.",
+    "tiers": [
+      [
+        "Niagara Falls",
+        "El Paso and Ciudad Juárez|El Paso and Juarez",
+        "Detroit and Windsor"
+      ],
+      [
+        "Sault Ste. Marie",
+        "Nogales"
+      ],
+      [
+        "Baarle-Nassau and Baarle-Hertog|Baarle",
+        "Görlitz and Zgorzelec",
+        "Cieszyn and Český Těšín"
+      ],
+      [
+        "Valga and Valka",
+        "Tornio and Haparanda|Haparanda and Tornio",
+        "Frankfurt an der Oder and Słubice|Frankfurt Oder and Slubice"
+      ],
+      [
+        "Calexico and Mexicali",
+        "Derby Line and Stanstead",
+        "Gorizia and Nova Gorica"
+      ],
+      [
+        "Laufenburg"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-australia-has-six",
+    "text": "Name an Australian state rather than a territory.",
+    "tiers": [
+      [
+        "New South Wales|NSW"
+      ],
+      [
+        "Victoria|VIC"
+      ],
+      [
+        "Queensland|QLD"
+      ],
+      [
+        "Western Australia|WA"
+      ],
+      [
+        "South Australia|SA"
+      ],
+      [
+        "Tasmania|TAS"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-state-two-words",
+    "text": "Name a U.S. state whose full name is exactly two words.",
+    "tiers": [
+      [
+        "New York"
+      ],
+      [
+        "New Jersey",
+        "New Mexico"
+      ],
+      [
+        "North Carolina",
+        "South Carolina"
+      ],
+      [
+        "New Hampshire",
+        "West Virginia"
+      ],
+      [
+        "North Dakota",
+        "South Dakota"
+      ],
+      [
+        "Rhode Island"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "geo2-land-and-a-stream",
+    "text": "Name a country that the Tropic of Capricorn crosses on land.",
+    "tiers": [
+      [
+        "Australia",
+        "Brazil"
+      ],
+      [
+        "South Africa"
+      ],
+      [
+        "Chile",
+        "Argentina"
+      ],
+      [
+        "Namibia",
+        "Botswana"
+      ],
+      [
+        "Madagascar",
+        "Mozambique"
+      ],
+      [
+        "Paraguay"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-pacific-state-seaboard",
+    "text": "Name a state of Mexico with a coast on the Pacific Ocean or on the Gulf of California.",
+    "tiers": [
+      [
+        "Baja California",
+        "Baja California Sur"
+      ],
+      [
+        "Jalisco"
+      ],
+      [
+        "Oaxaca",
+        "Sinaloa"
+      ],
+      [
+        "Guerrero",
+        "Sonora"
+      ],
+      [
+        "Nayarit",
+        "Chiapas",
+        "Michoacán"
+      ],
+      [
+        "Colima"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-island-volcano",
+    "text": "Name a volcano on an island that people can see or visit.",
+    "tiers": [
+      [
+        "Mount Etna|Etna",
+        "Kīlauea",
+        "Mount Fuji|Fuji"
+      ],
+      [
+        "Mauna Loa",
+        "Stromboli"
+      ],
+      [
+        "Haleakalā",
+        "Mount Teide|Teide",
+        "Mount Agung|Agung"
+      ],
+      [
+        "Mount Rinjani|Rinjani",
+        "Mount Pico|Pico",
+        "Santorini volcano|Nea Kameni"
+      ],
+      [
+        "Soufrière Hills",
+        "Sakurajima",
+        "Piton de la Fournaise"
+      ],
+      [
+        "Snæfellsjökull|Snaefellsjokull"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-arches-only-by-nature",
+    "text": "Name a famous natural rock arch or stone bridge.",
+    "tiers": [
+      [
+        "Delicate Arch",
+        "Durdle Door",
+        "Landscape Arch"
+      ],
+      [
+        "Rainbow Bridge Utah|Rainbow Bridge",
+        "Pont d'Arc"
+      ],
+      [
+        "Natural Bridge Virginia|Virginia Natural Bridge",
+        "Double Arch Utah|Double Arch",
+        "London Arch Victoria|London Arch"
+      ],
+      [
+        "El Arco de Cabo San Lucas|El Arco",
+        "Moon Hill China|Moon Hill",
+        "Cathedral Cove Arch"
+      ],
+      [
+        "Perce Rock",
+        "Cwm Porth Natural Arch",
+        "Green Bridge of Wales"
+      ],
+      [
+        "Tushuk Tash|Shipton's Arch"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-country-crescent",
+    "text": "Name a country whose current national flag has a crescent moon on it.",
+    "tiers": [
+      [
+        "Turkey|Türkiye",
+        "Pakistan",
+        "Malaysia"
+      ],
+      [
+        "Tunisia",
+        "Algeria"
+      ],
+      [
+        "Singapore",
+        "Azerbaijan",
+        "Uzbekistan"
+      ],
+      [
+        "Turkmenistan",
+        "Mauritania",
+        "Maldives"
+      ],
+      [
+        "Libya",
+        "Brunei"
+      ],
+      [
+        "Comoros"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-flag-with-a-star",
+    "text": "Name a country with just one star on its national flag.",
+    "tiers": [
+      [
+        "Vietnam",
+        "Morocco",
+        "Myanmar|Burma"
+      ],
+      [
+        "Turkey|Türkiye",
+        "Somalia"
+      ],
+      [
+        "Cuba",
+        "Ghana",
+        "Senegal"
+      ],
+      [
+        "Chile",
+        "Israel",
+        "North Korea"
+      ],
+      [
+        "Cameroon",
+        "Angola",
+        "Suriname",
+        "Liberia",
+        "Burkina Faso"
+      ],
+      [
+        "Djibouti"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-baltic-coasts",
+    "text": "Name a country with coastline on the Baltic Sea or one of its gulfs.",
+    "tiers": [
+      [
+        "Sweden",
+        "Germany"
+      ],
+      [
+        "Denmark"
+      ],
+      [
+        "Finland",
+        "Poland"
+      ],
+      [
+        "Estonia"
+      ],
+      [
+        "Russia",
+        "Latvia"
+      ],
+      [
+        "Lithuania"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-english-place-water",
+    "text": "Name a UK city or town whose common name ends with 'mouth'.",
+    "tiers": [
+      [
+        "Plymouth",
+        "Portsmouth",
+        "Bournemouth"
+      ],
+      [
+        "Dartmouth",
+        "Weymouth"
+      ],
+      [
+        "Exmouth",
+        "Falmouth",
+        "Teignmouth"
+      ],
+      [
+        "Grangemouth",
+        "Yarmouth",
+        "Cockermouth"
+      ],
+      [
+        "Sidmouth",
+        "Tynemouth",
+        "Monmouth"
+      ],
+      [
+        "Eyemouth"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "geo2-japan-outside-main",
+    "text": "Name an island of Japan other than its four largest islands.",
+    "tiers": [
+      [
+        "Okinawa|Okinawa Island",
+        "Iwo Jima|Iōtō"
+      ],
+      [
+        "Sado Island|Sado",
+        "Yakushima"
+      ],
+      [
+        "Ishigaki",
+        "Miyako Island|Miyakojima",
+        "Tsushima"
+      ],
+      [
+        "Awaji Island|Awaji",
+        "Amami Ōshima",
+        "Rishiri Island|Rishiri"
+      ],
+      [
+        "Hachijō-jima",
+        "Okushiri Island|Okushiri",
+        "Tanegashima"
+      ],
+      [
+        "Rebun Island|Rebun"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-underwater-travel",
+    "text": "Name a tunnel where a road or a railway goes under a river, harbour, or sea.",
+    "tiers": [
+      [
+        "Channel Tunnel|Eurotunnel",
+        "Lincoln Tunnel",
+        "Holland Tunnel"
+      ],
+      [
+        "Sydney Harbour Tunnel",
+        "Blackwall Tunnel"
+      ],
+      [
+        "Brooklyn Battery Tunnel|Hugh L Carey Tunnel",
+        "Queens Midtown Tunnel",
+        "Dartford Tunnel"
+      ],
+      [
+        "Mersey Kingsway Tunnel|Kingsway Tunnel",
+        "Tyne Tunnel",
+        "Hampton Roads Bridge-Tunnel|Hampton Roads Tunnel"
+      ],
+      [
+        "Øresund Drogden Tunnel|Oresund Tunnel",
+        "Maastunnel",
+        "Shin-Kanmon Tunnel"
+      ],
+      [
+        "Marmaray Tunnel|Marmaray"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-tall-but-in-town",
+    "text": "Name a named mountain or distinctive summit you can reach within a major city or its suburbs.",
+    "tiers": [
+      [
+        "Sugarloaf Mountain|Pão de Açúcar",
+        "Table Mountain",
+        "Arthur's Seat"
+      ],
+      [
+        "Mount Royal|Mont Royal",
+        "Mount Coot-tha"
+      ],
+      [
+        "Victoria Peak|The Peak",
+        "Corcovado",
+        "Signal Hill Cape Town"
+      ],
+      [
+        "Lycabettus Hill|Mount Lycabettus",
+        "Twin Peaks San Francisco|San Francisco Twin Peaks",
+        "Mount Eden|Maungawhau"
+      ],
+      [
+        "Mount Wellington Tasmania|kunanyi",
+        "Bukhansan",
+        "Mount Srd|Srđ"
+      ],
+      [
+        "Penang Hill|Bukit Bendera"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-rising-river",
+    "text": "Name a river that flows through a national capital city.",
+    "tiers": [
+      [
+        "Thames",
+        "Seine",
+        "Tiber"
+      ],
+      [
+        "Danube",
+        "Potomac"
+      ],
+      [
+        "Spree",
+        "Tigris",
+        "Nile"
+      ],
+      [
+        "Moskva|Moscow River",
+        "Liffey",
+        "Manzanares",
+        "Vltava"
+      ],
+      [
+        "Neris",
+        "Daugava",
+        "Akerselva",
+        "Bagmati"
+      ],
+      [
+        "Vardar"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-where-ice-meets-sea",
+    "text": "Name a place where people can take a boat to see a glacier that meets the sea.",
+    "tiers": [
+      [
+        "Glacier Bay|Alaska Glacier Bay|Margerie Glacier",
+        "Greenland Eqi Glacier|Eqip Sermia",
+        "Svalbard"
+      ],
+      [
+        "Hubbard Glacier|Alaska Hubbard Glacier|Disenchantment Bay",
+        "Patagonia San Rafael Glacier|San Rafael Glacier"
+      ],
+      [
+        "Kenai Fjords",
+        "Tracy Arm Fjord|Tracy Arm|Sawyer Glacier",
+        "Alaska College Fjord|College Fjord"
+      ],
+      [
+        "Dawes Glacier",
+        "Monaco Glacier|Monacobreen",
+        "Sermilik Fjord"
+      ],
+      [
+        "LeConte Glacier",
+        "Pío XI Glacier",
+        "Baker Glacier South Georgia|Baker Glacier"
+      ],
+      [
+        "Lilliehöök Glacier|Lilliehook Glacier|Lilliehookbreen"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-border-three-us",
+    "text": "Name a U.S. state that shares a border along its land or inland waters with at least five other U.S. states.",
+    "tiers": [
+      [
+        "Tennessee",
+        "Missouri",
+        "Colorado"
+      ],
+      [
+        "Kentucky",
+        "Arkansas"
+      ],
+      [
+        "Pennsylvania",
+        "Nebraska",
+        "Wyoming"
+      ],
+      [
+        "Oklahoma",
+        "Georgia",
+        "New York"
+      ],
+      [
+        "Virginia",
+        "West Virginia",
+        "South Dakota",
+        "Idaho",
+        "Ohio",
+        "Illinois",
+        "Iowa"
+      ],
+      [
+        "Nevada"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-rail-with-mountain-views",
+    "text": "Name a real railway journey known for a mountain landscape.",
+    "tiers": [
+      [
+        "Glacier Express",
+        "Rocky Mountaineer",
+        "Bernina Express"
+      ],
+      [
+        "Trans-Siberian Railway|Trans Siberian",
+        "Darjeeling Himalayan Railway"
+      ],
+      [
+        "Jungfrau Railway|Jungfraubahn",
+        "Flåm Railway|Flåmsbana",
+        "Snowdon Mountain Railway"
+      ],
+      [
+        "TranzAlpine",
+        "Gornergrat Railway|Gornergrat Bahn",
+        "Mount Washington Cog Railway"
+      ],
+      [
+        "Durango and Silverton Narrow Gauge Railroad|Durango and Silverton Railroad",
+        "Semmering Railway",
+        "Vitznau–Rigi Railway"
+      ],
+      [
+        "Nilgiri Mountain Railway"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-flies-at-the-airport",
+    "text": "Name a major airport named for a real person.",
+    "tiers": [
+      [
+        "JFK|John F Kennedy International Airport",
+        "Charles de Gaulle Airport|CDG",
+        "Sydney Kingsford Smith Airport|Kingsford Smith Airport"
+      ],
+      [
+        "John Lennon Airport|Liverpool John Lennon",
+        "Indira Gandhi International Airport|Delhi Indira Gandhi"
+      ],
+      [
+        "Leonardo da Vinci Airport|Rome Fiumicino",
+        "Marco Polo Airport|Venice Marco Polo",
+        "O'Hare International Airport|Chicago O'Hare"
+      ],
+      [
+        "Ben Gurion Airport",
+        "O. R. Tambo International Airport|OR Tambo",
+        "Billy Bishop Airport|Billy Bishop Toronto City Airport"
+      ],
+      [
+        "Soekarno-Hatta International Airport|Soekarno Hatta",
+        "Václav Havel Airport|Vaclav Havel",
+        "Jomo Kenyatta International Airport"
+      ],
+      [
+        "Ezeiza Ministro Pistarini Airport|Ministro Pistarini International Airport"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-seven-island-group",
+    "text": "Name one of the eight main Canary Islands.",
+    "tiers": [
+      [
+        "Tenerife",
+        "Gran Canaria"
+      ],
+      [
+        "Lanzarote"
+      ],
+      [
+        "Fuerteventura"
+      ],
+      [
+        "La Palma"
+      ],
+      [
+        "La Gomera",
+        "El Hierro"
+      ],
+      [
+        "La Graciosa"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-lake-below-sea",
+    "text": "Name a natural lake whose surface is below sea level when it holds water.",
+    "tiers": [
+      [
+        "Dead Sea",
+        "Caspian Sea"
+      ],
+      [
+        "Salton Sea"
+      ],
+      [
+        "Lake Assal",
+        "Sea of Galilee|Lake Kinneret|Lake Tiberias"
+      ],
+      [
+        "Lake Eyre|Kati Thanda",
+        "Lake Enriquillo",
+        "Qarun Lake|Lake Qarun"
+      ],
+      [
+        "Lake Karum|Lake Asale"
+      ],
+      [
+        "Lake Aydingkol|Aydingkol"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-europe-double-vowels",
+    "text": "Name a European country whose common English name has two different vowels next to each other.",
+    "tiers": [
+      [
+        "Spain",
+        "Ukraine",
+        "Austria"
+      ],
+      [
+        "Belgium",
+        "Croatia"
+      ],
+      [
+        "Lithuania",
+        "Estonia",
+        "Slovenia",
+        "Romania"
+      ],
+      [
+        "Serbia",
+        "Bulgaria",
+        "Slovakia"
+      ],
+      [
+        "Latvia",
+        "Albania",
+        "Bosnia and Herzegovina|Bosnia"
+      ],
+      [
+        "Liechtenstein"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "geo2-fewer-letters",
+    "text": "Name a country whose common English name has exactly four letters.",
+    "tiers": [
+      [
+        "Cuba",
+        "Peru",
+        "Iran"
+      ],
+      [
+        "Iraq",
+        "Chad"
+      ],
+      [
+        "Mali",
+        "Oman"
+      ],
+      [
+        "Togo",
+        "Fiji"
+      ],
+      [
+        "Laos"
+      ],
+      [
+        "Niue"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "geo2-animal-in-a-flag",
+    "text": "Name a country whose national flag shows a real or mythical animal.",
+    "tiers": [
+      [
+        "Mexico",
+        "Bhutan",
+        "Albania"
+      ],
+      [
+        "Sri Lanka",
+        "Egypt"
+      ],
+      [
+        "Kazakhstan",
+        "Uganda",
+        "Papua New Guinea"
+      ],
+      [
+        "Zimbabwe",
+        "Zambia",
+        "Ecuador",
+        "Guatemala"
+      ],
+      [
+        "Moldova",
+        "Montenegro",
+        "Fiji"
+      ],
+      [
+        "Dominica"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-places-around-sea",
+    "text": "Name a country with a coastline on the Red Sea, including its northern gulfs.",
+    "tiers": [
+      [
+        "Egypt",
+        "Saudi Arabia"
+      ],
+      [
+        "Israel"
+      ],
+      [
+        "Jordan"
+      ],
+      [
+        "Yemen"
+      ],
+      [
+        "Sudan",
+        "Eritrea"
+      ],
+      [
+        "Djibouti"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-dune-park",
+    "text": "Name a real desert or protected area visitors can go to see natural sand dunes.",
+    "tiers": [
+      [
+        "Sahara Desert|Sahara",
+        "Great Sand Dunes National Park",
+        "Death Valley"
+      ],
+      [
+        "Namib Desert|Namib",
+        "White Sands National Park|White Sands"
+      ],
+      [
+        "Wadi Rum",
+        "Rub' al Khali|Empty Quarter",
+        "Gobi Desert|Gobi"
+      ],
+      [
+        "Thar Desert|Great Indian Desert",
+        "Simpson Desert",
+        "Lençóis Maranhenses"
+      ],
+      [
+        "Erg Chebbi",
+        "Great Kobuk Sand Dunes",
+        "Hunder Sand Dunes"
+      ],
+      [
+        "Badain Jaran Desert|Badain Jaran"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-inside-an-appalachian-state",
+    "text": "Name a U.S. state that the Appalachian Trail passes through.",
+    "tiers": [
+      [
+        "Georgia",
+        "Virginia",
+        "Maine"
+      ],
+      [
+        "Pennsylvania",
+        "North Carolina"
+      ],
+      [
+        "New Hampshire",
+        "New York",
+        "Tennessee"
+      ],
+      [
+        "Maryland",
+        "West Virginia",
+        "Vermont"
+      ],
+      [
+        "New Jersey",
+        "Massachusetts"
+      ],
+      [
+        "Connecticut"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-state-starts-new",
+    "text": "Name an island, territory, or major administrative division whose common English name begins with 'New'.",
+    "tiers": [
+      [
+        "New South Wales|NSW",
+        "New York",
+        "New Jersey"
+      ],
+      [
+        "New Mexico",
+        "New Hampshire"
+      ],
+      [
+        "Newfoundland and Labrador",
+        "New Caledonia",
+        "New Brunswick"
+      ],
+      [
+        "New Ireland|New Ireland Island",
+        "New Territories Hong Kong|New Territories",
+        "New Britain"
+      ],
+      [
+        "New Guinea|New Guinea Island",
+        "New Valley Governorate|New Valley",
+        "New Taipei"
+      ],
+      [
+        "New Providence"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "geo2-historic-saltworks",
+    "text": "Name a real place known for historic or current salt mining or salt evaporation.",
+    "tiers": [
+      [
+        "Bonneville Salt Flats",
+        "Salar de Uyuni|Uyuni Salt Flat",
+        "Wieliczka Salt Mine|Wieliczka"
+      ],
+      [
+        "Dead Sea Works",
+        "Khewra Salt Mine|Khewra"
+      ],
+      [
+        "Hallstatt Salt Mine|Hallstatt",
+        "Salinas de Maras|Maras Salt Mines",
+        "San Francisco Bay Salt Ponds"
+      ],
+      [
+        "Guérande Salt Marshes",
+        "Salinas Grandes",
+        "Salt Range"
+      ],
+      [
+        "Aveiro Salt Pans",
+        "Salinas de Janubio",
+        "Sicily Trapani Salt Pans|Trapani Salt Pans"
+      ],
+      [
+        "Salins-les-Bains|Great Saltworks of Salins-les-Bains"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-coast-on-a-fjord",
+    "text": "Name a town, island, or natural site people visit to see a fjord.",
+    "tiers": [
+      [
+        "Bergen",
+        "Milford Sound|Piopiotahi",
+        "Geiranger"
+      ],
+      [
+        "Tromsø|Tromso",
+        "Oslo"
+      ],
+      [
+        "Flåm",
+        "Balestrand",
+        "Sognefjord"
+      ],
+      [
+        "Aurlandsfjord",
+        "Doubtful Sound|Patea",
+        "Nærøyfjord|Naeroyfjord"
+      ],
+      [
+        "Aysén Fjord",
+        "Saguenay Fjord",
+        "Scoresby Sund|Scoresby Sound"
+      ],
+      [
+        "Kvívík"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-straight-by-name",
+    "text": "Name a named strait people use to navigate from one sea, ocean, or gulf to another.",
+    "tiers": [
+      [
+        "Strait of Gibraltar|Gibraltar Strait",
+        "Bosporus|Bosphorus",
+        "Strait of Dover|Dover Strait"
+      ],
+      [
+        "Bering Strait",
+        "Strait of Malacca|Malacca Strait"
+      ],
+      [
+        "Strait of Hormuz|Hormuz Strait",
+        "Dardanelles|Canakkale Strait",
+        "Taiwan Strait"
+      ],
+      [
+        "Bab-el-Mandeb",
+        "Strait of Magellan|Magellan Strait",
+        "Bass Strait"
+      ],
+      [
+        "Davis Strait",
+        "Torres Strait",
+        "Denmark Strait"
+      ],
+      [
+        "Sunda Strait"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-national-parks-with-hot-water",
+    "text": "Name a national park, protected area, or visitor site where people can see naturally hot springs, geysers, or steam vents.",
+    "tiers": [
+      [
+        "Yellowstone National Park|Yellowstone",
+        "Hot Springs National Park",
+        "Lassen Volcanic National Park|Lassen Volcanic"
+      ],
+      [
+        "Hawaiʻi Volcanoes National Park|Hawaii Volcanoes",
+        "Wai-O-Tapu Thermal Wonderland|Wai-O-Tapu"
+      ],
+      [
+        "Beppu Hells|Hells of Beppu|Beppu Hot Springs|Beppu",
+        "Pamukkale",
+        "Furnas"
+      ],
+      [
+        "El Tatio",
+        "Tongariro National Park|Tongariro",
+        "Haukadalur Geothermal Area|Haukadalur"
+      ],
+      [
+        "Kootenay National Park|Kootenay",
+        "Kuirau Park",
+        "Uzon Caldera"
+      ],
+      [
+        "Waimangu Volcanic Valley|Waimangu"
+      ]
+    ]
+  },
+  {
+    "id": "geo2-named-for-a-person",
+    "text": "Name a national capital city whose name is in honour of a real person.",
+    "tiers": [
+      [
+        "Washington DC|Washington D C|Washington",
+        "Wellington"
+      ],
+      [
+        "Monrovia",
+        "San José Costa Rica|San Jose"
+      ],
+      [
+        "Georgetown Guyana|Georgetown",
+        "Victoria Seychelles|Victoria",
+        "Brazzaville"
+      ],
+      [
+        "Castries",
+        "Port Louis"
+      ],
+      [
+        "St John's Antigua|Saint John's Antigua|St Johns",
+        "São Tomé"
+      ],
+      [
+        "Santiago de Chile|Santiago"
+      ]
+    ],
+    "lexicalOnly": true
+  }
+]

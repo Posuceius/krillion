@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "words2-animal-sound",
+    "text": "Name a sound an animal makes",
+    "tiers": [
+      [
+        "bark",
+        "meow",
+        "roar"
+      ],
+      [
+        "chirp",
+        "moo"
+      ],
+      [
+        "bleat",
+        "quack"
+      ],
+      [
+        "hiss",
+        "howl"
+      ],
+      [
+        "neigh",
+        "grunt"
+      ],
+      [
+        "bray"
+      ]
+    ]
+  },
+  {
+    "id": "words2-animal-groups",
+    "text": "Name a collective noun for a group of animals",
+    "lexicalOnly": true,
+    "tiers": [
+      [
+        "herd|herd of cows|herd of cattle",
+        "flock|flock of birds|flock of sheep",
+        "pack|pack of wolves"
+      ],
+      [
+        "school|school of fish",
+        "swarm|swarm of bees"
+      ],
+      [
+        "colony|colony of ants",
+        "pride|pride of lions"
+      ],
+      [
+        "troop|troop of monkeys",
+        "litter|litter of puppies"
+      ],
+      [
+        "pod|pod of dolphins|pod of whales",
+        "hive|hive of bees"
+      ],
+      [
+        "murmuration|murmuration of starlings"
+      ]
+    ]
+  },
+  {
+    "id": "words2-animal-home",
+    "text": "Name a word for an animal home",
+    "tiers": [
+      [
+        "nest",
+        "den",
+        "burrow"
+      ],
+      [
+        "hive",
+        "stable"
+      ],
+      [
+        "kennel",
+        "coop"
+      ],
+      [
+        "lair",
+        "web"
+      ],
+      [
+        "warren",
+        "sett"
+      ],
+      [
+        "drey"
+      ]
+    ]
+  },
+  {
+    "id": "words2-animal-baby",
+    "text": "Name a word for a baby animal",
+    "tiers": [
+      [
+        "puppy",
+        "kitten",
+        "calf"
+      ],
+      [
+        "chick",
+        "foal"
+      ],
+      [
+        "lamb",
+        "cub"
+      ],
+      [
+        "duckling",
+        "piglet"
+      ],
+      [
+        "fawn",
+        "joey"
+      ],
+      [
+        "cygnet"
+      ]
+    ]
+  },
+  {
+    "id": "words2-animal-movement",
+    "text": "Name a word for slow animal movement",
+    "tiers": [
+      [
+        "crawl",
+        "creep",
+        "slither"
+      ],
+      [
+        "amble",
+        "trudge"
+      ],
+      [
+        "waddle",
+        "shuffle"
+      ],
+      [
+        "plod",
+        "meander"
+      ],
+      [
+        "inch",
+        "dawdle"
+      ],
+      [
+        "lumber"
+      ]
+    ]
+  },
+  {
+    "id": "words2-food-french",
+    "text": "Name a cooking word borrowed from French",
+    "tiers": [
+      [
+        "chef",
+        "menu",
+        "croissant"
+      ],
+      [
+        "souffle|soufflé",
+        "omelette|omelet"
+      ],
+      [
+        "cafe|café",
+        "restaurant"
+      ],
+      [
+        "puree|purée",
+        "saute|sauté"
+      ],
+      [
+        "bouquet garni",
+        "roux"
+      ],
+      [
+        "mirepoix"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-food-italian",
+    "text": "Name a pasta shape",
+    "tiers": [
+      [
+        "spaghetti",
+        "penne",
+        "macaroni"
+      ],
+      [
+        "fusilli",
+        "rigatoni"
+      ],
+      [
+        "farfalle",
+        "linguine"
+      ],
+      [
+        "tagliatelle",
+        "orzo"
+      ],
+      [
+        "orecchiette",
+        "conchiglie"
+      ],
+      [
+        "strozzapreti"
+      ]
+    ]
+  },
+  {
+    "id": "words2-food-spanish",
+    "text": "Name a food word borrowed from Spanish",
+    "tiers": [
+      [
+        "taco",
+        "salsa",
+        "burrito"
+      ],
+      [
+        "paella",
+        "tortilla"
+      ],
+      [
+        "quesadilla",
+        "nacho"
+      ],
+      [
+        "churro",
+        "enchilada"
+      ],
+      [
+        "guacamole",
+        "tamale"
+      ],
+      [
+        "gazpacho"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-food-japanese",
+    "text": "Name a food word English borrowed through Japanese",
+    "tiers": [
+      [
+        "sushi",
+        "ramen",
+        "tempura"
+      ],
+      [
+        "tofu",
+        "miso"
+      ],
+      [
+        "udon",
+        "sashimi"
+      ],
+      [
+        "teriyaki",
+        "wasabi"
+      ],
+      [
+        "mochi",
+        "edamame"
+      ],
+      [
+        "okonomiyaki"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-food-indian",
+    "text": "Name a food associated with the Indian subcontinent",
+    "tiers": [
+      [
+        "curry",
+        "chai",
+        "chutney"
+      ],
+      [
+        "biryani",
+        "dal"
+      ],
+      [
+        "naan",
+        "raita"
+      ],
+      [
+        "poppadom|papadum",
+        "lassi"
+      ],
+      [
+        "tikka",
+        "kedgeree"
+      ],
+      [
+        "achar"
+      ]
+    ]
+  },
+  {
+    "id": "words2-word-punctuation",
+    "text": "Name an English punctuation mark",
+    "tiers": [
+      [
+        "period|full stop",
+        "comma",
+        "question mark"
+      ],
+      [
+        "exclamation mark",
+        "colon"
+      ],
+      [
+        "semicolon",
+        "apostrophe"
+      ],
+      [
+        "quotation mark",
+        "hyphen"
+      ],
+      [
+        "dash",
+        "parenthesis"
+      ],
+      [
+        "ellipsis"
+      ]
+    ]
+  },
+  {
+    "id": "words2-word-grammar",
+    "text": "Name an English part of speech",
+    "tiers": [
+      [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      [
+        "adverb",
+        "pronoun"
+      ],
+      [
+        "preposition",
+        "conjunction"
+      ],
+      [
+        "interjection",
+        "determiner"
+      ],
+      [
+        "article",
+        "auxiliary verb"
+      ],
+      [
+        "particle"
+      ]
+    ]
+  },
+  {
+    "id": "words2-word-sentence",
+    "text": "Name a feature of a sentence",
+    "tiers": [
+      [
+        "subject",
+        "verb",
+        "object"
+      ],
+      [
+        "punctuation",
+        "clause"
+      ],
+      [
+        "predicate",
+        "phrase"
+      ],
+      [
+        "capital letter",
+        "full stop|period"
+      ],
+      [
+        "question mark",
+        "adverbial"
+      ],
+      [
+        "subordinate clause"
+      ]
+    ]
+  },
+  {
+    "id": "words2-word-rhyme",
+    "text": "Name a word that rhymes with cat",
+    "tiers": [
+      [
+        "hat",
+        "bat",
+        "mat"
+      ],
+      [
+        "rat",
+        "sat"
+      ],
+      [
+        "pat",
+        "flat"
+      ],
+      [
+        "chat",
+        "that"
+      ],
+      [
+        "gnat",
+        "spat"
+      ],
+      [
+        "brat"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-word-prefix",
+    "text": "Name a number prefix used in English",
+    "tiers": [
+      [
+        "uni",
+        "bi",
+        "tri"
+      ],
+      [
+        "quad",
+        "penta"
+      ],
+      [
+        "hexa",
+        "hepta"
+      ],
+      [
+        "octa",
+        "nona"
+      ],
+      [
+        "deca",
+        "mono"
+      ],
+      [
+        "deci"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-name-languages",
+    "text": "Name a language spoken in more than one country",
+    "tiers": [
+      [
+        "english",
+        "spanish",
+        "french"
+      ],
+      [
+        "arabic",
+        "portuguese"
+      ],
+      [
+        "german",
+        "swahili"
+      ],
+      [
+        "mandarin",
+        "russian"
+      ],
+      [
+        "hindi",
+        "bengali"
+      ],
+      [
+        "dutch"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-name-parcel-words",
+    "text": "Name a word often printed on a parcel",
+    "tiers": [
+      [
+        "fragile",
+        "address",
+        "sender"
+      ],
+      [
+        "recipient",
+        "return"
+      ],
+      [
+        "priority",
+        "express"
+      ],
+      [
+        "prepaid",
+        "delivery"
+      ],
+      [
+        "urgent",
+        "insured"
+      ],
+      [
+        "postage"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-name-animal-names",
+    "text": "Name a first name shared with an animal",
+    "tiers": [
+      [
+        "robin",
+        "jay",
+        "raven"
+      ],
+      [
+        "wren",
+        "dove"
+      ],
+      [
+        "fox",
+        "wolf"
+      ],
+      [
+        "colt",
+        "bear"
+      ],
+      [
+        "fawn",
+        "drake"
+      ],
+      [
+        "lark"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-name-colours",
+    "text": "Name a colour also used as a first name",
+    "tiers": [
+      [
+        "violet",
+        "rose",
+        "amber"
+      ],
+      [
+        "scarlet|scarlett",
+        "ruby"
+      ],
+      [
+        "olive",
+        "indigo"
+      ],
+      [
+        "jade",
+        "coral"
+      ],
+      [
+        "pearl",
+        "ivory"
+      ],
+      [
+        "sienna"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-name-myth",
+    "text": "Name a figure from Greek mythology",
+    "tiers": [
+      [
+        "zeus",
+        "hercules|heracles",
+        "athena"
+      ],
+      [
+        "poseidon",
+        "aphrodite"
+      ],
+      [
+        "artemis",
+        "apollo"
+      ],
+      [
+        "hera",
+        "ares"
+      ],
+      [
+        "persephone",
+        "demeter"
+      ],
+      [
+        "hecate"
+      ]
+    ]
+  },
+  {
+    "id": "words2-phrase-food-idioms",
+    "text": "Name an English idiom containing a food",
+    "tiers": [
+      [
+        "piece of cake",
+        "spill the beans",
+        "cool as a cucumber"
+      ],
+      [
+        "bread and butter",
+        "bring home the bacon"
+      ],
+      [
+        "in a pickle",
+        "big cheese"
+      ],
+      [
+        "sour grapes",
+        "couch potato"
+      ],
+      [
+        "egg on your face",
+        "apple of my eye"
+      ],
+      [
+        "take it with a grain of salt"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-phrase-body",
+    "text": "Name a body part mentioned in an English idiom",
+    "tiers": [
+      [
+        "hand",
+        "head",
+        "foot"
+      ],
+      [
+        "heart",
+        "eye"
+      ],
+      [
+        "back",
+        "nose"
+      ],
+      [
+        "ear",
+        "shoulder"
+      ],
+      [
+        "neck",
+        "tongue"
+      ],
+      [
+        "elbow"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-phrase-weather",
+    "text": "Name a weather word in an English idiom",
+    "tiers": [
+      [
+        "rain",
+        "storm",
+        "sun"
+      ],
+      [
+        "cloud",
+        "wind"
+      ],
+      [
+        "snow",
+        "thunder"
+      ],
+      [
+        "lightning",
+        "fog"
+      ],
+      [
+        "ice",
+        "frost"
+      ],
+      [
+        "hail"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-phrase-numbers",
+    "text": "Name a number used in an English idiom",
+    "tiers": [
+      [
+        "one",
+        "two",
+        "three"
+      ],
+      [
+        "seven",
+        "ten"
+      ],
+      [
+        "four",
+        "nine"
+      ],
+      [
+        "five",
+        "six"
+      ],
+      [
+        "eight",
+        "twelve"
+      ],
+      [
+        "forty"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-phrase-animals",
+    "text": "Name an animal in an English idiom",
+    "tiers": [
+      [
+        "cat",
+        "dog",
+        "horse"
+      ],
+      [
+        "bird",
+        "fish"
+      ],
+      [
+        "pig",
+        "cow"
+      ],
+      [
+        "bee",
+        "fox"
+      ],
+      [
+        "elephant",
+        "goose"
+      ],
+      [
+        "weasel"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-rhyme-day",
+    "text": "Name a word that rhymes with day",
+    "tiers": [
+      [
+        "say",
+        "play",
+        "way"
+      ],
+      [
+        "may",
+        "stay"
+      ],
+      [
+        "grey|gray",
+        "clay"
+      ],
+      [
+        "away",
+        "display"
+      ],
+      [
+        "bouquet",
+        "decay"
+      ],
+      [
+        "dismay"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-rhyme-light",
+    "text": "Name a word that rhymes with light",
+    "tiers": [
+      [
+        "night",
+        "right",
+        "sight"
+      ],
+      [
+        "bright",
+        "fight"
+      ],
+      [
+        "flight",
+        "might"
+      ],
+      [
+        "tight",
+        "white"
+      ],
+      [
+        "delight",
+        "invite"
+      ],
+      [
+        "outright"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-colour-one-syllable",
+    "text": "Name a colour with one syllable",
+    "tiers": [
+      [
+        "red",
+        "blue",
+        "green"
+      ],
+      [
+        "white",
+        "black"
+      ],
+      [
+        "pink",
+        "brown"
+      ],
+      [
+        "gray|grey",
+        "gold"
+      ],
+      [
+        "peach",
+        "mauve"
+      ],
+      [
+        "beige"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-fruit-colours",
+    "text": "Name a word that is both a fruit and a colour",
+    "tiers": [
+      [
+        "orange",
+        "lemon",
+        "lime"
+      ],
+      [
+        "peach",
+        "cherry"
+      ],
+      [
+        "plum",
+        "olive"
+      ],
+      [
+        "apricot",
+        "raspberry"
+      ],
+      [
+        "tangerine",
+        "blueberry"
+      ],
+      [
+        "aubergine"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-rhyme-star",
+    "text": "Name a word that rhymes with star",
+    "tiers": [
+      [
+        "car",
+        "far",
+        "bar"
+      ],
+      [
+        "jar",
+        "guitar"
+      ],
+      [
+        "scar",
+        "tzar|tsar"
+      ],
+      [
+        "spar",
+        "are"
+      ],
+      [
+        "avatar",
+        "reservoir"
+      ],
+      [
+        "caviar"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-compound-sun",
+    "text": "Name a word beginning with sun",
+    "tiers": [
+      [
+        "sunlight",
+        "sunshine",
+        "sunflower"
+      ],
+      [
+        "sunset",
+        "sunrise"
+      ],
+      [
+        "sunburn",
+        "sunscreen"
+      ],
+      [
+        "sunglasses",
+        "sunroof"
+      ],
+      [
+        "sundial",
+        "sunbeam"
+      ],
+      [
+        "sunspot"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-compound-rain",
+    "text": "Name a word beginning with rain",
+    "tiers": [
+      [
+        "rainbow",
+        "raincoat",
+        "rainfall"
+      ],
+      [
+        "rainstorm",
+        "raindrop"
+      ],
+      [
+        "rainwater",
+        "rainforest"
+      ],
+      [
+        "raincloud",
+        "raincheck"
+      ],
+      [
+        "rainmaker",
+        "rainwear"
+      ],
+      [
+        "rainproof"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-compound-book",
+    "text": "Name a word beginning with book",
+    "tiers": [
+      [
+        "bookcase",
+        "bookstore",
+        "bookmark"
+      ],
+      [
+        "bookshop",
+        "bookworm"
+      ],
+      [
+        "bookshelf",
+        "booklet"
+      ],
+      [
+        "bookend",
+        "bookkeeper"
+      ],
+      [
+        "bookbinding",
+        "bookmobile"
+      ],
+      [
+        "bookplate"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-compound-hand",
+    "text": "Name a word beginning with hand",
+    "tiers": [
+      [
+        "handbag",
+        "handshake",
+        "handwriting"
+      ],
+      [
+        "handmade",
+        "handbook"
+      ],
+      [
+        "handrail",
+        "handstand"
+      ],
+      [
+        "handball",
+        "handcuff"
+      ],
+      [
+        "handful",
+        "handprint"
+      ],
+      [
+        "handkerchief"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-compound-foot",
+    "text": "Name a word beginning with foot",
+    "tiers": [
+      [
+        "football",
+        "footprint",
+        "footpath"
+      ],
+      [
+        "footstep",
+        "footwear"
+      ],
+      [
+        "footbridge",
+        "footnote"
+      ],
+      [
+        "footrest",
+        "foothill"
+      ],
+      [
+        "footstool",
+        "footwork"
+      ],
+      [
+        "footplate"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-ending-less",
+    "text": "Name a word ending in less",
+    "tiers": [
+      [
+        "hopeless",
+        "careless",
+        "fearless"
+      ],
+      [
+        "endless",
+        "useless"
+      ],
+      [
+        "restless",
+        "breathless"
+      ],
+      [
+        "wireless",
+        "helpless"
+      ],
+      [
+        "homeless",
+        "harmless"
+      ],
+      [
+        "colourless|colorless"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-ending-ful",
+    "text": "Name a word ending in ful",
+    "tiers": [
+      [
+        "helpful",
+        "beautiful",
+        "careful"
+      ],
+      [
+        "joyful",
+        "hopeful"
+      ],
+      [
+        "useful",
+        "grateful"
+      ],
+      [
+        "playful",
+        "colourful|colorful"
+      ],
+      [
+        "thoughtful",
+        "peaceful"
+      ],
+      [
+        "resourceful"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-ending-ship",
+    "text": "Name a word ending in ship",
+    "tiers": [
+      [
+        "friendship",
+        "leadership",
+        "membership"
+      ],
+      [
+        "partnership",
+        "ownership"
+      ],
+      [
+        "citizenship",
+        "scholarship"
+      ],
+      [
+        "apprenticeship",
+        "workmanship"
+      ],
+      [
+        "championship",
+        "sponsorship"
+      ],
+      [
+        "craftsmanship"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-ending-ology",
+    "text": "Name a word ending in ology",
+    "tiers": [
+      [
+        "biology",
+        "psychology",
+        "geology"
+      ],
+      [
+        "zoology",
+        "ecology"
+      ],
+      [
+        "meteorology",
+        "archaeology"
+      ],
+      [
+        "entomology",
+        "anthropology"
+      ],
+      [
+        "cardiology",
+        "neurology"
+      ],
+      [
+        "mycology"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-ending-ment",
+    "text": "Name a word ending in ment",
+    "tiers": [
+      [
+        "movement",
+        "agreement",
+        "government"
+      ],
+      [
+        "payment",
+        "development"
+      ],
+      [
+        "statement",
+        "improvement"
+      ],
+      [
+        "enjoyment",
+        "apartment"
+      ],
+      [
+        "management",
+        "achievement"
+      ],
+      [
+        "bewilderment"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "words2-synonyms-happy",
+    "text": "Name a word meaning happy",
+    "tiers": [
+      [
+        "glad",
+        "joyful",
+        "cheerful"
+      ],
+      [
+        "pleased",
+        "delighted"
+      ],
+      [
+        "content",
+        "merry"
+      ],
+      [
+        "elated",
+        "upbeat"
+      ],
+      [
+        "gleeful",
+        "jovial"
+      ],
+      [
+        "exultant"
+      ]
+    ]
+  },
+  {
+    "id": "words2-synonyms-small",
+    "text": "Name a word meaning small",
+    "tiers": [
+      [
+        "tiny",
+        "little",
+        "miniature"
+      ],
+      [
+        "petite",
+        "compact"
+      ],
+      [
+        "minute",
+        "wee"
+      ],
+      [
+        "diminutive",
+        "short"
+      ],
+      [
+        "minuscule",
+        "slight"
+      ],
+      [
+        "microscopic"
+      ]
+    ]
+  },
+  {
+    "id": "words2-synonyms-walk",
+    "text": "Name a word for walking",
+    "tiers": [
+      [
+        "stroll",
+        "march",
+        "wander"
+      ],
+      [
+        "stride",
+        "saunter"
+      ],
+      [
+        "amble",
+        "shuffle"
+      ],
+      [
+        "trudge",
+        "ramble"
+      ],
+      [
+        "hike",
+        "pace"
+      ],
+      [
+        "perambulate"
+      ]
+    ]
+  },
+  {
+    "id": "words2-voice-uses",
+    "text": "Name a way to use your voice",
+    "tiers": [
+      [
+        "talk",
+        "sing",
+        "shout"
+      ],
+      [
+        "whisper",
+        "laugh"
+      ],
+      [
+        "hum",
+        "cry"
+      ],
+      [
+        "chant",
+        "whistle"
+      ],
+      [
+        "sigh",
+        "recite"
+      ],
+      [
+        "yodel"
+      ]
+    ]
+  },
+  {
+    "id": "words2-synonyms-speak",
+    "text": "Name a word meaning to speak",
+    "tiers": [
+      [
+        "talk",
+        "say",
+        "chat"
+      ],
+      [
+        "tell",
+        "discuss"
+      ],
+      [
+        "converse",
+        "announce"
+      ],
+      [
+        "utter",
+        "declare"
+      ],
+      [
+        "remark",
+        "communicate"
+      ],
+      [
+        "articulate"
+      ]
+    ]
+  },
+  {
+    "id": "words2-opposites-hot",
+    "text": "Name a word meaning the opposite of hot",
+    "tiers": [
+      [
+        "cold",
+        "cool",
+        "chilly"
+      ],
+      [
+        "icy",
+        "freezing"
+      ],
+      [
+        "frigid",
+        "frosty"
+      ],
+      [
+        "chilled",
+        "wintry"
+      ],
+      [
+        "arctic",
+        "glacial"
+      ],
+      [
+        "gelid"
+      ]
+    ]
+  },
+  {
+    "id": "words2-opposites-fast",
+    "text": "Name a word meaning the opposite of fast",
+    "tiers": [
+      [
+        "slow",
+        "sluggish",
+        "leisurely"
+      ],
+      [
+        "unhurried",
+        "gradual"
+      ],
+      [
+        "plodding",
+        "languid"
+      ],
+      [
+        "slow moving",
+        "measured"
+      ],
+      [
+        "crawling",
+        "sedate"
+      ],
+      [
+        "poky"
+      ]
+    ]
+  },
+  {
+    "id": "words2-opposites-loud",
+    "text": "Name a word meaning the opposite of loud",
+    "tiers": [
+      [
+        "quiet",
+        "soft",
+        "silent"
+      ],
+      [
+        "hushed",
+        "muted"
+      ],
+      [
+        "faint",
+        "low"
+      ],
+      [
+        "gentle",
+        "subdued"
+      ],
+      [
+        "noiseless",
+        "inaudible"
+      ],
+      [
+        "whispered"
+      ]
+    ]
+  },
+  {
+    "id": "words2-word-greetings",
+    "text": "Name a greeting in English",
+    "tiers": [
+      [
+        "hello",
+        "hi",
+        "hey"
+      ],
+      [
+        "good morning",
+        "good evening"
+      ],
+      [
+        "good afternoon",
+        "howdy"
+      ],
+      [
+        "greetings",
+        "welcome"
+      ],
+      [
+        "hiya",
+        "good day"
+      ],
+      [
+        "salutations"
+      ]
+    ]
+  },
+  {
+    "id": "words2-word-farewells",
+    "text": "Name a way to say goodbye",
+    "tiers": [
+      [
+        "goodbye",
+        "bye",
+        "see you"
+      ],
+      [
+        "farewell",
+        "take care"
+      ],
+      [
+        "so long",
+        "see you later"
+      ],
+      [
+        "good night",
+        "cheerio"
+      ],
+      [
+        "until next time",
+        "see you soon"
+      ],
+      [
+        "adieu"
+      ]
+    ]
+  },
+  {
+    "id": "words2-smell-words",
+    "text": "Name a word describing a pleasant smell",
+    "tiers": [
+      [
+        "fragrant",
+        "aromatic",
+        "sweet"
+      ],
+      [
+        "floral",
+        "fresh"
+      ],
+      [
+        "fruity",
+        "spicy"
+      ],
+      [
+        "woody",
+        "citrusy"
+      ],
+      [
+        "minty",
+        "perfumed"
+      ],
+      [
+        "balsamic"
+      ]
+    ]
+  },
+  {
+    "id": "words2-texture-words",
+    "text": "Name a word describing a rough texture",
+    "tiers": [
+      [
+        "bumpy",
+        "coarse",
+        "scratchy"
+      ],
+      [
+        "gritty",
+        "uneven"
+      ],
+      [
+        "ridged",
+        "prickly"
+      ],
+      [
+        "pebbly",
+        "jagged"
+      ],
+      [
+        "craggy",
+        "abrasive"
+      ],
+      [
+        "knobbly"
+      ]
+    ]
+  },
+  {
+    "id": "words2-word-fear",
+    "text": "Name a word for being afraid",
+    "tiers": [
+      [
+        "scared",
+        "frightened",
+        "afraid"
+      ],
+      [
+        "terrified",
+        "nervous"
+      ],
+      [
+        "anxious",
+        "alarmed"
+      ],
+      [
+        "fearful",
+        "panicked"
+      ],
+      [
+        "uneasy",
+        "apprehensive"
+      ],
+      [
+        "trepidatious"
+      ]
+    ]
+  }
+]

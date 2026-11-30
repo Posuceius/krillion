@@ -1,0 +1,1594 @@
+[
+  {
+    "id": "movies2-cinema-entry",
+    "text": "Name something sold at a cinema",
+    "tiers": [
+      [
+        "ticket",
+        "popcorn",
+        "candy|sweets"
+      ],
+      [
+        "drink",
+        "nachos"
+      ],
+      [
+        "ice cream",
+        "hot dog"
+      ],
+      [
+        "pretzel",
+        "slushie"
+      ],
+      [
+        "gift card",
+        "merchandise"
+      ],
+      [
+        "pick and mix"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-cinema-seating",
+    "text": "Name a place to sit in a cinema",
+    "tiers": [
+      [
+        "front row",
+        "back row",
+        "middle row"
+      ],
+      [
+        "aisle seat",
+        "balcony"
+      ],
+      [
+        "recliner",
+        "love seat"
+      ],
+      [
+        "box seat",
+        "wheelchair space"
+      ],
+      [
+        "premium seat",
+        "beanbag"
+      ],
+      [
+        "loggia"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-cinema-interruptions",
+    "text": "Name something that might interrupt a film screening",
+    "tiers": [
+      [
+        "phone ringing",
+        "power cut",
+        "fire alarm"
+      ],
+      [
+        "talking",
+        "projector failure"
+      ],
+      [
+        "evacuation",
+        "medical emergency"
+      ],
+      [
+        "late arrival",
+        "spilled drink"
+      ],
+      [
+        "sound failure",
+        "screen damage"
+      ],
+      [
+        "broken lamp"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-cinema-screening",
+    "text": "Name a kind of cinema screening",
+    "lexicalOnly": true,
+    "tiers": [
+      [
+        "premiere",
+        "matinee",
+        "midnight showing"
+      ],
+      [
+        "double feature",
+        "preview"
+      ],
+      [
+        "festival screening|film festival screening|film festival",
+        "film marathon|marathon|movie marathon"
+      ],
+      [
+        "singalong",
+        "sensory friendly screening"
+      ],
+      [
+        "retrospective",
+        "drive in screening"
+      ],
+      [
+        "secret screening"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-cinema-popcorn",
+    "text": "Name a flavour of popcorn",
+    "tiers": [
+      [
+        "salt",
+        "butter",
+        "caramel"
+      ],
+      [
+        "cheese",
+        "sweet and salty"
+      ],
+      [
+        "chocolate",
+        "cinnamon"
+      ],
+      [
+        "chilli",
+        "lime"
+      ],
+      [
+        "sour cream",
+        "maple"
+      ],
+      [
+        "truffle"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-film-editor-skills",
+    "text": "Name a skill useful to a film editor",
+    "tiers": [
+      [
+        "storytelling",
+        "timing",
+        "editing"
+      ],
+      [
+        "organization",
+        "teamwork"
+      ],
+      [
+        "continuity",
+        "pacing"
+      ],
+      [
+        "attention to detail",
+        "computer skills"
+      ],
+      [
+        "sound mixing",
+        "colour grading|color grading"
+      ],
+      [
+        "multicam editing"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-film-camera",
+    "text": "Name a piece of camera equipment",
+    "tiers": [
+      [
+        "camera",
+        "tripod",
+        "lens"
+      ],
+      [
+        "microphone",
+        "film"
+      ],
+      [
+        "viewfinder",
+        "battery"
+      ],
+      [
+        "camera rig",
+        "clapperboard"
+      ],
+      [
+        "matte box",
+        "focus wheel"
+      ],
+      [
+        "follow focus"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-film-obstructions",
+    "text": "Name something that could block a camera view",
+    "tiers": [
+      [
+        "person",
+        "wall",
+        "tree"
+      ],
+      [
+        "vehicle",
+        "door"
+      ],
+      [
+        "curtain",
+        "smoke"
+      ],
+      [
+        "dust",
+        "light stand"
+      ],
+      [
+        "microphone",
+        "window glare"
+      ],
+      [
+        "camera hood"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-film-costume",
+    "text": "Name something used to make a costume",
+    "tiers": [
+      [
+        "fabric",
+        "needle",
+        "thread"
+      ],
+      [
+        "scissors",
+        "buttons"
+      ],
+      [
+        "zipper|zip",
+        "pattern"
+      ],
+      [
+        "measuring tape|tape measure",
+        "pins"
+      ],
+      [
+        "seam ripper",
+        "tailors chalk|tailor's chalk"
+      ],
+      [
+        "bodkin"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-film-light",
+    "text": "Name a light source used on a film set",
+    "tiers": [
+      [
+        "spotlight",
+        "lamp",
+        "sunlight"
+      ],
+      [
+        "ring light",
+        "led panel"
+      ],
+      [
+        "flashlight|torch",
+        "softbox"
+      ],
+      [
+        "floodlight",
+        "practical light"
+      ],
+      [
+        "lantern",
+        "light bulb"
+      ],
+      [
+        "fresnel light"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-characters-hero",
+    "text": "Name a character type in an adventure film",
+    "tiers": [
+      [
+        "hero",
+        "villain",
+        "sidekick"
+      ],
+      [
+        "explorer",
+        "detective"
+      ],
+      [
+        "mentor",
+        "guide"
+      ],
+      [
+        "captain",
+        "thief"
+      ],
+      [
+        "inventor",
+        "scout"
+      ],
+      [
+        "reluctant hero"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-characters-masks",
+    "text": "Name a reason a film character wears a mask",
+    "tiers": [
+      [
+        "disguise",
+        "protection",
+        "costume"
+      ],
+      [
+        "illness",
+        "pollution"
+      ],
+      [
+        "robbery",
+        "space travel"
+      ],
+      [
+        "diving",
+        "halloween"
+      ],
+      [
+        "battle",
+        "ceremony"
+      ],
+      [
+        "theatre performance"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-characters-prop",
+    "text": "Name a handheld film prop",
+    "tiers": [
+      [
+        "sword",
+        "book",
+        "phone"
+      ],
+      [
+        "wand",
+        "letter"
+      ],
+      [
+        "umbrella",
+        "flashlight|torch"
+      ],
+      [
+        "key",
+        "briefcase"
+      ],
+      [
+        "compass",
+        "lantern"
+      ],
+      [
+        "pocket watch"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-characters-vehicle",
+    "text": "Name a vehicle in an action film",
+    "tiers": [
+      [
+        "car",
+        "motorcycle|motorbike",
+        "helicopter"
+      ],
+      [
+        "truck|lorry",
+        "boat"
+      ],
+      [
+        "train",
+        "bus"
+      ],
+      [
+        "airplane|plane",
+        "tank"
+      ],
+      [
+        "snowmobile",
+        "submarine"
+      ],
+      [
+        "hovercraft"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-characters-disguise",
+    "text": "Name something used in a film disguise",
+    "tiers": [
+      [
+        "wig",
+        "glasses",
+        "mask"
+      ],
+      [
+        "hat",
+        "fake beard"
+      ],
+      [
+        "makeup",
+        "costume"
+      ],
+      [
+        "scarf",
+        "moustache|mustache"
+      ],
+      [
+        "cloak",
+        "eyepatch"
+      ],
+      [
+        "prosthetic nose"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-world-fantasy",
+    "text": "Name a place in a fantasy story",
+    "tiers": [
+      [
+        "castle",
+        "forest",
+        "cave"
+      ],
+      [
+        "village",
+        "mountain"
+      ],
+      [
+        "palace",
+        "tower"
+      ],
+      [
+        "dungeon",
+        "enchanted garden"
+      ],
+      [
+        "floating island",
+        "labyrinth"
+      ],
+      [
+        "wizard's library|wizards library"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-world-scary",
+    "text": "Name a setting for a scary film",
+    "tiers": [
+      [
+        "haunted house",
+        "forest",
+        "graveyard"
+      ],
+      [
+        "basement",
+        "hospital"
+      ],
+      [
+        "abandoned school",
+        "cabin"
+      ],
+      [
+        "attic",
+        "cornfield"
+      ],
+      [
+        "asylum",
+        "isolated hotel"
+      ],
+      [
+        "catacomb"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-world-animals",
+    "text": "Name an animal in a family film",
+    "tiers": [
+      [
+        "dog",
+        "cat",
+        "horse"
+      ],
+      [
+        "bear",
+        "rabbit"
+      ],
+      [
+        "bird",
+        "monkey"
+      ],
+      [
+        "elephant",
+        "dolphin"
+      ],
+      [
+        "penguin",
+        "fox"
+      ],
+      [
+        "capybara"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-world-scifi",
+    "text": "Name something on a fictional spaceship",
+    "tiers": [
+      [
+        "robot",
+        "control panel",
+        "spacesuit"
+      ],
+      [
+        "airlock",
+        "cockpit"
+      ],
+      [
+        "navigation screen",
+        "engine"
+      ],
+      [
+        "escape pod",
+        "medical bay"
+      ],
+      [
+        "observation window",
+        "cryogenic chamber"
+      ],
+      [
+        "gravity generator"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-world-western",
+    "text": "Name something associated with a western film",
+    "tiers": [
+      [
+        "cowboy",
+        "horse",
+        "saloon"
+      ],
+      [
+        "sheriff",
+        "desert"
+      ],
+      [
+        "hat",
+        "train"
+      ],
+      [
+        "stagecoach",
+        "ranch"
+      ],
+      [
+        "lasso",
+        "spurs"
+      ],
+      [
+        "tumbleweed"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-screen-credits",
+    "text": "Name a role listed in film credits",
+    "tiers": [
+      [
+        "director",
+        "actor",
+        "producer"
+      ],
+      [
+        "editor",
+        "composer"
+      ],
+      [
+        "writer",
+        "cinematographer"
+      ],
+      [
+        "costume designer",
+        "makeup artist"
+      ],
+      [
+        "production designer",
+        "sound mixer"
+      ],
+      [
+        "best boy"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-screen-player-controls",
+    "text": "Name a control on a film streaming player",
+    "tiers": [
+      [
+        "play",
+        "pause",
+        "stop"
+      ],
+      [
+        "rewind",
+        "fast forward"
+      ],
+      [
+        "volume",
+        "subtitles"
+      ],
+      [
+        "fullscreen",
+        "playback speed"
+      ],
+      [
+        "audio track",
+        "skip intro"
+      ],
+      [
+        "audio description"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-screen-festivals",
+    "text": "Name a film festival",
+    "tiers": [
+      [
+        "cannes",
+        "berlin",
+        "venice"
+      ],
+      [
+        "sundance",
+        "toronto"
+      ],
+      [
+        "tribeca",
+        "london"
+      ],
+      [
+        "sydney",
+        "busan"
+      ],
+      [
+        "edinburgh",
+        "locarno"
+      ],
+      [
+        "telluride"
+      ]
+    ],
+    "lexicalOnly": true
+  },
+  {
+    "id": "movies2-screen-sounds",
+    "text": "Name a sound heard in an action film",
+    "tiers": [
+      [
+        "explosion",
+        "gunshot",
+        "scream"
+      ],
+      [
+        "car crash",
+        "siren"
+      ],
+      [
+        "footsteps",
+        "breaking glass"
+      ],
+      [
+        "helicopter",
+        "engine"
+      ],
+      [
+        "alarm",
+        "thunder"
+      ],
+      [
+        "ricochet"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-screen-opening",
+    "text": "Name something shown before a film begins",
+    "tiers": [
+      [
+        "trailers",
+        "advertisements|ads",
+        "studio logo"
+      ],
+      [
+        "rating",
+        "cinema rules"
+      ],
+      [
+        "film title",
+        "opening credits"
+      ],
+      [
+        "production logo",
+        "distributor logo"
+      ],
+      [
+        "content warning",
+        "short film"
+      ],
+      [
+        "copyright notice"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-soundtrack-jobs",
+    "text": "Name a job connected to a film soundtrack",
+    "tiers": [
+      [
+        "composer",
+        "singer",
+        "musician"
+      ],
+      [
+        "conductor",
+        "lyricist"
+      ],
+      [
+        "sound mixer",
+        "music editor"
+      ],
+      [
+        "arranger",
+        "orchestrator"
+      ],
+      [
+        "session player",
+        "music supervisor"
+      ],
+      [
+        "score engineer"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-effects",
+    "text": "Name an effect used to create a film creature",
+    "tiers": [
+      [
+        "makeup",
+        "costume",
+        "puppet"
+      ],
+      [
+        "animation",
+        "prosthetics"
+      ],
+      [
+        "computer graphics|cgi",
+        "mask"
+      ],
+      [
+        "animatronics",
+        "motion capture"
+      ],
+      [
+        "miniature",
+        "stop motion"
+      ],
+      [
+        "forced perspective"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-shots",
+    "text": "Name a kind of camera shot",
+    "tiers": [
+      [
+        "close up",
+        "wide shot",
+        "medium shot"
+      ],
+      [
+        "overhead shot",
+        "tracking shot"
+      ],
+      [
+        "point of view shot",
+        "aerial shot"
+      ],
+      [
+        "long shot",
+        "two shot"
+      ],
+      [
+        "low angle shot",
+        "high angle shot"
+      ],
+      [
+        "dolly zoom"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-story",
+    "text": "Name a part of a story",
+    "tiers": [
+      [
+        "beginning",
+        "middle",
+        "ending"
+      ],
+      [
+        "plot",
+        "characters"
+      ],
+      [
+        "setting",
+        "conflict"
+      ],
+      [
+        "climax",
+        "resolution"
+      ],
+      [
+        "prologue",
+        "epilogue"
+      ],
+      [
+        "denouement"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-crew-place",
+    "text": "Name somewhere a film crew might shoot",
+    "tiers": [
+      [
+        "a studio",
+        "a city",
+        "a beach"
+      ],
+      [
+        "forest",
+        "house"
+      ],
+      [
+        "desert",
+        "mountain"
+      ],
+      [
+        "school",
+        "castle"
+      ],
+      [
+        "farm",
+        "warehouse"
+      ],
+      [
+        "cave"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-adjectives",
+    "text": "Name a word describing a funny film",
+    "tiers": [
+      [
+        "funny",
+        "hilarious",
+        "silly"
+      ],
+      [
+        "amusing",
+        "comical"
+      ],
+      [
+        "witty",
+        "playful"
+      ],
+      [
+        "ridiculous",
+        "absurd"
+      ],
+      [
+        "satirical",
+        "whimsical"
+      ],
+      [
+        "uproarious"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-scene",
+    "text": "Name something in a chase scene",
+    "tiers": [
+      [
+        "running",
+        "driving",
+        "jumping"
+      ],
+      [
+        "hiding",
+        "crashing"
+      ],
+      [
+        "turning",
+        "climbing"
+      ],
+      [
+        "falling",
+        "escaping"
+      ],
+      [
+        "skidding",
+        "ducking"
+      ],
+      [
+        "vaulting"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-animation",
+    "text": "Name a method used to animate a film",
+    "tiers": [
+      [
+        "hand drawn animation",
+        "computer animation",
+        "stop motion"
+      ],
+      [
+        "clay animation",
+        "cutout animation"
+      ],
+      [
+        "motion capture",
+        "puppetry"
+      ],
+      [
+        "rotoscoping",
+        "pixilation"
+      ],
+      [
+        "silhouette animation",
+        "paint on glass"
+      ],
+      [
+        "pin screen animation"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-dialogue",
+    "text": "Name a way actors deliver dialogue",
+    "tiers": [
+      [
+        "talking",
+        "shouting",
+        "whispering"
+      ],
+      [
+        "singing",
+        "crying"
+      ],
+      [
+        "laughing",
+        "stuttering"
+      ],
+      [
+        "mumbling",
+        "calling"
+      ],
+      [
+        "chanting",
+        "reciting"
+      ],
+      [
+        "improvising"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-award",
+    "text": "Name a film award category",
+    "tiers": [
+      [
+        "best picture",
+        "best actor",
+        "best director"
+      ],
+      [
+        "best actress",
+        "best screenplay"
+      ],
+      [
+        "best sound",
+        "best costume design"
+      ],
+      [
+        "best editing",
+        "best original score"
+      ],
+      [
+        "best visual effects",
+        "best cinematography"
+      ],
+      [
+        "best production design"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-production",
+    "text": "Name a document used when making a film",
+    "tiers": [
+      [
+        "script",
+        "schedule",
+        "storyboard"
+      ],
+      [
+        "shot list",
+        "call sheet"
+      ],
+      [
+        "budget",
+        "release form"
+      ],
+      [
+        "location permit",
+        "contract"
+      ],
+      [
+        "continuity notes",
+        "production report"
+      ],
+      [
+        "dope sheet"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-makeup",
+    "text": "Name something used by a film makeup artist",
+    "tiers": [
+      [
+        "brush",
+        "makeup",
+        "mirror"
+      ],
+      [
+        "sponge",
+        "foundation"
+      ],
+      [
+        "powder",
+        "lipstick"
+      ],
+      [
+        "eyeliner",
+        "face paint"
+      ],
+      [
+        "prosthetic glue",
+        "makeup remover"
+      ],
+      [
+        "stippling sponge"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-sound",
+    "text": "Name equipment used to record film sound",
+    "tiers": [
+      [
+        "microphone",
+        "recorder",
+        "headphones"
+      ],
+      [
+        "boom pole",
+        "audio cable"
+      ],
+      [
+        "windscreen",
+        "mixer"
+      ],
+      [
+        "lavaliere microphone|lapel microphone",
+        "boom microphone"
+      ],
+      [
+        "timecode box",
+        "field recorder"
+      ],
+      [
+        "blimp windshield"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-location",
+    "text": "Name a place where a film might be set",
+    "tiers": [
+      [
+        "school",
+        "city",
+        "house"
+      ],
+      [
+        "beach",
+        "forest"
+      ],
+      [
+        "space",
+        "castle"
+      ],
+      [
+        "hospital",
+        "desert"
+      ],
+      [
+        "farm",
+        "hotel"
+      ],
+      [
+        "submarine"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-art-jobs",
+    "text": "Name an art department job on a film",
+    "tiers": [
+      [
+        "set designer",
+        "production designer",
+        "art director"
+      ],
+      [
+        "prop maker",
+        "decorator"
+      ],
+      [
+        "illustrator",
+        "model maker"
+      ],
+      [
+        "scenic painter",
+        "graphic designer"
+      ],
+      [
+        "storyboard artist",
+        "construction coordinator"
+      ],
+      [
+        "greensperson"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-light-effects",
+    "text": "Name a visual effect involving light",
+    "tiers": [
+      [
+        "glow",
+        "shadow",
+        "flash"
+      ],
+      [
+        "sparkle",
+        "lens flare"
+      ],
+      [
+        "lightning",
+        "reflection"
+      ],
+      [
+        "silhouette",
+        "light beam"
+      ],
+      [
+        "sun flare",
+        "shimmer"
+      ],
+      [
+        "caustics"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-night",
+    "text": "Name something used for a film night at home",
+    "tiers": [
+      [
+        "television|tv",
+        "sofa|couch",
+        "popcorn"
+      ],
+      [
+        "blanket",
+        "remote control"
+      ],
+      [
+        "snacks",
+        "drinks"
+      ],
+      [
+        "projector",
+        "cushion"
+      ],
+      [
+        "streaming device",
+        "headphones"
+      ],
+      [
+        "projection screen"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-filming",
+    "text": "Name a place to mount a camera",
+    "tiers": [
+      [
+        "tripod",
+        "shoulder",
+        "car"
+      ],
+      [
+        "drone",
+        "crane"
+      ],
+      [
+        "helmet",
+        "dolly"
+      ],
+      [
+        "wall",
+        "handheld rig"
+      ],
+      [
+        "gimbal",
+        "steadicam"
+      ],
+      [
+        "spidercam"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-characters-jobs",
+    "text": "Name a job often given to a film character",
+    "tiers": [
+      [
+        "police officer",
+        "doctor",
+        "teacher"
+      ],
+      [
+        "detective",
+        "lawyer"
+      ],
+      [
+        "chef",
+        "pilot"
+      ],
+      [
+        "journalist",
+        "scientist"
+      ],
+      [
+        "firefighter",
+        "mechanic"
+      ],
+      [
+        "archaeologist"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-film-edit",
+    "text": "Name something an editor changes in a film",
+    "tiers": [
+      [
+        "scene order",
+        "music",
+        "shot length"
+      ],
+      [
+        "dialogue",
+        "sound effects"
+      ],
+      [
+        "transitions",
+        "pace"
+      ],
+      [
+        "colour|color",
+        "titles"
+      ],
+      [
+        "subtitles",
+        "credits"
+      ],
+      [
+        "aspect ratio"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-subtitles",
+    "text": "Name a reason to use subtitles",
+    "tiers": [
+      [
+        "hearing loss",
+        "foreign language",
+        "noisy room"
+      ],
+      [
+        "quiet viewing",
+        "learning a language"
+      ],
+      [
+        "unclear dialogue",
+        "low volume"
+      ],
+      [
+        "strong accent",
+        "watching silently"
+      ],
+      [
+        "accessibility",
+        "following names"
+      ],
+      [
+        "audio processing difficulty"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-fantasy-objects",
+    "text": "Name a magical object in a fantasy story",
+    "tiers": [
+      [
+        "wand",
+        "magic ring",
+        "spell book"
+      ],
+      [
+        "magic sword",
+        "crystal ball"
+      ],
+      [
+        "flying carpet",
+        "potion"
+      ],
+      [
+        "amulet",
+        "enchanted mirror"
+      ],
+      [
+        "magic lamp",
+        "invisibility cloak"
+      ],
+      [
+        "seeing stone"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-scifi-objects",
+    "text": "Name an invention in science fiction",
+    "tiers": [
+      [
+        "spaceship",
+        "robot",
+        "time machine"
+      ],
+      [
+        "laser",
+        "teleporter"
+      ],
+      [
+        "android",
+        "force field"
+      ],
+      [
+        "flying car",
+        "hologram"
+      ],
+      [
+        "ray gun",
+        "warp drive"
+      ],
+      [
+        "universal translator"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-cinema-tools",
+    "text": "Name something used to show a film",
+    "tiers": [
+      [
+        "projector",
+        "screen",
+        "computer"
+      ],
+      [
+        "television|tv",
+        "film reel"
+      ],
+      [
+        "dvd player",
+        "streaming device"
+      ],
+      [
+        "hdmi cable",
+        "speakers"
+      ],
+      [
+        "projection lamp",
+        "media server"
+      ],
+      [
+        "film platter"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-comedy-props",
+    "text": "Name a prop used in slapstick comedy",
+    "tiers": [
+      [
+        "banana peel",
+        "cream pie",
+        "bucket"
+      ],
+      [
+        "ladder",
+        "balloon"
+      ],
+      [
+        "slippery soap",
+        "water hose"
+      ],
+      [
+        "fake moustache|fake mustache",
+        "oversized shoes"
+      ],
+      [
+        "rubber chicken",
+        "whoopee cushion"
+      ],
+      [
+        "squirting flower"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-music-styles",
+    "text": "Name a style of music used in a film",
+    "tiers": [
+      [
+        "orchestral",
+        "jazz",
+        "rock"
+      ],
+      [
+        "pop",
+        "classical"
+      ],
+      [
+        "electronic",
+        "folk"
+      ],
+      [
+        "hip hop",
+        "blues"
+      ],
+      [
+        "country",
+        "ambient"
+      ],
+      [
+        "ragtime"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-travel",
+    "text": "Name a way a character travels in a film",
+    "tiers": [
+      [
+        "car",
+        "walking",
+        "train"
+      ],
+      [
+        "plane",
+        "boat"
+      ],
+      [
+        "horse",
+        "bicycle"
+      ],
+      [
+        "bus",
+        "motorcycle"
+      ],
+      [
+        "ship",
+        "helicopter"
+      ],
+      [
+        "hot air balloon"
+      ]
+    ]
+  },
+  {
+    "id": "movies2-movie-narration",
+    "text": "Name a way a film tells a story",
+    "tiers": [
+      [
+        "dialogue",
+        "narration",
+        "flashback"
+      ],
+      [
+        "montage",
+        "voiceover"
+      ],
+      [
+        "animation",
+        "letters"
+      ],
+      [
+        "dream sequence",
+        "interviews"
+      ],
+      [
+        "parallel stories",
+        "archival footage"
+      ],
+      [
+        "unreliable narrator"
+      ]
+    ]
+  }
+]

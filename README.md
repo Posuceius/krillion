@@ -1,87 +1,46 @@
-# Krillion - Static Edition for GitLab Pages
+# Noillirk and Krillion launcher
 
-A 100% static, zero-backend single-player version of **Krillion ("The Daily Dive")** built with Vite, React, TypeScript, HTML5 Canvas, and **Zero-Range Hybrid Static JSON Shards**, ready to deploy from a **single GitLab repository** on **GitLab Static Pages** (including reverse-proxied or self-hosted instances without HTTP `Range` support).
+This project builds one GitLab Pages or local-server artifact with two single-player games and a shared launcher. Both games draw seven prompts per daily round and give players 25 seconds per prompt.
 
-## Included Features
+- Noillirk has 210 original survey prompts with nine ranked answers each. Difficulty reflects how hard it is to predict the top answer. The Daily Climb rotates through the bank over 30 days. Classic has seven questions, Quick has five, and Endless starts with three lives.
+- Krillion has 294 original trivia prompts, each with six rarity tiers and one Krillion answer. The Daily Dive rotates through the bank over 42 days. The other modes include Unlimited, the local archive and four themed packs.
 
-- **Full-Year Broad Trivia Catalog (Zero Repeats for 403 Days)**:
-  - **2,822 daily-eligible broad trivia prompts** (**403 consecutive days** with zero repeated prompts in Daily Dive and Unlimited), with no robotic `"word starting with X"` or `"N-letter word"` clutter (`2,830` total prompts including 8 themed-pack rounds).
-  - **2,186,936 answer links** across **739,914 entities** and **1,975,539 searchable forms**, including mega-pools up to **100,000 answers** (`geo-world-city`, `mov-any-movie`), **40,000** (`gen-tv-show`), and **10,000-15,000+** (`geo-river`, `gen-composer`, `geo-mountain`, `geo-island`, `mov-director`, `spt-footballer`).
-- **Zero-Range Hybrid Static Shards (Plain `HTTP 200 GET` Only)**:
-  - No `Range` requests, no `Accept-Ranges` header requirement, and no WASM or Web Worker overhead - works cleanly on any static web server or GitLab Pages proxy.
-  - **2,822 normal prompts** (`< 20,000` answers) are packed into **257 size-balanced JSON chunks** under `public/data/chunks/c-000.json`..`c-256.json`.
-  - **8 mega-prompts** (`>= 20,000` answers) are split under `public/data/mega/<prompt-id>/` into **27 first-letter shards** (`a.json`..`z.json` and `_.json`) plus `summary.json` for instant tier previews and first-letter-typo fallback (`481` total static data files, `94.38 MiB` raw, `<= 1.03 MiB` largest single file, natively gzippable by GitLab Pages).
-- **Human-Friendly Matching (Fewer `NO ECHO` Rejections)**:
-  - **Surnames on person prompts**: `Mozart`, `Beethoven`, `Messi`, `Spielberg`, `Einstein`, `da Vinci`.
-  - **Optional category prefixes/suffixes & abbreviations**: `Everest` / `Mt Everest` for `Mount Everest`, `Yellowstone National Park` for `Yellowstone`, `Victoria` for `Lake Victoria`, `St Lucia` for `Saint Lucia`.
-  - **Roman numerals & subtitles**: `Rocky 2` matches `Rocky II`, `Toy Story III` matches `Toy Story 3`, `Fellowship of the Ring` matches full titles.
-  - **Wikidata / GeoNames / IMDb aliases & bounded fuzzy typos**: `Boneiru` -> `Bonaire`, `acetylsalicylic acid` -> `aspirin`, `Bonaier` -> `Bonaire`, `Everst` -> `Mount Everest`, `Zokyo` -> `Tokyo`.
-- **All Single-Player Modes Free & Unlocked**:
-  - **Daily Dive**, **Archive** (`#/archive`), **Themed Packs** (`#/packs`), **Unlimited** (`#/unlimited`), **Wardrobe & Streaks** (9 pixel-art Dive Buddies in `localStorage`), **My Krillion Logbook** (`#/account`), **Live Depth Plunge Animation**, and **Settings**.
+Both games save progress in browser storage and use local subsets of Princeton WordNet 3.0 for conservative answer matching. The license ships in the game assets. Survey ranks and rarity tiers are editorial estimates. Noillirk uses a local altitude scale, and unlisted answers can be retried while time remains.
 
----
+These editions ship independently written banks. Both games can optionally use a user-supplied grading endpoint for unlisted answers. Both games run from local files served over HTTP, and the launcher stays on the local server. See [the prompt research notes](docs/prompt-research.md) for the public references used in the rebuild.
 
-## Deploying to GitLab Static Pages (Single Repository)
+## Build and preview
 
-This project is preconfigured for a **single GitLab repository**:
-- `.gitlab-ci.yml` uses `image: node:24-alpine` and defines the `pages` job (`npm ci` -> `npm run test` -> `npm run build` -> copies `dist/` to `public/`).
-- Every static shard under `public/data/` is `<= 1.03 MiB` raw (plain JSON transferred with standard HTTP `200 OK`), and Vite copies `public/data/` directly into `dist/data/`.
-- `vite.config.ts` sets `base: './'` and `src/App.tsx` uses hash routing (`#/...`), so relative `./data/` requests work on both **project subpaths** (`https://<username>.gitlab.io/<repo>/`) and **custom domains** without HTTP `Range` support.
+Requires Node.js 24, npm and Python 3:
 
-### Option A: Push via Git CLI (Recommended)
-
-1. **Create an empty project in GitLab**:
-   - Go to GitLab -> **New project** -> **Create blank project**.
-   - Uncheck **Initialize repository with a README** so the repo starts empty.
-2. **Extract `krillion-gitlab-project.zip`** into a folder and push it to your new GitLab repository:
-   ```bash
-   mkdir krillion && cd krillion
-   unzip /path/to/krillion-gitlab-project.zip
-
-   git init -b main
-   git add .
-   git commit -m "Initial Krillion static site"
-   git remote add origin https://gitlab.com/<your-username>/<your-repo>.git
-   git push -u origin main
-   ```
-   *(If your GitLab project's default branch is named `master`, use `-b master` and `git push -u origin master` instead - `.gitlab-ci.yml` automatically watches `$CI_DEFAULT_BRANCH`.)*
-3. **Wait for the CI pipeline to finish**:
-   - In GitLab, open **Build -> Pipelines** and wait for the `pages` job to pass (green checkmark).
-   - GitLab.com shared runners must be enabled on the project (enabled by default under **Settings -> CI/CD -> Runners**).
-4. **Open your live game**:
-   - Go to **Deploy -> Pages** in your GitLab project sidebar and click your Pages URL.
-
-### Option B: Upload Files in the GitLab Web UI (No Git CLI)
-
-1. Create a blank GitLab project.
-2. Unzip `krillion-gitlab-project.zip` locally and upload all files (including `.gitlab-ci.yml`, `.gitignore`, and `public/data/`) to the default branch.
-3. Commit to the default branch; GitLab CI will run `.gitlab-ci.yml` and publish to **Deploy -> Pages**.
-
----
-
-## Local Development & Commands
-
-Requires Node.js 20+:
-
-```bash
-npm install      # Install dependencies
-npm run dev      # Start local dev server (http://localhost:5173/)
-npm run test     # Run Vitest unit & static shard integrity tests
-npm run build    # Type-check and build production bundle into dist/
-npm run preview  # Preview the production build locally
+```sh
+npm ci --prefix krillion
+npm test --prefix krillion
+node --test noillirk/*.test.js
+./build.sh
+mkdir -p /tmp/noillirk-preview
+ln -sfn "$PWD/public" /tmp/noillirk-preview/project
+python3 -m http.server 8000 --bind 127.0.0.1 --directory /tmp/noillirk-preview
 ```
 
-## Updating or Rebuilding the Static Dataset
+Open `http://localhost:8000/project/`. This tests the same non-root layout used by GitLab project Pages, including the return link from `/project/krillion/`. Stop the server with Ctrl+C. For application-only development, `npm run dev --prefix krillion` serves Krillion at the server root, where the launcher link cannot lead to this repository's launcher; use the combined preview above to test navigation.
 
-The dataset is built into a local cache at `scripts/.cache/krillion.sqlite3` by `scripts/build_sqlite_database.py` (Python 3) from:
-- Curated seeds (`scripts/seed_prompts.json`)
-- Bulk GeoNames (`cities500.zip`, `countryInfo.txt`, `admin1CodesASCII.txt`) and IMDb (`title.basics.tsv.gz`, `title.ratings.tsv.gz`) dumps
-- Sitelink-banded batched Wikidata SPARQL queries + English `skos:altLabel` aliases
+The default-branch GitLab Pages job installs the locked dependencies, runs the tests, and publishes the `public` directory built by the same script. No deployment has been performed.
 
-It is then exported into zero-Range hybrid JSON shards under `public/data/` (`chunks/` + `mega/`) and `src/data/manifest.ts` by `scripts/export_static_shards.py`:
+For an existing local static server, serve the contents of `public/` at the root or under a project path. No proxy or rewrite rules are needed for the game routes.
 
-```bash
-python3 -u scripts/build_sqlite_database.py   # Full rebuild from dumps/Wikidata + shard export
-python3 -u scripts/export_static_shards.py    # Fast re-export from cached krillion.sqlite3
-npm run test && npm run build
+## Optional LLM grading
+
+Set the public endpoint URLs at build time or as GitLab CI/CD variables. For a server that routes both games and the grading API on the same origin, use this command.
+
+```sh
+NOILLIRK_GRADING_URL=/api/grade VITE_KRILLION_GRADING_URL=/api/grade ./build.sh
 ```
+
+Either URL may be left empty for local answer matching only. The static site calls a separate backend service. Keep the LLM key on that service. For a different API origin, configure CORS to allow the game's origin and JSON POST requests. Use HTTPS for an API called from HTTPS Pages.
+
+Both clients send `POST` requests with JSON `{"promptId":"...","answer":"..."}`. The backend looks up the prompt in its trusted copy of the corresponding catalog. A shared endpoint can route Noillirk's `survey-…` IDs to [its survey bank](noillirk/prompts.js) and Krillion's IDs to [its trivia bank](krillion/content). Ask the model to check whether the answer fits and estimate how common it would be among players. Validate the response before returning it.
+
+Noillirk accepts `{"valid":false}` for rejection or `{"valid":true,"tier":"kite"}` for acceptance. Its allowed off-board tiers are `cloud_nine` (32 points), `kite` (16), `treetop` (8), and `grounded` (4). The game grades recognized board answers locally and computes points from the tier. See the [Krillion grading contract](krillion/README.md#optional-unlisted-answer-grading) for its rarity tiers.
+
+Noillirk runs the 25-second clock during a check. A submission sent by the deadline can still score when its verdict arrives, and each request has a five-second limit. Failed checks can be retried while time remains. Passing or returning to the menu cancels the pending check.

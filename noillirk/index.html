@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101e31">
+  <title>Noillirk - a game of common answers</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="scene" id="scene" data-stage="garden" data-motion="idle" aria-hidden="true">
+    <div class="scene-plate scene-valley"></div>
+    <div class="scene-plate scene-starlight"></div>
+    <div class="scene-plate scene-garden"></div>
+    <div class="cloud-band cloud-one"><i></i></div>
+    <div class="cloud-band cloud-two"><i></i></div>
+    <div class="cloud-band cloud-three"><i></i></div>
+    <div class="storm-tint"></div>
+    <div class="distant-wisps"><i></i><i></i><i></i></div>
+    <div class="scene-shade"></div>
+  </div>
+  <main class="page">
+    <header class="topbar">
+      <a href="../">All games</a>
+      <button id="home" class="hud-menu" type="button" hidden>Menu</button>
+      <div id="hud-stats" class="hud-stats" hidden><p id="progress" class="eyebrow"></p><p id="score" class="score"></p><p id="altitude" class="score"></p><p id="lives" class="score" hidden></p><div class="meter" aria-hidden="true"><div id="meter-fill"></div></div></div>
+    </header>
+    <section id="welcome" class="panel" aria-labelledby="welcome-title">
+      <h1 id="welcome-title">Noillirk<span>.</span></h1>
+      <p class="intro">What comes to mind first? Find the answers on our curated list.</p>
+      <p>Daily and Classic have seven questions. Quick has five, while Endless continues until you run out of lives. You have 25 seconds per question.</p>
+      <div class="choices"><button id="daily" class="primary" type="button">Daily climb</button><button id="quick" type="button">Quick round</button><button id="classic" type="button">Classic</button><button id="endless" type="button">Endless</button></div>
+      <p class="small">Daily questions change at midnight UTC. Progress and quick-round best are saved on this device when available.</p>
+      <p id="best" class="small"></p>
+    </section>
+    <section id="game" class="game-screen" hidden aria-label="Noillirk round">
+      <div class="question-zone">
+        <div class="question-wrap">
+          <div class="courier-flight" aria-hidden="true"><div class="courier" id="courier"></div><div class="wind wind-one"></div><div class="wind wind-two"></div><div class="spark spark-one"></div><div class="spark spark-two"></div><div class="spark spark-three"></div><div id="flight-tag" class="flight-tag" hidden></div></div>
+          <p id="question-difficulty" class="question-difficulty eyebrow" hidden></p>
+          <h1 id="question" class="question" tabindex="-1" aria-describedby="question-difficulty"></h1>
+          <p class="question-hint">Common answers climb higher</p>
+        </div>
+      </div>
+      <div id="ready" class="ready" role="status" hidden>Ready...</div>
+      <div class="answer-tray">
+        <form id="guess-form">
+          <label class="sr-only" for="guess">Your answer</label><p id="retry-message" class="retry-message" role="status" hidden></p>
+          <div class="input-row"><div id="timer" class="timer" role="timer" aria-label="Time remaining" aria-live="off"><span id="timer-value">25</span><span class="sr-only"> seconds remaining</span></div><input id="guess" name="guess" placeholder="Your answer" autocomplete="off" required maxlength="120"><button id="pass" class="pass-button" type="button">Pass</button><button id="climb" type="submit" class="climb-button">Climb</button></div>
+        </form>
+        <div id="result" hidden><div role="status" aria-live="polite"><span class="award-icon" aria-hidden="true"></span><h2 id="award-title" class="award-title"></h2><p id="award-answer" class="award-answer"></p><p id="feedback" class="feedback"></p><p id="award-altitude" class="award-altitude"></p></div><details><summary>Show accepted answers</summary><h2>Accepted answers</h2><ol id="answers" class="answers"></ol></details></div>
+      </div>
+      <div class="game-actions">
+        <button id="next" class="primary" type="button" hidden>Next question</button>
+      </div>
+    </section>
+    <section id="finish" class="panel" hidden aria-labelledby="finish-title"><h1 id="finish-title" tabindex="-1">Round complete<span>.</span></h1><p id="final-score" class="final-score"></p><p id="finish-stats" class="finish-stats"></p><p id="finish-detail"></p><details id="breakdown-details" class="breakdown-details"><summary>Show round breakdown</summary><ol id="breakdown" class="breakdown"></ol></details><div class="choices"><button id="again" class="primary" type="button">Play quick round</button><button id="menu" type="button">Noillirk menu</button></div></section>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

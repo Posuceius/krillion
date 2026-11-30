@@ -1,0 +1,2785 @@
+[
+  {
+    "id": "gen2-wrap-a-gift",
+    "text": "Name a material you could wrap a present in.",
+    "tiers": [
+      [
+        "Wrapping paper",
+        "Tissue paper",
+        "Newspaper"
+      ],
+      [
+        "Aluminium foil|Aluminum foil|Tin foil",
+        "Bubble wrap"
+      ],
+      [
+        "Brown paper|Kraft paper",
+        "Fabric",
+        "Cellophane"
+      ],
+      [
+        "Old map",
+        "Pages from a magazine|Magazine pages",
+        "Baking parchment",
+        "Waxed paper|Wax paper"
+      ],
+      [
+        "Beeswax wrap",
+        "Crepe paper",
+        "Mulberry paper"
+      ],
+      [
+        "Furoshiki cloth|Furoshiki"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-doorstop",
+    "text": "Name something you could use to prop a door open.",
+    "tiers": [
+      [
+        "Doorstop",
+        "Book",
+        "Chair"
+      ],
+      [
+        "Brick",
+        "Shoe"
+      ],
+      [
+        "Rock|Stone",
+        "Bag of groceries",
+        "Wedge of wood"
+      ],
+      [
+        "Sandbag",
+        "Rolled towel",
+        "Laundry basket",
+        "Beanbag"
+      ],
+      [
+        "Draft stopper|Draught excluder",
+        "Hook and eye latch|Cabin hook"
+      ],
+      [
+        "Wedge of folded cardboard"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-under-a-bridge",
+    "text": "Name something you might find directly under a bridge.",
+    "tiers": [
+      [
+        "River",
+        "Road",
+        "Railway tracks"
+      ],
+      [
+        "Troll|Bridge troll",
+        "Graffiti"
+      ],
+      [
+        "Footpath",
+        "Pillars|Piers",
+        "Canal lock"
+      ],
+      [
+        "Bicycle path",
+        "Canal towpath",
+        "Boat",
+        "Fishing platform"
+      ],
+      [
+        "Drainage culvert",
+        "Bat colony",
+        "Fender piles"
+      ],
+      [
+        "Tidal mudflat"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-rings-in-layers",
+    "text": "Name something that often shows natural rings or bands when you cut it in half.",
+    "tiers": [
+      [
+        "Tree trunk|Tree",
+        "Onion",
+        "Shell"
+      ],
+      [
+        "Banded agate|Agate",
+        "Malachite"
+      ],
+      [
+        "Stalactite",
+        "Bamboo stalk|Bamboo",
+        "Geode"
+      ],
+      [
+        "Tiger's eye",
+        "Tooth",
+        "Banded ironstone|Banded iron formation",
+        "Petrified tree fern"
+      ],
+      [
+        "Rhodochrosite",
+        "Bracket fungus|Shelf fungus",
+        "Banded chert"
+      ],
+      [
+        "Fish otolith|Otolith"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-lost-and-found",
+    "text": "Name something likely to turn up in a public lost and found.",
+    "tiers": [
+      [
+        "Keys",
+        "Wallet",
+        "Phone"
+      ],
+      [
+        "One glove",
+        "Umbrella"
+      ],
+      [
+        "Backpack",
+        "Water bottle",
+        "Glasses|Spectacles"
+      ],
+      [
+        "Lunchbox",
+        "Hearing aid",
+        "Bike helmet",
+        "Earbud charging case|Earbud case"
+      ],
+      [
+        "Library book",
+        "Instrument case",
+        "Transit pass"
+      ],
+      [
+        "Retainer|Orthodontic retainer"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-waiting-room",
+    "text": "Name something put in a waiting room for visitors to use.",
+    "tiers": [
+      [
+        "Chairs|Seats",
+        "Magazines",
+        "Water dispenser"
+      ],
+      [
+        "Fish tank",
+        "Television|TV"
+      ],
+      [
+        "Tissues",
+        "Hand sanitizer|Hand sanitiser",
+        "Trash bin|Rubbish bin"
+      ],
+      [
+        "Coat rack",
+        "Number ticket machine",
+        "Phone charging station",
+        "Guest Wi-Fi code|Wifi code"
+      ],
+      [
+        "Children's bead maze|Bead maze",
+        "Hearing loop",
+        "Umbrella stand"
+      ],
+      [
+        "Call bell"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-torn-ticket",
+    "text": "Name a place where someone might check a ticket at the door.",
+    "tiers": [
+      [
+        "Cinema|Movie theater",
+        "Concert",
+        "Theatre|Theater"
+      ],
+      [
+        "Stadium",
+        "Airplane gate|Airport gate"
+      ],
+      [
+        "Museum",
+        "Theme park",
+        "Festival"
+      ],
+      [
+        "Comedy club",
+        "Lecture hall",
+        "Aquarium",
+        "Botanical garden"
+      ],
+      [
+        "Planetarium",
+        "Ferry terminal",
+        "Circus tent"
+      ],
+      [
+        "Velodrome"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-touch-with-tongs",
+    "text": "Name something you would normally pick up with tongs.",
+    "tiers": [
+      [
+        "Ice cubes|Ice",
+        "Food on a grill",
+        "Salad"
+      ],
+      [
+        "Sugar cube",
+        "Hot coals"
+      ],
+      [
+        "Pasta",
+        "Bread rolls",
+        "Sausages"
+      ],
+      [
+        "Laboratory crucible|Crucible",
+        "Roasting vegetables",
+        "Pickles",
+        "Corn on the cob"
+      ],
+      [
+        "Hot glass",
+        "Firewood",
+        "Oysters"
+      ],
+      [
+        "Blacksmith's billet|Steel billet"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-ruler-is-short",
+    "text": "Name a way to estimate a length or distance using only your body.",
+    "tiers": [
+      [
+        "Foot",
+        "Hand",
+        "Finger"
+      ],
+      [
+        "Thumb",
+        "Arm"
+      ],
+      [
+        "Palm",
+        "Forearm",
+        "Fist"
+      ],
+      [
+        "Pinky finger|Little finger",
+        "Elbow",
+        "Shoulder width",
+        "Calf length"
+      ],
+      [
+        "Handspan|Hand span",
+        "Knuckle",
+        "Stride"
+      ],
+      [
+        "Wingspan|Arm span"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-wrapped-to-stay-warm",
+    "text": "Name something people deliberately insulate to keep heat inside.",
+    "tiers": [
+      [
+        "House",
+        "Thermos|Vacuum flask",
+        "Water heater"
+      ],
+      [
+        "Oven",
+        "Hot water pipe"
+      ],
+      [
+        "Sleeping bag",
+        "Lunch bag",
+        "Attic"
+      ],
+      [
+        "Pizza delivery bag",
+        "Boiler",
+        "Greenhouse",
+        "Proofing box|Dough proofer"
+      ],
+      [
+        "Hatchery incubator",
+        "Kiln",
+        "Sauna"
+      ],
+      [
+        "Solar cooker"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-clip-to-a-belt",
+    "text": "Name something designed to clip or hang from a belt.",
+    "tiers": [
+      [
+        "Keys",
+        "Phone case",
+        "Tape measure"
+      ],
+      [
+        "Holster",
+        "Pedometer"
+      ],
+      [
+        "Tool pouch",
+        "Walkie-talkie|Two-way radio",
+        "Multitool"
+      ],
+      [
+        "Climbing chalk bag|Chalk bag",
+        "Leash",
+        "Flashlight|Torch",
+        "Gardener’s secateur holster|Secateur holster"
+      ],
+      [
+        "Pager",
+        "Truncheon frog",
+        "Water bottle holster"
+      ],
+      [
+        "Officer's radio mic|Radio microphone clip"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-kept-in-a-roll",
+    "text": "Name something often bought or stored as a roll.",
+    "tiers": [
+      [
+        "Toilet paper",
+        "Wrapping paper",
+        "Tape"
+      ],
+      [
+        "Carpet",
+        "Aluminium foil|Aluminum foil"
+      ],
+      [
+        "Paper towels",
+        "Gift ribbon",
+        "Plastic wrap|Cling film"
+      ],
+      [
+        "Wallpaper",
+        "Sandpaper",
+        "Insulation",
+        "Sewing elastic"
+      ],
+      [
+        "Linoleum",
+        "Electrical cable",
+        "Thermal receipt paper"
+      ],
+      [
+        "Copper flashing"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-one-click",
+    "text": "Name something that makes a click when you use it.",
+    "tiers": [
+      [
+        "Mouse",
+        "Pen",
+        "Light switch"
+      ],
+      [
+        "Camera",
+        "Door latch"
+      ],
+      [
+        "Stapler",
+        "Seat belt",
+        "Retractable tape measure"
+      ],
+      [
+        "Torque wrench",
+        "Bicycle shifter",
+        "Piezo lighter",
+        "Retractable pen|Click pen"
+      ],
+      [
+        "Electric gas igniter",
+        "Metronome",
+        "Dog clicker"
+      ],
+      [
+        "Combination lock dial"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-drop-with-a-thud",
+    "text": "Name something you would hate to drop on your foot.",
+    "tiers": [
+      [
+        "Hammer",
+        "Brick",
+        "Dumbbell"
+      ],
+      [
+        "Anvil",
+        "Piano"
+      ],
+      [
+        "Cast-iron skillet",
+        "Bowling ball",
+        "Suitcase"
+      ],
+      [
+        "Sledgehammer",
+        "Cinder block",
+        "Fire extinguisher",
+        "Barbell weight plate|Weight plate"
+      ],
+      [
+        "Kettlebell",
+        "Engine block",
+        "Masonry paver"
+      ],
+      [
+        "Bench vise|Bench vice"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-spare-in-car",
+    "text": "Name something useful to keep in a car for a roadside problem.",
+    "tiers": [
+      [
+        "Spare tyre|Spare tire",
+        "Jumper cables|Jump leads",
+        "Jack"
+      ],
+      [
+        "First-aid kit",
+        "Tow rope"
+      ],
+      [
+        "Torch|Flashlight",
+        "Warning triangle",
+        "Wheel brace|Lug wrench"
+      ],
+      [
+        "Tyre inflator|Tire inflator",
+        "Reflective vest",
+        "Road flares",
+        "Work gloves|Mechanic's gloves"
+      ],
+      [
+        "Jump starter pack",
+        "Tyre sealant|Tire sealant",
+        "Tyre plug kit|Tire plug kit"
+      ],
+      [
+        "Battery terminal brush"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-glass-you-see-through",
+    "text": "Name something that needs transparent glass to do its job.",
+    "tiers": [
+      [
+        "Window",
+        "Eyeglasses|Spectacles",
+        "Windshield|Windscreen"
+      ],
+      [
+        "Microscope",
+        "Periscope"
+      ],
+      [
+        "Telescope",
+        "Camera lens",
+        "Aquarium"
+      ],
+      [
+        "Glass shower screen",
+        "Oven door window",
+        "Vehicle headlamp cover",
+        "Door peephole|Door viewer"
+      ],
+      [
+        "Laboratory sight glass",
+        "Greenhouse pane",
+        "Optical prism"
+      ],
+      [
+        "Gauge glass"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-opening-by-turning",
+    "text": "Name something you open by twisting a cap, lid, or knob.",
+    "tiers": [
+      [
+        "Water bottle",
+        "Jar",
+        "Door"
+      ],
+      [
+        "Childproof medicine bottle",
+        "Gas cap|Fuel cap"
+      ],
+      [
+        "Toothpaste tube",
+        "Paint tube",
+        "Thermos flask"
+      ],
+      [
+        "Soda bottle",
+        "Garden tap|Outdoor faucet",
+        "Fountain pen",
+        "Grease fitting dust cap"
+      ],
+      [
+        "Laboratory sample vial",
+        "Bicycle valve cap|Bike tire valve cap",
+        "Radiator bleed valve"
+      ],
+      [
+        "Mason jar band"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-movement-with-a-spring",
+    "text": "Name a device that uses a spring to reset or return to its starting position.",
+    "tiers": [
+      [
+        "Pen",
+        "Door closer",
+        "Clothespin|Clothes peg"
+      ],
+      [
+        "Jack-in-the-box",
+        "Mousetrap"
+      ],
+      [
+        "Stapler",
+        "Tape measure",
+        "Measuring scale"
+      ],
+      [
+        "Bike brake lever",
+        "Mechanical timer",
+        "Office chair lever",
+        "Bicycle derailleur"
+      ],
+      [
+        "Pogo stick",
+        "Resettable circuit breaker",
+        "Watch balance"
+      ],
+      [
+        "Mechanical typewriter key"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-find-without-light",
+    "text": "Name something in a familiar room you could recognise by touch alone.",
+    "tiers": [
+      [
+        "Door handle",
+        "Light switch",
+        "Chair"
+      ],
+      [
+        "Braille sign",
+        "Keyboard"
+      ],
+      [
+        "Table edge",
+        "Pillow",
+        "Rug"
+      ],
+      [
+        "Radiator",
+        "Curtain",
+        "Coat hook",
+        "Clock winding key"
+      ],
+      [
+        "Rubber floor mat",
+        "Window catch",
+        "Water tap handle|Faucet handle"
+      ],
+      [
+        "Dimpled dimmer knob"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-manually-flipped",
+    "text": "Name something people turn over on purpose to use the other side.",
+    "tiers": [
+      [
+        "Pancake",
+        "Pillow",
+        "Mattress"
+      ],
+      [
+        "Record|Vinyl record",
+        "Reversible jacket"
+      ],
+      [
+        "Flashcard",
+        "Reversible cutting board",
+        "Cassette tape"
+      ],
+      [
+        "Hourglass",
+        "Reversible belt",
+        "Dual-sided whetstone",
+        "Recipe card"
+      ],
+      [
+        "Double-sided photograph frame",
+        "Reversible duvet cover",
+        "Chessboard with a draughts side"
+      ],
+      [
+        "Erasable lap slate"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-pool-of-dust",
+    "text": "Name a spot in a home where dust tends to gather unnoticed.",
+    "tiers": [
+      [
+        "Under a bed",
+        "Top of a shelf",
+        "Behind a sofa"
+      ],
+      [
+        "Ceiling fan blades",
+        "Top of a fridge"
+      ],
+      [
+        "Baseboards|Skirting boards",
+        "Air vents",
+        "Behind a TV"
+      ],
+      [
+        "Lamp shade|Lampshade",
+        "Top of a door frame",
+        "Curtain rail",
+        "Under a bookcase"
+      ],
+      [
+        "Radiator fins",
+        "Under a floor mat",
+        "Tops of picture frames"
+      ],
+      [
+        "Window sash track"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-stuck-without-password",
+    "text": "Name something in everyday life people protect with a PIN.",
+    "tiers": [
+      [
+        "Phone",
+        "Bank card",
+        "ATM"
+      ],
+      [
+        "Safe",
+        "Home alarm"
+      ],
+      [
+        "Door keypad",
+        "Luggage lock",
+        "Parental controls"
+      ],
+      [
+        "Bike lock",
+        "Garage door keypad",
+        "Storage locker",
+        "Debit card reader"
+      ],
+      [
+        "Electronic diary",
+        "Key safe",
+        "Digital deposit box"
+      ],
+      [
+        "Hotel room safe"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-hang-from-ceiling",
+    "text": "Name something people commonly hang or mount from a ceiling.",
+    "tiers": [
+      [
+        "Light",
+        "Ceiling fan",
+        "Chandelier"
+      ],
+      [
+        "Disco ball",
+        "Hammock chair"
+      ],
+      [
+        "Smoke alarm",
+        "Projector",
+        "Hanging plant"
+      ],
+      [
+        "Curtain track",
+        "Pot rack",
+        "Paper lantern",
+        "Climbing rope"
+      ],
+      [
+        "Gymnastics rings",
+        "Acoustic baffle",
+        "Fire sprinkler"
+      ],
+      [
+        "Perforated ceiling cloud"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-two-people-carry",
+    "text": "Name something people often need two people to carry safely.",
+    "tiers": [
+      [
+        "Sofa|Couch",
+        "Mattress",
+        "Refrigerator|Fridge"
+      ],
+      [
+        "Piano",
+        "Washing machine|Washer"
+      ],
+      [
+        "Dining table",
+        "Wardrobe",
+        "Bathtub"
+      ],
+      [
+        "Dryer",
+        "Large television|Large TV",
+        "Pool table",
+        "Double vanity|Bathroom vanity"
+      ],
+      [
+        "Safe",
+        "Aquarium",
+        "Funeral casket|Coffin"
+      ],
+      [
+        "Restaurant griddle"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-sign-with-a-picture",
+    "text": "Name something often illustrated on a public sign instead of written out.",
+    "tiers": [
+      [
+        "Toilet|Restroom",
+        "No smoking",
+        "Parking"
+      ],
+      [
+        "Wheelchair access",
+        "Emergency exit"
+      ],
+      [
+        "Pedestrian crossing",
+        "Luggage",
+        "Bicycle"
+      ],
+      [
+        "Airport departures",
+        "Drinking water",
+        "Information desk",
+        "Fire extinguisher"
+      ],
+      [
+        "Quiet zone",
+        "Hazardous material",
+        "Hearing loop"
+      ],
+      [
+        "Baby changing station"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-needs-a-level",
+    "text": "Name something you might use a spirit level to install properly.",
+    "tiers": [
+      [
+        "Shelf",
+        "Picture frame",
+        "Cabinet"
+      ],
+      [
+        "Television mount|TV mount",
+        "Washing machine"
+      ],
+      [
+        "Door frame",
+        "Bathroom mirror",
+        "Curtain rail"
+      ],
+      [
+        "Floor tiles",
+        "Fence post",
+        "Handrail",
+        "Wall cabinet"
+      ],
+      [
+        "Towel bar",
+        "Kitchen island",
+        "Shower tray"
+      ],
+      [
+        "Solar panel rail"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-attached-to-lanyard",
+    "text": "Name something you might wear around your neck on a lanyard.",
+    "tiers": [
+      [
+        "Work ID",
+        "Keys",
+        "Event pass"
+      ],
+      [
+        "Whistle",
+        "Stopwatch"
+      ],
+      [
+        "Security badge",
+        "Lift pass|Ski pass",
+        "USB drive"
+      ],
+      [
+        "Conference name card",
+        "Small camera",
+        "Room key",
+        "Handheld radio|Walkie-talkie"
+      ],
+      [
+        "Diver's slate|Dive slate",
+        "Companion microphone",
+        "Glasses retainer"
+      ],
+      [
+        "Handheld electronic compass"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-muffles-noise",
+    "text": "Name something people use to dampen noise in a room.",
+    "tiers": [
+      [
+        "Curtains",
+        "Carpet",
+        "Acoustic foam"
+      ],
+      [
+        "Egg cartons",
+        "Earplugs"
+      ],
+      [
+        "Soundproof panels",
+        "Door seals",
+        "Bookcase"
+      ],
+      [
+        "Heavy rug",
+        "Upholstered furniture",
+        "Weatherstripping",
+        "Cork wall covering"
+      ],
+      [
+        "Acoustic underlay",
+        "Mass-loaded vinyl",
+        "Fabric wall hanging"
+      ],
+      [
+        "Resilient channel"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-held-by-magnet",
+    "text": "Name something you might use a magnet to hold in place.",
+    "tiers": [
+      [
+        "Fridge note",
+        "Shopping list",
+        "Photo"
+      ],
+      [
+        "Magnetic knife rack",
+        "Whiteboard eraser"
+      ],
+      [
+        "Screws in a tray",
+        "Name badge",
+        "Curtain tie"
+      ],
+      [
+        "Pocket door catch",
+        "Tool wall strip",
+        "Magnetic cable clip",
+        "Curtain tieback"
+      ],
+      [
+        "Welding corner clamp",
+        "Sewing pin cushion",
+        "Magnetic badge clasp"
+      ],
+      [
+        "Dial indicator stand"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-avoid-looking-sun",
+    "text": "Name something that protects your face or eyes from bright sunlight.",
+    "tiers": [
+      [
+        "Sunglasses",
+        "Hat",
+        "Sun visor"
+      ],
+      [
+        "Parasol",
+        "Solar eclipse glasses"
+      ],
+      [
+        "Cap brim",
+        "Bucket hat",
+        "Beach umbrella"
+      ],
+      [
+        "Ski goggles",
+        "Shade cloth",
+        "Helmet peak",
+        "Tinted car visor"
+      ],
+      [
+        "Welding shield",
+        "Polarised clip-ons|Polarized clip-ons",
+        "Boater hat"
+      ],
+      [
+        "Glacier glasses"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-free-standing-paper",
+    "text": "Name a way to make a flat sheet of paper stand upright on a table.",
+    "tiers": [
+      [
+        "Fold it in half",
+        "Lean it against something",
+        "Roll it into a tube"
+      ],
+      [
+        "Origami stand",
+        "Tape it to a wall"
+      ],
+      [
+        "Use a picture stand",
+        "Accordion fold",
+        "Use a clipboard stand"
+      ],
+      [
+        "Cut a slot and add a base",
+        "Use a binder clip",
+        "Fold a foot",
+        "Place it between two stones"
+      ],
+      [
+        "Put it in a menu holder",
+        "Mount it on a sheet of card",
+        "Use a desktop copyholder"
+      ],
+      [
+        "Interlock two slotted sheets"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-wash-after-use",
+    "text": "Name something people wash by hand to avoid damaging it.",
+    "tiers": [
+      [
+        "Crystal glass",
+        "Wool jumper|Wool sweater",
+        "Cast-iron pan"
+      ],
+      [
+        "Chef's knife",
+        "Wooden cutting board"
+      ],
+      [
+        "Silk shirt",
+        "Fine porcelain",
+        "Insulated travel mug"
+      ],
+      [
+        "Copper cookware",
+        "Cashmere scarf",
+        "Bamboo utensils",
+        "Fine-mesh tea strainer"
+      ],
+      [
+        "Paintbrush",
+        "Antique lace",
+        "Carbon steel wok"
+      ],
+      [
+        "Lacquerware"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-take-food-to-work",
+    "text": "Name a kind of container you could pack a lunch in.",
+    "tiers": [
+      [
+        "Lunchbox",
+        "Plastic food container",
+        "Paper bag"
+      ],
+      [
+        "Bento box",
+        "Thermos"
+      ],
+      [
+        "Glass container",
+        "Insulated lunch bag",
+        "Mason jar"
+      ],
+      [
+        "Tiffin carrier|Tiffin",
+        "Sandwich bag",
+        "Stainless steel tin",
+        "Glass meal-prep dish"
+      ],
+      [
+        "Silicone pouch",
+        "Waxed bento wrapper",
+        "Vacuum food jar"
+      ],
+      [
+        "Stacking enamel lunch pail"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-find-in-frozen-food",
+    "text": "Name something sold in bite-size pieces in a supermarket freezer.",
+    "tiers": [
+      [
+        "Peas",
+        "Chicken nuggets",
+        "Frozen berries"
+      ],
+      [
+        "Pizza rolls",
+        "Ice cubes"
+      ],
+      [
+        "Mini spring rolls",
+        "Popcorn shrimp",
+        "Broccoli florets"
+      ],
+      [
+        "Fish fingers|Fish sticks",
+        "Potato tots|Tater tots",
+        "Frozen gyoza",
+        "Mini pretzels"
+      ],
+      [
+        "Arancini bites",
+        "Mini samosas",
+        "Açaí cubes"
+      ],
+      [
+        "Mini spanakopita"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-savory-in-a-cone",
+    "text": "Name something savoury you might be served in an edible or paper cone.",
+    "tiers": [
+      [
+        "Chips|French fries",
+        "Popcorn",
+        "Roasted nuts"
+      ],
+      [
+        "Fish and chips",
+        "Savoury ice cream"
+      ],
+      [
+        "Fried calamari",
+        "Fried chicken bites",
+        "Hash browns"
+      ],
+      [
+        "Falafel",
+        "Fried prawns",
+        "Roasted chickpeas",
+        "Onion rings"
+      ],
+      [
+        "Fried anchovies",
+        "Mixed fritters",
+        "Tempura vegetables"
+      ],
+      [
+        "Cuoppo|Neapolitan fried seafood cone"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-in-a-dumpling",
+    "text": "Name something that can be used as a dumpling filling.",
+    "tiers": [
+      [
+        "Pork",
+        "Chicken",
+        "Minced beef|Ground beef"
+      ],
+      [
+        "Shrimp|Prawns",
+        "Potato"
+      ],
+      [
+        "Cabbage",
+        "Mushrooms",
+        "Chives"
+      ],
+      [
+        "Sauerkraut",
+        "Cheese",
+        "Spinach",
+        "Chestnut"
+      ],
+      [
+        "Kimchi",
+        "Barbecued pork|Char siu",
+        "Red bean paste"
+      ],
+      [
+        "Buckwheat groats"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-baked-in-a-tin",
+    "text": "Name something commonly baked in a metal tin.",
+    "tiers": [
+      [
+        "Cake",
+        "Bread",
+        "Muffins"
+      ],
+      [
+        "Pie",
+        "Brownies"
+      ],
+      [
+        "Quiche",
+        "Buns",
+        "Tart"
+      ],
+      [
+        "Madeleines",
+        "Mini cheesecakes",
+        "Cornbread",
+        "Bread pudding"
+      ],
+      [
+        "Yorkshire pudding",
+        "Friands",
+        "Financiers"
+      ],
+      [
+        "Canelés"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-shared-by-the-slice",
+    "text": "Name something often served to a group by cutting it into slices.",
+    "tiers": [
+      [
+        "Pizza",
+        "Cake",
+        "Pie"
+      ],
+      [
+        "Cheese wheel",
+        "Watermelon"
+      ],
+      [
+        "Bread loaf",
+        "Quiche",
+        "Roast beef"
+      ],
+      [
+        "Terrine",
+        "Frittata",
+        "Fruit tart",
+        "Birthday cake"
+      ],
+      [
+        "Panettone",
+        "Stollen",
+        "Meatloaf"
+      ],
+      [
+        "Galette des rois"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-crunchy-plus-soft",
+    "text": "Name a topping that adds crunch to a bowl of something soft.",
+    "tiers": [
+      [
+        "Nuts",
+        "Croutons",
+        "Granola"
+      ],
+      [
+        "Crushed biscuits|Cookie crumbs",
+        "Crispy bacon"
+      ],
+      [
+        "Toasted seeds",
+        "Fried onions",
+        "Crushed tortilla chips"
+      ],
+      [
+        "Tempura crumbs",
+        "Toasted coconut",
+        "Puffed rice",
+        "Roasted lentils"
+      ],
+      [
+        "Candied pecans",
+        "Toasted buckwheat",
+        "Crispy shallots"
+      ],
+      [
+        "Praline shards"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-things-in-pastry",
+    "text": "Name a sweet or savoury thing people often enclose in pastry.",
+    "tiers": [
+      [
+        "Apple",
+        "Beef",
+        "Sausage"
+      ],
+      [
+        "Chocolate",
+        "Cheese"
+      ],
+      [
+        "Chicken",
+        "Mushroom",
+        "Cherry"
+      ],
+      [
+        "Spinach",
+        "Salmon",
+        "Almond paste",
+        "Sour cherry"
+      ],
+      [
+        "Date paste",
+        "Guava paste",
+        "Pork shoulder"
+      ],
+      [
+        "Pigeon|Squab"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-cooking-in-a-leaf",
+    "text": "Name something traditionally cooked or steamed inside a leaf wrapping.",
+    "tiers": [
+      [
+        "Tamale|Tamales",
+        "Fish",
+        "Rice"
+      ],
+      [
+        "Banana",
+        "Chicken"
+      ],
+      [
+        "Sticky rice dumpling|Zongzi",
+        "Sticky rice with chicken|Lotus leaf rice",
+        "Nian gao"
+      ],
+      [
+        "Khao tom mat",
+        "Lau lau|Laulau",
+        "Pamonha",
+        "Thai banana-leaf fish custard|Hor mok"
+      ],
+      [
+        "Moin moin|Moi moi",
+        "Pepes",
+        "Ketan"
+      ],
+      [
+        "Botok"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-food-in-brine",
+    "text": "Name a food often preserved or sold in salt brine.",
+    "tiers": [
+      [
+        "Pickles|Gherkins",
+        "Olives",
+        "Feta"
+      ],
+      [
+        "Corned beef",
+        "Anchovies"
+      ],
+      [
+        "Capers",
+        "Sauerkraut",
+        "Pickled jalapeños"
+      ],
+      [
+        "Salt-preserved lemons",
+        "Halloumi",
+        "Pepperoncini",
+        "Preserved vine leaves"
+      ],
+      [
+        "Green peppercorns",
+        "Salted duck eggs",
+        "Brined herring"
+      ],
+      [
+        "Takuan|Pickled daikon"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-paint-wont-stick",
+    "text": "Name something people cover up to keep paint off it.",
+    "tiers": [
+      [
+        "Floor",
+        "Furniture",
+        "Window"
+      ],
+      [
+        "Light switch|Switch plate",
+        "Door handle|Doorknob"
+      ],
+      [
+        "Skirting board|Baseboard",
+        "Electrical outlet|Power point|Socket",
+        "Door hinge"
+      ],
+      [
+        "Radiator",
+        "Plant",
+        "Smoke detector",
+        "Countertop"
+      ],
+      [
+        "Air vent",
+        "Sprinkler head",
+        "Sink tap|Faucet"
+      ],
+      [
+        "Keyhole"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-two-rooms-at-once",
+    "text": "Name something you can use to separate two areas without building a wall.",
+    "tiers": [
+      [
+        "Curtain",
+        "Screen",
+        "Bookshelf"
+      ],
+      [
+        "Sliding door",
+        "Padded partition|Indoor divider"
+      ],
+      [
+        "Beaded curtain",
+        "Sofa",
+        "Tall planter"
+      ],
+      [
+        "Lattice panel",
+        "Glass partition",
+        "Rolling whiteboard",
+        "Curtain of plants"
+      ],
+      [
+        "Freestanding clothes rack",
+        "Rope barrier",
+        "Stacked crates"
+      ],
+      [
+        "Shoji screen|Shoji"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-hidden-gap",
+    "text": "Name something made to close or cover up a narrow gap.",
+    "tiers": [
+      [
+        "Tape",
+        "Glue",
+        "Caulk|Sealant"
+      ],
+      [
+        "Weatherstripping",
+        "Door sweep"
+      ],
+      [
+        "Rubber gasket",
+        "Grout",
+        "Wood filler"
+      ],
+      [
+        "Threshold strip",
+        "Foam backer rod",
+        "Draft stopper|Draught excluder",
+        "Bristle strip gasket"
+      ],
+      [
+        "Brush seal",
+        "Expansion joint cover",
+        "Spline"
+      ],
+      [
+        "Oakum"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-will-unravel",
+    "text": "Name something that can unravel if you pull a loose end.",
+    "tiers": [
+      [
+        "Sweater|Jumper",
+        "Scarf",
+        "Ball of yarn"
+      ],
+      [
+        "Knitted hat|Beanie",
+        "Frayed rope"
+      ],
+      [
+        "Crocheted blanket|Afghan",
+        "Sock",
+        "Rug fringe"
+      ],
+      [
+        "Braided hair|Plait",
+        "Macramé",
+        "Hem stitching",
+        "Cotton bandage roll"
+      ],
+      [
+        "Candle wick braid",
+        "Knit dishcloth",
+        "Sailmaker's whipping"
+      ],
+      [
+        "Chain stitch embroidery"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-wire-free",
+    "text": "Name something people sometimes use as a wireless remote control.",
+    "tiers": [
+      [
+        "TV remote|Television remote",
+        "Game controller",
+        "Phone"
+      ],
+      [
+        "Car key fob",
+        "Garage door remote"
+      ],
+      [
+        "Camera shutter release",
+        "Presentation clicker",
+        "Drone controller"
+      ],
+      [
+        "Smartwatch",
+        "Wireless light switch",
+        "Blind remote|Curtain remote",
+        "Bluetooth smart ring"
+      ],
+      [
+        "Wireless footswitch",
+        "Ceiling fan remote",
+        "Wireless MIDI controller"
+      ],
+      [
+        "Bluetooth page turner"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-sound-through-walls",
+    "text": "Name a sound you could recognise when it comes from the other side of a wall.",
+    "tiers": [
+      [
+        "Music",
+        "Talking|Conversation",
+        "Dog barking"
+      ],
+      [
+        "Vacuum cleaner",
+        "Door slam"
+      ],
+      [
+        "Drumming",
+        "Baby crying",
+        "Hammering"
+      ],
+      [
+        "Pressure washer",
+        "Microwave beep",
+        "Piano practice",
+        "Toilet flushing"
+      ],
+      [
+        "Dial-up modem",
+        "Garbage disposal",
+        "Electric toothbrush"
+      ],
+      [
+        "Dovecote cooing"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-fix-a-button",
+    "text": "Name something useful for replacing a button on a piece of clothing.",
+    "tiers": [
+      [
+        "Needle",
+        "Thread",
+        "Button"
+      ],
+      [
+        "Scissors",
+        "Thimble"
+      ],
+      [
+        "Needle threader",
+        "Seam ripper|Unpicker",
+        "Pins"
+      ],
+      [
+        "Fabric marker",
+        "Magnifying glass",
+        "Safety pin",
+        "Seam gauge"
+      ],
+      [
+        "Awl",
+        "Beeswax",
+        "Pincushion"
+      ],
+      [
+        "Buttonhole chisel"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-soft-on-stone",
+    "text": "Name something made to cushion your knees while kneeling.",
+    "tiers": [
+      [
+        "Knee pads|Kneepads",
+        "Cushion",
+        "Mat"
+      ],
+      [
+        "Garden kneeler",
+        "Foam pad"
+      ],
+      [
+        "Prayer mat",
+        "Kneeling bench",
+        "Pilates knee cushion"
+      ],
+      [
+        "Wrestling knee pad",
+        "Padded trousers|Knee pad pants",
+        "Folding garden mat",
+        "Canoe kneeling pad"
+      ],
+      [
+        "Ergonomic kneeling chair",
+        "Carpet installer knee pads",
+        "Bathtub kneeler"
+      ],
+      [
+        "Tatami kneeling cushion"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-travel-on-a-spool",
+    "text": "Name something that can be fed out from a spool or reel.",
+    "tiers": [
+      [
+        "Thread",
+        "Fishing line",
+        "Wire"
+      ],
+      [
+        "Film",
+        "Sewing ribbon"
+      ],
+      [
+        "Electrical cable",
+        "Garden hose",
+        "Rope"
+      ],
+      [
+        "Solder",
+        "Paper tape",
+        "Magnetic recording tape",
+        "Wrapping twine"
+      ],
+      [
+        "Optical fiber|Optical fibre",
+        "3D printer filament",
+        "Welding wire"
+      ],
+      [
+        "Fly-tying tinsel"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-switches-off-on-its-own",
+    "text": "Name something commonly designed to switch itself off automatically.",
+    "tiers": [
+      [
+        "Kettle",
+        "Oven",
+        "Iron"
+      ],
+      [
+        "Toaster",
+        "Television|TV"
+      ],
+      [
+        "Slow cooker",
+        "Hair straightener",
+        "Electric blanket"
+      ],
+      [
+        "Coffee maker",
+        "Desk fan",
+        "Portable heater",
+        "Humidifier"
+      ],
+      [
+        "Soldering iron",
+        "Ultrasonic cleaner",
+        "Steam mop"
+      ],
+      [
+        "Incense warmer with timer"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-before-its-dry",
+    "text": "Name something you would hang outdoors to help it dry.",
+    "tiers": [
+      [
+        "Shirt",
+        "Towel",
+        "Bedsheet"
+      ],
+      [
+        "Camping tent",
+        "Wetsuit"
+      ],
+      [
+        "Rug",
+        "Painted sign",
+        "Wool blanket"
+      ],
+      [
+        "Apron",
+        "Fishing net",
+        "Freshly washed dog bed",
+        "Window screen|Flyscreen"
+      ],
+      [
+        "Scuba gear",
+        "Herb bundle",
+        "Horse blanket"
+      ],
+      [
+        "Dyed skein of wool"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-brought-out-for-guests",
+    "text": "Name something brought to the table so guests can serve themselves a little at a time.",
+    "tiers": [
+      [
+        "Salt",
+        "Pepper",
+        "Bread"
+      ],
+      [
+        "Butter dish",
+        "Gravy boat"
+      ],
+      [
+        "Sugar bowl",
+        "Jug of cream|Creamer",
+        "Serving tongs"
+      ],
+      [
+        "Mustard pot",
+        "Parmesan shaker",
+        "Olive oil cruet",
+        "Bowl of pickled onions"
+      ],
+      [
+        "Relish tray",
+        "Chutney jar",
+        "Honey dipper pot"
+      ],
+      [
+        "Balsamic bottle with pourer"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-shape-in-ice",
+    "text": "Name a shape someone could make with an ice cube tray or mould.",
+    "tiers": [
+      [
+        "Cube",
+        "Sphere|Ball",
+        "Heart"
+      ],
+      [
+        "Star",
+        "Skull"
+      ],
+      [
+        "Bear",
+        "Diamond",
+        "Flower"
+      ],
+      [
+        "Hexagon",
+        "Dinosaur",
+        "Seashell",
+        "Moon crescent"
+      ],
+      [
+        "Rose",
+        "Pineapple",
+        "Golf ball"
+      ],
+      [
+        "Miniature iceberg"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-cutting-the-circle",
+    "text": "Name something that is usually made round by cutting a circle out of a larger sheet.",
+    "tiers": [
+      [
+        "Cookie|Biscuit",
+        "Pizza dough",
+        "Pie crust"
+      ],
+      [
+        "Coaster",
+        "Washer"
+      ],
+      [
+        "Gasket",
+        "Leather patch",
+        "Paper confetti"
+      ],
+      [
+        "Tortilla",
+        "Felt pad",
+        "Contact-paper liner",
+        "Ceramic tile disc"
+      ],
+      [
+        "Glass lens blank",
+        "Bookbinding cloth patch",
+        "Drumhead membrane"
+      ],
+      [
+        "Shim made with a hollow punch"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-ink-alternatives",
+    "text": "Name something other than ink that can leave a deliberate mark on white paper.",
+    "tiers": [
+      [
+        "Pencil graphite|Graphite",
+        "Crayon wax|Crayon",
+        "Paint"
+      ],
+      [
+        "Charcoal",
+        "Coffee"
+      ],
+      [
+        "Chalk",
+        "Pastel",
+        "Tea"
+      ],
+      [
+        "Soot",
+        "Beet juice|Beetroot juice",
+        "Berry juice",
+        "Red ochre"
+      ],
+      [
+        "Turmeric",
+        "Leaf rubbing pigment",
+        "Oil"
+      ],
+      [
+        "Silverpoint"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-holes-in-a-row",
+    "text": "Name something with an evenly spaced row of holes.",
+    "tiers": [
+      [
+        "Belt",
+        "Notebook paper|Loose-leaf paper",
+        "Pegboard"
+      ],
+      [
+        "Leather watch strap",
+        "Shower curtain"
+      ],
+      [
+        "Film strip",
+        "Recorder",
+        "Perfboard"
+      ],
+      [
+        "Cribbage board",
+        "Piano roll",
+        "Drainage channel cover",
+        "Perforated metal strap"
+      ],
+      [
+        "Lacing card",
+        "Buttonhole tape",
+        "Perforated train ticket roll"
+      ],
+      [
+        "Jacquard punch card"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-food-with-pockets",
+    "text": "Name a food with a natural or baked-in space that people often stuff.",
+    "tiers": [
+      [
+        "Pita|Pita bread",
+        "Bell pepper|Capsicum",
+        "Turkey"
+      ],
+      [
+        "Baked potato|Jacket potato",
+        "Chicken"
+      ],
+      [
+        "Mushroom cap",
+        "Eggplant|Aubergine",
+        "Tomato"
+      ],
+      [
+        "Pattypan squash",
+        "Zucchini|Courgette",
+        "Cabbage roll wrapper",
+        "Large pasta shell|Conchiglioni"
+      ],
+      [
+        "Squid tube",
+        "Pumpkin",
+        "Artichoke base"
+      ],
+      [
+        "Chayote shell"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-cut-without-a-knife",
+    "text": "Name something you might use in a kitchen to cut food without a knife.",
+    "tiers": [
+      [
+        "Scissors|Kitchen shears",
+        "Pizza wheel|Pizza cutter",
+        "Cookie cutter"
+      ],
+      [
+        "Dental floss",
+        "Cheese wire"
+      ],
+      [
+        "Pastry wheel",
+        "Egg slicer",
+        "Bench scraper"
+      ],
+      [
+        "Apple corer",
+        "Pasta cutter",
+        "Mandoline",
+        "Wire butter slicer"
+      ],
+      [
+        "Ravioli stamp",
+        "Pineapple corer",
+        "Egg topper"
+      ],
+      [
+        "Udon dough cutter"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-both-hot-and-cold",
+    "text": "Name something people commonly drink both hot and cold.",
+    "tiers": [
+      [
+        "Tea",
+        "Coffee",
+        "Milk"
+      ],
+      [
+        "Chocolate milk|Hot chocolate|Cocoa",
+        "Apple cider"
+      ],
+      [
+        "Water",
+        "Sake",
+        "Soy milk"
+      ],
+      [
+        "Lemon and honey drink",
+        "Kombucha",
+        "Spiced wine|Mulled wine",
+        "Barley tea|Mugicha"
+      ],
+      [
+        "Horchata",
+        "Mate|Yerba mate",
+        "Kefir"
+      ],
+      [
+        "Salep"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-music-through-a-tube",
+    "text": "Name a musical instrument you play by blowing air into it.",
+    "tiers": [
+      [
+        "Flute",
+        "Trumpet",
+        "Clarinet"
+      ],
+      [
+        "Trombone",
+        "Saxophone|Sax"
+      ],
+      [
+        "Oboe",
+        "Recorder",
+        "French horn"
+      ],
+      [
+        "Bassoon",
+        "Tuba",
+        "Cor anglais|English horn",
+        "Ocarina"
+      ],
+      [
+        "Cornett",
+        "Didgeridoo",
+        "Shakuhachi"
+      ],
+      [
+        "Serpent"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-under-the-lid",
+    "text": "Name something sold in a small container meant to be opened and closed many times.",
+    "tiers": [
+      [
+        "Lip balm",
+        "Spices",
+        "Vitamins"
+      ],
+      [
+        "Dental floss",
+        "Hand cream"
+      ],
+      [
+        "Sewing needles",
+        "Snuff",
+        "Watercolour pan set"
+      ],
+      [
+        "Paper clips",
+        "Face powder",
+        "Calligraphy nibs",
+        "Collector coin capsule"
+      ],
+      [
+        "Stamp pad",
+        "Chalk line powder",
+        "Leather dye"
+      ],
+      [
+        "Watchmaker's oil"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-erasable-surface",
+    "text": "Name a surface made so that writing can be removed and replaced.",
+    "tiers": [
+      [
+        "Whiteboard",
+        "Chalkboard|Blackboard",
+        "Paper"
+      ],
+      [
+        "Glass board",
+        "Dry-erase calendar"
+      ],
+      [
+        "Magic slate",
+        "Reusable notebook",
+        "Laminated menu"
+      ],
+      [
+        "Clipboard with a dry-erase cover",
+        "Wax tablet",
+        "Label holder",
+        "Acrylic writing sheet"
+      ],
+      [
+        "Coach's tactics board",
+        "Magnetic drawing board",
+        "Menu slate"
+      ],
+      [
+        "Waxed drafting film"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-soft-padded-edge",
+    "text": "Name something padded so that bumping into it hurts less.",
+    "tiers": [
+      [
+        "Gym mat",
+        "Boxing glove",
+        "Helmet"
+      ],
+      [
+        "Crib rail cover",
+        "Furniture corner guard"
+      ],
+      [
+        "Sports goalpost",
+        "Stadium wall",
+        "Car dashboard"
+      ],
+      [
+        "Wheelchair armrest",
+        "Headboard",
+        "Protective bumper rail",
+        "Padded door stop"
+      ],
+      [
+        "Padded bed rail",
+        "Rugby post protector",
+        "Wrestling turnbuckle pad"
+      ],
+      [
+        "Saddle rack padding"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-shadow-by-design",
+    "text": "Name something people put up to make shade outdoors.",
+    "tiers": [
+      [
+        "Umbrella|Parasol",
+        "Tent",
+        "Awning"
+      ],
+      [
+        "Shade sail",
+        "Pergola"
+      ],
+      [
+        "Gazebo",
+        "Canopy",
+        "Beach shelter"
+      ],
+      [
+        "Trellis supporting vines",
+        "Outdoor blind",
+        "Lattice screen",
+        "Camouflage netting"
+      ],
+      [
+        "Cabanas|Cabana",
+        "Reed shade mat",
+        "Arbor|Arbour"
+      ],
+      [
+        "Ramadas|Ramada"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-moving-air-without-wall",
+    "text": "Name something that can tell you which way the wind is blowing.",
+    "tiers": [
+      [
+        "Flag",
+        "Windsock",
+        "Weather vane|Wind vane"
+      ],
+      [
+        "Smoke",
+        "Trees"
+      ],
+      [
+        "Ripples on water",
+        "Loose ribbon|Streamer",
+        "Wind indicator on a sailboat|Telltale"
+      ],
+      [
+        "Dry grass clippings",
+        "Floating bubbles",
+        "Dust",
+        "Flour tossed in the air"
+      ],
+      [
+        "Wind-blown snow",
+        "Compass and wind ribbon",
+        "Kite"
+      ],
+      [
+        "Anemometer with a vane"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-fit-for-a-wax-seal",
+    "text": "Name something that has traditionally been sealed with a dab or coating of wax.",
+    "tiers": [
+      [
+        "Envelope|Letter",
+        "Wine bottle",
+        "Jam pot"
+      ],
+      [
+        "Diploma",
+        "Legal document"
+      ],
+      [
+        "Cheese wheel",
+        "Letter of marque",
+        "Corked perfume bottle"
+      ],
+      [
+        "Diplomatic pouch",
+        "Honeycomb cell",
+        "Matchbox for waterproof matches",
+        "Bottle of ink"
+      ],
+      [
+        "Ballot envelope",
+        "Liquor bottle",
+        "Deed"
+      ],
+      [
+        "Apothecary vial"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-goes-under-pressure",
+    "text": "Name something people often inflate with air before using it.",
+    "tiers": [
+      [
+        "Balloon",
+        "Tyre|Tire",
+        "Ball"
+      ],
+      [
+        "Air mattress|Air bed",
+        "Paddling pool|Kiddie pool"
+      ],
+      [
+        "Raft",
+        "Beach ball",
+        "Bicycle inner tube"
+      ],
+      [
+        "Exercise ball",
+        "Inflatable kayak",
+        "Pool ring",
+        "Inflatable fender|Boat fender"
+      ],
+      [
+        "Air track mat",
+        "Support cushion",
+        "Rescue lifting bag"
+      ],
+      [
+        "Pneumatic splint"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-draws-a-circle",
+    "text": "Name something you could trace around to draw a circle on paper.",
+    "tiers": [
+      [
+        "Coin",
+        "Cup",
+        "Plate"
+      ],
+      [
+        "Jar lid",
+        "Roll of tape"
+      ],
+      [
+        "Ring",
+        "Bottle cap",
+        "Bowl"
+      ],
+      [
+        "Hula hoop",
+        "Cake tin",
+        "Button",
+        "Spectacle lens|Glasses lens"
+      ],
+      [
+        "Sewing bobbin",
+        "Puck",
+        "Lens cap"
+      ],
+      [
+        "Embroidery hoop"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-strapped-to-a-roof",
+    "text": "Name something that can be carried on a car's roof rack.",
+    "tiers": [
+      [
+        "Bicycle|Bike",
+        "Kayak",
+        "Luggage"
+      ],
+      [
+        "Surfboard",
+        "Roof cargo box"
+      ],
+      [
+        "Canoe",
+        "Skis",
+        "Snowboard"
+      ],
+      [
+        "Ladder",
+        "Roof tent",
+        "Fishing rods",
+        "Christmas tree"
+      ],
+      [
+        "Flat-packed furniture",
+        "Stand-up paddleboard|SUP",
+        "Timber"
+      ],
+      [
+        "Hang glider"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-removes-seeds",
+    "text": "Name something you might remove the seeds from before you eat or cook it.",
+    "tiers": [
+      [
+        "Watermelon",
+        "Apple",
+        "Bell pepper|Capsicum"
+      ],
+      [
+        "Chilli|Chili",
+        "Pumpkin"
+      ],
+      [
+        "Grapes",
+        "Papaya",
+        "Squash"
+      ],
+      [
+        "Pomegranate",
+        "Cucumber",
+        "Guava",
+        "Passion fruit"
+      ],
+      [
+        "Winter melon",
+        "Persimmon",
+        "Tamarind"
+      ],
+      [
+        "Cherimoya"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-bridge-without-wood",
+    "text": "Name a material a permanent bridge could be built from other than wood.",
+    "tiers": [
+      [
+        "Steel",
+        "Concrete",
+        "Stone"
+      ],
+      [
+        "Iron",
+        "Brick"
+      ],
+      [
+        "Aluminium|Aluminum",
+        "Reinforced concrete",
+        "Carbon fibre|Carbon fiber"
+      ],
+      [
+        "Masonry blocks",
+        "Prestressed concrete",
+        "Weathering steel",
+        "Cast iron"
+      ],
+      [
+        "Wrought iron",
+        "Steel rope",
+        "Glass fibre composite|Fiberglass composite"
+      ],
+      [
+        "Basalt fibre composite|Basalt fiber composite"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-book-with-no-story",
+    "text": "Name a kind of book you might flip through to look up a single thing.",
+    "tiers": [
+      [
+        "Dictionary",
+        "Cookbook|Recipe book",
+        "Atlas"
+      ],
+      [
+        "Phone book|Telephone directory",
+        "Thesaurus"
+      ],
+      [
+        "Encyclopedia",
+        "Field guide",
+        "Calendar"
+      ],
+      [
+        "Part catalogue|Parts catalog",
+        "Road map book",
+        "Medication handbook",
+        "Bird identification guide"
+      ],
+      [
+        "Almanac",
+        "Gardening reference",
+        "Museum catalogue"
+      ],
+      [
+        "Concordance"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-come-with-a-lining",
+    "text": "Name something often made with a removable or separate lining.",
+    "tiers": [
+      [
+        "Coat|Jacket",
+        "Bag",
+        "Curtain"
+      ],
+      [
+        "Helmet",
+        "Sleeping bag"
+      ],
+      [
+        "Ski boot",
+        "Makeup case",
+        "Suitcase"
+      ],
+      [
+        "Rubbish bin|Trash can",
+        "Basket",
+        "Pool",
+        "Motorcycle jacket"
+      ],
+      [
+        "Drawer",
+        "Oven tray",
+        "Desk mat"
+      ],
+      [
+        "Camera dry box"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-leaks-by-design",
+    "text": "Name something that is designed to let water drain out through holes.",
+    "tiers": [
+      [
+        "Colander|Strainer",
+        "Sink drain",
+        "Flower pot"
+      ],
+      [
+        "Sieve",
+        "Soap dish"
+      ],
+      [
+        "Salad spinner basket",
+        "Shower caddy",
+        "Dish rack"
+      ],
+      [
+        "Scupper",
+        "Perforated food tray",
+        "Umbrella stand",
+        "Plant nursery tray"
+      ],
+      [
+        "Bait bucket",
+        "Raised garden bed",
+        "Pasta insert"
+      ],
+      [
+        "Drainage geocell"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-work-with-a-mirror",
+    "text": "Name a job that commonly uses a mirror to do part of its work.",
+    "tiers": [
+      [
+        "Hairdresser|Hair stylist",
+        "Dentist",
+        "Makeup artist"
+      ],
+      [
+        "Barber",
+        "Optometrist"
+      ],
+      [
+        "Driver",
+        "Dancer",
+        "Tailor"
+      ],
+      [
+        "Plumber",
+        "Mechanic",
+        "Perfume counter assistant",
+        "Driving instructor"
+      ],
+      [
+        "Stage actor",
+        "Tattoo artist",
+        "Fireplace inspector"
+      ],
+      [
+        "Telescope technician"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-pack-for-the-sea",
+    "text": "Name something a first-time snorkeller might bring to the water.",
+    "tiers": [
+      [
+        "Mask",
+        "Snorkel",
+        "Fins|Flippers"
+      ],
+      [
+        "Sunscreen",
+        "Wetsuit"
+      ],
+      [
+        "Towel",
+        "Waterproof phone pouch",
+        "Rash guard|Rash vest"
+      ],
+      [
+        "Reef shoes|Water shoes",
+        "Swim buoy",
+        "Dry bag",
+        "Swim cap"
+      ],
+      [
+        "Defogger",
+        "Mesh gear bag",
+        "Dive flag"
+      ],
+      [
+        "Snorkel vest"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-pressed-for-oil",
+    "text": "Name a plant seed, nut, or fruit commonly pressed to make cooking oil.",
+    "tiers": [
+      [
+        "Olive",
+        "Sunflower seed",
+        "Coconut"
+      ],
+      [
+        "Avocado",
+        "Peanut|Groundnut"
+      ],
+      [
+        "Sesame seed",
+        "Rapeseed|Canola",
+        "Soybean"
+      ],
+      [
+        "Grapeseed",
+        "Walnut",
+        "Corn germ|Maize germ",
+        "Hemp seed"
+      ],
+      [
+        "Rice bran",
+        "Pumpkin seed",
+        "Mustard seed"
+      ],
+      [
+        "Camelina seed"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-never-whole-in-a-salad",
+    "text": "Name a vegetable that people often shred for a salad.",
+    "tiers": [
+      [
+        "Cabbage",
+        "Carrot",
+        "Lettuce"
+      ],
+      [
+        "Beet|Beetroot",
+        "Kale"
+      ],
+      [
+        "Jicama",
+        "Kohlrabi",
+        "Brussels sprouts"
+      ],
+      [
+        "Daikon",
+        "Fennel",
+        "Celeriac",
+        "Snow pea"
+      ],
+      [
+        "Mustard greens",
+        "Belgian endive",
+        "Collard greens"
+      ],
+      [
+        "Green papaya|Unripe papaya"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-painted-outside",
+    "text": "Name a language that is commonly written from right to left.",
+    "tiers": [
+      [
+        "Arabic",
+        "Hebrew"
+      ],
+      [
+        "Persian|Farsi",
+        "Urdu"
+      ],
+      [
+        "Yiddish",
+        "Pashto"
+      ],
+      [
+        "Kurdish Sorani|Sorani",
+        "Sindhi"
+      ],
+      [
+        "Uyghur|Uighur",
+        "Kashmiri",
+        "Balochi"
+      ],
+      [
+        "Thaana-script Dhivehi|Dhivehi|Maldivian"
+      ]
+    ]
+  },
+  {
+    "id": "gen2-strange-fingertips",
+    "text": "Name an activity for which people deliberately cover only one or a few fingertips.",
+    "tiers": [
+      [
+        "Sewing",
+        "Finger knitting",
+        "Guitar playing"
+      ],
+      [
+        "Climbing",
+        "Handling paper"
+      ],
+      [
+        "Fly fishing",
+        "Archery",
+        "Playing the banjo"
+      ],
+      [
+        "Glassworking",
+        "Quilting",
+        "Pottery trimming",
+        "Plucking a harp with picks"
+      ],
+      [
+        "Hand stitching leather",
+        "Cross-stitching",
+        "Using a hot glue gun"
+      ],
+      [
+        "Counting banknotes"
+      ]
+    ]
+  }
+]
