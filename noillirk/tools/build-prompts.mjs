@@ -1,16 +1,11 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import originalPrompts from '../prompts.js';
 import { normaliseAnswer } from '../answers.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
 const contentDir = join(root, 'content');
-
-function loadJson(name) {
-  return JSON.parse(readFileSync(join(contentDir, name), 'utf8'));
-}
 
 const VALID_DIFFICULTIES = new Set(['very easy', 'easy', 'medium', 'hard', 'very hard']);
 
@@ -56,30 +51,12 @@ function cleanPrompt(p) {
   return out;
 }
 
-const existing1 = loadJson('existing-1.json');
-const existing2 = loadJson('existing-2.json');
-const newWork = loadJson('new-work.json');
-const newClassic1 = loadJson('new-classic-1.json');
-const newClassic2 = loadJson('new-classic-2.json');
-
-// Keep original indices 70..209 (anything not already in existing-1/2)
-const replacedOldIds = new Set(originalPrompts.slice(0, 70).map(p => p.id));
-const remainingOriginal = originalPrompts.filter(p => !replacedOldIds.has(p.id));
-
-const combined = [
-  ...existing1,
-  ...existing2,
-  ...remainingOriginal,
-  ...newWork,
-  ...newClassic1,
-  ...newClassic2,
-];
-
+const source = JSON.parse(readFileSync(join(contentDir, 'all-prompts.json'), 'utf8'));
 const seenIds = new Set();
 const seenTexts = new Set();
 const finalPrompts = [];
 
-for (const raw of combined) {
+for (const raw of source) {
   if (!raw?.id || !raw?.text || !Array.isArray(raw.answers) || raw.answers.length !== 9) continue;
   const textKey = raw.text.trim().toLowerCase();
   if (seenIds.has(raw.id) || seenTexts.has(textKey)) continue;
@@ -89,7 +66,7 @@ for (const raw of combined) {
 }
 
 const outPath = join(root, 'prompts.js');
-writeFileSync(outPath, `export default ${JSON.stringify(finalPrompts, null, 2)};\n`);
+writeFileSync(outPath, `export default ${JSON.stringify(finalPrompts)};\n`);
 
 const withOffBoard = finalPrompts.filter(p => p.offBoard).length;
 const totalAnswers = finalPrompts.reduce((sum, p) => {

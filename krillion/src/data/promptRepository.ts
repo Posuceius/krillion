@@ -71,6 +71,16 @@ function buildShardIndex(entries: RawEntry[], { formLevel, lexicalOnly }: Prompt
   const exactMap = new Map<string, IndexedEntry>();
   const aliasMap = new Map<string, IndexedEntry>();
 
+  // Pass 1: exact canonical normalized forms always take priority over heuristic inflections
+  for (let rank = 0; rank < entries.length; rank++) {
+    const [canonical, tierIdx] = entries[rank];
+    const cnorm = normalizeAnswer(canonical);
+    if (cnorm && !exactMap.has(cnorm)) {
+      exactMap.set(cnorm, { rank, canonical, tierIdx });
+    }
+  }
+
+  // Pass 2: plural, article, Roman-numeral, abbreviation, and alias forms
   for (let rank = 0; rank < entries.length; rank++) {
     const [canonical, tierIdx, extraForms] = entries[rank];
     const item: IndexedEntry = { rank, canonical, tierIdx };
@@ -265,8 +275,20 @@ export async function matchPromptAnswerRemote(
   const norm = normalizeAnswer(rawInput);
   if (!norm) return noEchoResult(rawInput);
 
-  const candidates = generateQueryCandidates(rawInput, meta.lexicalOnly ? 0 : meta.formLevel);
   const idx = await getNormalIndex(meta);
+
+  const directExact = idx.exactMap.get(norm);
+  if (directExact) {
+    const kind = normalizeAnswer(directExact.canonical) === norm ? 'exact' : 'alias';
+    return buildAcceptedResult(kind, rawInput, directExact.canonical, directExact.tierIdx, false);
+  }
+  const directAlias = idx.aliasMap.get(norm);
+  if (directAlias) {
+    return buildAcceptedResult('alias', rawInput, directAlias.canonical, directAlias.tierIdx, false);
+  }
+
+  const candidates = generateQueryCandidates(rawInput, meta.lexicalOnly ? 0 : meta.formLevel);
+
   const exactHit = pickBestHit(candidates, (candidate) => idx.exactMap.get(candidate));
   if (exactHit) {
     const kind = normalizeAnswer(exactHit.canonical) === norm ? 'exact' : 'alias';

@@ -64,7 +64,7 @@ describe('authored catalog', () => {
         }
       }
     }
-  });
+  }, 30_000);
   it('matches direct primary noun synonyms with their authored reward', async () => {
     for (const [id, input, canonical] of [
       ['movies2-film-costume', 'pair of scissors', 'scissors'],

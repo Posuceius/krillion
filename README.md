@@ -4,14 +4,14 @@ A 100% static single-player build of **Noillirk** and **Krillion** behind one sh
 
 ## What's Included
 
-- **Noillirk (Full Solo Rules Parity + Pixel Art & Effects)**:
-  - **331 original survey prompts** (**47 consecutive non-repeating days** in Daily Climb, 9,724 total answer groups across board places 1-9 and off-board tiers `Kite`, `Treetop`, `Grounded`).
+- **Noillirk (Live Visual & Solo Rules Parity)**:
+  - **331 original survey prompts** (**47 consecutive non-repeating days** in Daily Climb, **55,505 distinct answer groups / 115,267 recognized forms** across board places 1-9 and off-board tiers `Kite`, `Treetop`, `Grounded`).
   - **Exact 6-tier scoring**: Sky High (100, #1), Jet Stream (64, #2-#4), Cloud Nine (32, #5-#9), Kite (16), Treetop (8), Grounded (4), No Lift (0). Off-board answers cap at Cloud Nine.
   - **Modes**: **Daily Climb** (7 prompts, midnight UTC reset, numbered from 2026-09-27, save/resume & View results), **Classic** (7 prompts, non-repeating until the whole bank is played), **Endless** (3 balloons, miss/pass pops 1, Sky High restores 1 up to 3).
   - **Real-sky altitude & milestone facts**: 0m forest pond -> Everest (8,849m @ 514 pts) -> 14 km perfect Classic (700 pts) -> Karman line (100 km @ 1,800 pts) -> Moon -> solar system -> Milky Way -> observable universe (46.5B ly @ 16,000 pts) -> googol light years (35,500 pts) and beyond.
-  - **Feathers & Shop**: 10 feathers per point climbed, **34 original pixel-art avatars** (starter Pink Krill, 32 purchasable avatars across all 8 rarities, plus multiplayer-locked Red Balloon), animated canvas sky, balloon pop/restore effects, tier celebration particles, procedural Web Audio SFX, dark mode, two-press Quit (`Sure?`), 3s count-in, 25s timer turning orange at <=10s, auto-submit on timeout, and spoiler-free Share.
+  - **Live-parity pixel art, animations & Shop**: Bayer-dithered sunlit redwood forest clearing to canopy, clouds, mountain ridges, sunset, aurora, curved Earth horizon, and deep space; tier-scaled krill ascending animation with live answer pill and sparkle/wind wake; `VT323` dark-navy HUD with CRT scanlines, 4-edge vignette, 7-segment progress tracker, right-edge altitude gauge, left parallax ruler, conic-gradient timer ring, 6-pip tier reveal with custom pixel emblems, 6-tier expandable End Summary, and in-frame Shop over the pond with **34 pixel-art avatars** (10 feathers per point climbed), Web Audio SFX, dark mode toggle, two-press Quit (`Sure?`), and spoiler-free Share.
 - **Krillion (Side-by-Side)**:
-  - **365 original trivia prompts** (**52 consecutive non-repeating days**, **16,085 answer entries** across General, Geography, Movies, Sports, and Words), Daily Dive, Archive, Unlimited, and 4 themed packs.
+  - **365 original trivia prompts** (**52 consecutive non-repeating days**, **68,774 answer entries** across General, Geography, Movies, Sports, and Words), Daily Dive, Archive, Unlimited, and 4 themed packs.
 - **Offline + Optional Local LLM Verification**:
   - Generous offline matching (typos, plurals, filler words, WordNet synonyms, off-board banks).
   - Unlisted answers can optionally be sent to your workplace LLM endpoint via build-time / GitLab CI variables.

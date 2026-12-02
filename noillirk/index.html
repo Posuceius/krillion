@@ -3,135 +3,291 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101e31">
+  <meta name="theme-color" content="#050a14">
   <title>Noillirk - the most common answer climbs highest</title>
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <canvas id="sky-canvas" class="sky-canvas" aria-hidden="true"></canvas>
-
-  <main class="page">
-    <header class="topbar">
-      <div class="topbar-left">
-        <a class="nav-pill" href="../">All games</a>
-        <div class="purse-pill" title="A feather for every metre you climb">
-          <span aria-hidden="true">🪶</span>
-          <span id="feather-count">0</span>
-          <span id="feather-pop" class="feather-pop" hidden></span>
-        </div>
-        <button id="shop-btn" class="nav-pill" type="button">Shop</button>
-      </div>
-      <div class="topbar-right">
-        <button id="sound-toggle" class="icon-btn" type="button" aria-label="Toggle sound" title="Toggle sound">🔊</button>
-        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
-        <button id="quit-btn" class="quit-btn" type="button" hidden>Quit</button>
-      </div>
-    </header>
-
-    <div id="hud-bar" class="hud-bar" hidden>
-      <span id="hud-progress" class="hud-chip"></span>
-      <span id="hud-altitude" class="hud-chip hud-strong">0m</span>
-      <span id="hud-score" class="hud-chip">0 pts</span>
-      <span id="hud-balloons" class="hud-chip hud-balloons" hidden aria-label="Balloons remaining"></span>
+  <header class="shell-bar">
+    <div class="shell-left">
+      <a class="shell-brand" href="../">
+        <span class="shell-logo" aria-hidden="true"></span>
+        <strong>Daily Games</strong>
+      </a>
+      <span class="shell-sep" aria-hidden="true">/</span>
+      <span class="shell-title">Noillirk</span>
+      <span class="shell-tagline">the most common answer climbs highest</span>
     </div>
+    <div class="shell-right">
+      <button id="theme-toggle" class="shell-pill" type="button" aria-label="Toggle dark mode">
+        <span id="theme-toggle-icon" aria-hidden="true">☾</span>
+        <span id="theme-toggle-label">Enable dark mode</span>
+      </button>
+      <a class="shell-pill" href="../">All games</a>
+    </div>
+  </header>
 
-    <div id="fact-toast" class="fact-toast" role="status" aria-live="polite" hidden></div>
+  <main class="shell-main">
+    <div id="noillirk-root" class="unlimited noillirk">
+      <canvas id="sky-canvas" class="nk-ocean" aria-hidden="true"></canvas>
 
-    <section id="welcome" class="panel welcome-panel" aria-labelledby="welcome-title">
-      <p class="kicker">NOILLIRK</p>
-      <h1 id="welcome-title" class="wordmark">The Daily Climb</h1>
-      <p id="mode-subtitle" class="subtitle"></p>
-
-      <div class="mode-tabs" role="tablist" aria-label="Game mode">
-        <button id="tab-daily" class="mode-tab is-active" role="tab" aria-selected="true" type="button" data-mode="daily">Daily</button>
-        <button id="tab-classic" class="mode-tab" role="tab" aria-selected="false" type="button" data-mode="classic">Classic</button>
-        <button id="tab-endless" class="mode-tab" role="tab" aria-selected="false" type="button" data-mode="endless">Endless</button>
+      <div id="nk-lens" class="nk-lens" aria-hidden="true">
+        <span class="nk-lens-t"></span>
+        <span class="nk-lens-r"></span>
+        <span class="nk-lens-b"></span>
+        <span class="nk-lens-l"></span>
       </div>
 
-      <p id="mode-desc" class="mode-desc"></p>
+      <div id="nk-dim" class="nk-dim" data-on="off" aria-hidden="true"></div>
 
-      <button id="begin-btn" class="primary begin-btn" type="button">▲ Begin ascent</button>
-
-      <p id="daily-countdown" class="meta-line"></p>
-      <p id="best-classic" class="meta-line"></p>
-      <p class="save-note">Progress and feathers are saved in this browser.</p>
-    </section>
-
-    <section id="game" class="game-screen" hidden aria-label="Noillirk climb">
-      <div class="prompt-stage">
-        <div class="prompt-card">
-          <span id="question-difficulty" class="difficulty-badge" hidden></span>
-          <h2 id="question" class="question" tabindex="-1"></h2>
-        </div>
-        <div id="ready" class="ready-count" role="status" hidden>3</div>
+      <div id="nk-ruler" class="nk-ruler" hidden aria-hidden="true">
+        <div id="nk-ruler-track" class="nk-ruler-track"></div>
       </div>
 
-      <div class="answer-tray">
-        <form id="guess-form" hidden>
-          <label class="sr-only" for="guess">Your answer</label>
-          <p id="retry-message" class="retry-message" role="status" hidden></p>
-          <div class="input-row">
-            <div id="timer" class="timer" role="timer" aria-label="Time remaining" aria-live="off">
-              <span id="timer-value">25</span>
-              <span class="sr-only"> seconds remaining</span>
-            </div>
-            <input id="guess" name="guess" placeholder="What would most people say?" autocomplete="off" maxlength="120">
-            <button id="climb" type="submit" class="climb-button">Climb</button>
-            <button id="pass" class="pass-button" type="button">Pass</button>
-          </div>
-        </form>
-
-        <div id="result" class="result-card" hidden>
-          <div class="result-head" role="status" aria-live="polite">
-            <span id="award-tier" class="tier-pill"></span>
-            <h3 id="award-answer" class="award-answer"></h3>
-            <p id="feedback" class="feedback"></p>
-            <div class="award-metrics">
-              <span id="award-altitude"></span>
-              <span id="award-feathers" class="feathers-gain"></span>
-            </div>
-          </div>
-          <details id="board-details" class="board-details">
-            <summary>Show the board (top 9)</summary>
-            <ol id="answers" class="answers-list"></ol>
-          </details>
-          <div class="result-actions">
-            <button id="next" class="primary" type="button">Next</button>
-          </div>
+      <div id="nk-gauge" class="nk-gauge" hidden aria-hidden="true">
+        <div class="nk-gauge-rail"></div>
+        <div id="nk-gauge-ticks" class="nk-gauge-ticks"></div>
+        <div id="nk-gauge-you" class="nk-gauge-you">
+          <span id="nk-gauge-val" class="nk-gauge-val">0m</span>
+          <span class="nk-gauge-tri">◂</span>
         </div>
       </div>
-    </section>
 
-    <section id="finish" class="panel finish-panel" hidden aria-labelledby="finish-title">
-      <p id="finish-mode" class="kicker"></p>
-      <h1 id="finish-title" class="final-altitude" tabindex="-1"></h1>
-      <p id="finish-stats" class="finish-stats"></p>
-      <p id="finish-perfect" class="perfect-banner" hidden>Perfect climb. Every answer was the top answer.</p>
-      <p id="finish-detail" class="meta-line"></p>
+      <div id="fact-toast" class="nk-fact-toast" role="status" aria-live="polite" hidden></div>
+      <div id="answer-tag" class="nk-answer-tag" aria-hidden="true" hidden></div>
 
-      <ol id="breakdown" class="breakdown-list"></ol>
+      <!-- LANDING / MENU SCREEN -->
+      <section id="welcome" class="nk-screen nk-welcome" aria-labelledby="welcome-title">
+        <div class="nk-corners">
+          <div class="nk-wallet">
+            <div class="nk-purse" title="A feather for every metre you climb">
+              <span id="purse-feather-ico"></span>
+              <span id="feather-count" class="nk-purse-num">0</span>
+              <span id="feather-pop" class="nk-feather-pop" hidden></span>
+            </div>
+            <button id="shop-btn" class="nk-wallet-shop" type="button">
+              <span id="shop-bag-ico"></span>
+              <span>SHOP</span>
+            </button>
+          </div>
+          <button id="sound-toggle-menu" class="nk-key nk-icon-key" type="button" aria-label="Toggle sound" title="Toggle sound"></button>
+        </div>
 
-      <div class="finish-actions">
-        <button id="share-btn" class="primary" type="button">Share</button>
-        <button id="again-btn" class="secondary" type="button">Play again</button>
-        <button id="menu-btn" class="secondary" type="button">Menu</button>
-      </div>
-      <p id="share-status" class="share-status" role="status" hidden></p>
-    </section>
+        <div class="nk-brand">
+          <h1 id="welcome-title" class="nk-title" aria-label="NOILLIRK">
+            <span class="nk-title-edge" aria-hidden="true">NOILLIRK</span>
+            <span class="nk-title-face">NOILLIRK</span>
+            <span class="nk-title-strays" aria-hidden="true">
+              <i class="nk-title-stray s1"></i>
+              <i class="nk-title-stray s2"></i>
+              <i class="nk-title-stray s3"></i>
+            </span>
+          </h1>
+          <p id="mode-subtitle" class="nk-tagline">THE DAILY CLIMB · NO. 1</p>
+          <p class="nk-site">OFFLINE EDITION · FULL SURVEY BANK</p>
+        </div>
+
+        <div class="nk-dock">
+          <div id="save-popover" class="nk-save-popover" hidden role="region" aria-label="Save progress info">
+            <p>You're playing offline in this browser, so your progress, feathers and unlocked avatars are stored locally on this device.</p>
+            <div class="nk-save-actions">
+              <button id="save-popover-close" class="nk-key" data-tone="cyan" type="button">GOT IT</button>
+            </div>
+          </div>
+
+          <button id="save-info-btn" class="nk-save-btn" type="button" aria-expanded="false">
+            <span id="save-info-ico"></span>
+            <span>SAVE YOUR PROGRESS</span>
+          </button>
+
+          <div class="nk-modes" role="tablist" aria-label="Game mode">
+            <button id="tab-daily" class="nk-key nk-mode-btn" role="tab" aria-selected="true" data-tone="cyan" type="button" data-mode="daily">DAILY</button>
+            <button id="tab-classic" class="nk-key nk-mode-btn" role="tab" aria-selected="false" type="button" data-mode="classic">CLASSIC</button>
+            <button id="tab-endless" class="nk-key nk-mode-btn" role="tab" aria-selected="false" type="button" data-mode="endless">ENDLESS</button>
+          </div>
+
+          <button id="begin-btn" class="nk-key nk-begin" data-tone="pink" type="button">▲ BEGIN ASCENT ▲</button>
+
+          <p id="mode-desc" class="nk-mode-desc"></p>
+          <p id="dock-meta" class="nk-meta"></p>
+        </div>
+      </section>
+
+      <!-- ACTIVE GAMEPLAY & REVEAL SCREEN -->
+      <section id="game" class="nk-screen nk-game" hidden aria-label="Noillirk climb">
+        <div id="hud-bar" class="nk-hud">
+          <div class="nk-pill nk-pill-alt">
+            <span class="nk-pill-label">ALTITUDE</span>
+            <span id="hud-altitude" class="nk-pill-val">0m</span>
+            <span id="hud-balloons" class="nk-hud-balloons" hidden aria-label="Balloons remaining"></span>
+          </div>
+
+          <div class="nk-pill nk-pill-track">
+            <div id="hud-segs" class="nk-segs" aria-hidden="true"></div>
+            <span id="hud-progress" class="nk-pill-track-label">PROMPT 1 OF 7</span>
+          </div>
+
+          <div class="nk-hud-right">
+            <button id="sound-toggle-game" class="nk-key nk-icon-key" type="button" aria-label="Toggle sound" title="Toggle sound"></button>
+            <button id="quit-btn" class="nk-key nk-quit-btn" type="button">QUIT</button>
+          </div>
+        </div>
+
+        <div id="prompt-stage" class="nk-prompt-stage">
+          <div id="prompt-card" class="nk-card">
+            <span id="question-difficulty" class="nk-eyebrow" hidden></span>
+            <h2 id="question" class="nk-prompt" tabindex="-1"></h2>
+            <p class="nk-card-foot">▲ common answers climb higher ▲</p>
+          </div>
+        </div>
+
+        <!-- TIER REVEAL OVERLAY -->
+        <div id="result" class="nk-reveal" hidden>
+          <div class="nk-reveal-body" role="status" aria-live="polite">
+            <div class="nk-reveal-emblem">
+              <span id="reveal-bloom" class="nk-reveal-bloom" aria-hidden="true"></span>
+              <span id="reveal-icon" class="nk-reveal-icon"></span>
+            </div>
+            <h3 id="award-tier" class="nk-reveal-tier"></h3>
+            <div class="nk-meter" aria-hidden="true">
+              <span class="nk-meter-end">RARE</span>
+              <div id="reveal-pips" class="nk-pips"></div>
+              <span class="nk-meter-end">COMMON</span>
+            </div>
+            <p id="award-answer" class="nk-reveal-answer"></p>
+            <p id="reveal-metrics" class="nk-reveal-metrics"></p>
+            <p id="feedback" class="nk-reveal-blurb"></p>
+          </div>
+
+          <div class="nk-reveal-foot">
+            <p class="nk-site nk-site-mini">OFFLINE EDITION · FULL SURVEY BANK</p>
+            <button id="next" class="nk-key nk-next-btn" data-tone="pink" type="button">NEXT ▸</button>
+          </div>
+        </div>
+
+        <!-- BOTTOM BAR: COUNT-IN OR INPUT -->
+        <div id="bottom-tray" class="nk-bottom-tray">
+          <p class="nk-site nk-site-mini">OFFLINE EDITION · FULL SURVEY BANK</p>
+
+          <div id="ready" class="nk-countin" role="status" hidden>
+            <span>CLOCK STARTING IN</span>
+            <span id="ready-num" class="nk-countin-num">3</span>
+          </div>
+
+          <form id="guess-form" class="nk-bar-wrap" hidden>
+            <label class="sr-only" for="guess">Your answer</label>
+            <p id="retry-message" class="nk-retry" role="status" hidden></p>
+            <div class="nk-bar">
+              <div id="timer" class="nk-clock" role="timer" aria-label="Time remaining" aria-live="off">
+                <span id="timer-value" class="nk-clock-val">25</span>
+                <span class="sr-only"> seconds remaining</span>
+              </div>
+              <input id="guess" class="nk-input" name="guess" placeholder="Type one answer..." autocomplete="off" maxlength="120">
+              <button id="pass" class="nk-key nk-pass-btn" type="button">PASS</button>
+              <button id="climb" type="submit" class="nk-key nk-climb-btn" data-tone="pink" disabled>CLIMB</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- END-OF-GAME SUMMARY SCREEN -->
+      <section id="finish" class="nk-screen nk-over" hidden aria-labelledby="finish-title">
+        <div class="nk-hud nk-hud-finish">
+          <div class="nk-pill nk-pill-alt">
+            <span class="nk-pill-label">ALTITUDE</span>
+            <span id="finish-hud-alt" class="nk-pill-val">0m</span>
+          </div>
+          <div class="nk-pill nk-pill-track">
+            <div id="finish-hud-segs" class="nk-segs" aria-hidden="true"></div>
+            <span id="finish-hud-progress" class="nk-pill-track-label">PROMPT 7 OF 7</span>
+          </div>
+          <div class="nk-hud-right">
+            <button id="sound-toggle-finish" class="nk-key nk-icon-key" type="button" aria-label="Toggle sound" title="Toggle sound"></button>
+          </div>
+        </div>
+
+        <div class="nk-over-head">
+          <p class="nk-over-points">
+            <span id="finish-stats">0 OF 700 POINTS</span>
+            <span id="finish-best-badge" class="nk-new-best" hidden>NEW BEST</span>
+          </p>
+          <h1 id="finish-title" class="nk-over-depth" tabindex="-1">0m</h1>
+          <p id="finish-feathers" class="nk-over-feathers"></p>
+          <p id="finish-perfect" class="nk-perfect" hidden>PERFECT CLIMB · EVERY ANSWER WAS #1</p>
+          <p id="finish-mode" class="nk-site nk-site-mini"></p>
+        </div>
+
+        <div class="nk-breakdown-box">
+          <button id="toggle-answers-btn" class="nk-toggle-answers" type="button" aria-expanded="true">
+            <span id="toggle-answers-caret">▾</span>
+            <span id="toggle-answers-text">HIDE ANSWERS</span>
+            <span class="nk-toggle-hint">OPEN A PROMPT TO SEE EXAMPLE ANSWERS</span>
+          </button>
+          <ol id="breakdown" class="nk-breakdown-list"></ol>
+        </div>
+
+        <div class="nk-over-actions">
+          <button id="again-btn" class="nk-key nk-over-btn" data-tone="pink" type="button">CLIMB AGAIN</button>
+          <button id="share-btn" class="nk-key nk-over-btn nk-share-btn" type="button">
+            <span>SHARE</span>
+            <span class="share-glint" aria-hidden="true"></span>
+          </button>
+          <button id="menu-btn" class="nk-key nk-over-btn" type="button">MENU</button>
+        </div>
+        <p id="share-status" class="nk-share-status" role="status" hidden></p>
+      </section>
+
+      <!-- IN-FRAME SHOP VIEW -->
+      <section id="shop-view" class="nk-screen nk-shop" hidden role="region" aria-labelledby="shop-title">
+        <div class="nk-shop-head">
+          <button id="shop-close" class="nk-key nk-shop-back" type="button">◂ BACK</button>
+          <div class="nk-shop-heading">
+            <h2 id="shop-title" class="nk-shop-title">SHOP</h2>
+            <p class="nk-shop-sub">SPEND WHAT YOU CLIMB</p>
+          </div>
+          <div class="nk-purse nk-purse-solo">
+            <span id="shop-feather-ico"></span>
+            <span id="shop-balance" class="nk-purse-num">0</span>
+          </div>
+        </div>
+
+        <div class="nk-shop-body">
+          <div id="shop-stage" class="nk-shop-stage" title="Click to preview twirl">
+            <div class="nk-shop-preview-ctrl">
+              <span class="nk-preview-label">PREVIEW</span>
+              <button id="shop-twirl-btn" class="nk-key nk-preview-btn" data-tone="cyan" type="button">IDLE</button>
+            </div>
+          </div>
+
+          <aside id="shop-info" class="nk-shop-side">
+            <div id="shop-info-card" class="nk-shop-card-info">
+              <span id="shop-item-rarity" class="nk-shop-rarity-tag">GROUNDED</span>
+              <h3 id="shop-item-name" class="nk-shop-item-name">KRILL</h3>
+              <p id="shop-item-blurb" class="nk-shop-item-blurb"></p>
+              <button id="shop-item-action" class="nk-key nk-shop-action" type="button">WEARING</button>
+              <p id="shop-item-note" class="nk-shop-item-note"></p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="nk-shop-shelf">
+          <div class="nk-shop-tabs-row">
+            <div class="nk-shop-tabs" role="tablist">
+              <button id="shop-tab-all" class="nk-key nk-shop-tab" data-tone="cyan" type="button" role="tab" aria-selected="true">ALL 34</button>
+              <button id="shop-tab-owned" class="nk-key nk-shop-tab" type="button" role="tab" aria-selected="false">OWNED 1</button>
+            </div>
+            <p class="nk-shop-hint"><span id="shop-hint-ico"></span> A feather for every metre you climb, in every mode</p>
+          </div>
+
+          <div class="nk-shop-strip-wrap">
+            <button id="shop-scroll-left" class="nk-strip-arrow" type="button" aria-label="Scroll left">◂</button>
+            <div id="shop-body" class="nk-shop-strip"></div>
+            <button id="shop-scroll-right" class="nk-strip-arrow" type="button" aria-label="Scroll right">▸</button>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
-
-  <div id="shop-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="shop-title">
-    <div class="modal-card">
-      <header class="modal-header">
-        <div>
-          <h2 id="shop-title">Noillirk Shop</h2>
-          <p id="shop-balance" class="shop-balance">0 feathers</p>
-        </div>
-        <button id="shop-close" class="icon-btn" type="button" aria-label="Close shop">✕</button>
-      </header>
-      <div id="shop-body" class="modal-body"></div>
-    </div>
-  </div>
 
   <script type="module" src="./game.js"></script>
 </body>

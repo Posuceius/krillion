@@ -18,16 +18,24 @@ import {
   feathersForResult,
   formatAltitude,
   OFF_BOARD_TIERS,
-  pointsForRank,
   pointsForResult,
   STARTING_BALLOONS,
   tierForResult,
 } from './scoring.js';
+import { TIERS } from './tiers.js';
 import { factsPassed } from './altitude.js';
 import { addFeathers, loadShopState, saveShopState } from './shop.js';
 import { createShopModal } from './shop-modal.js';
 import { createSkyCanvas } from './sky-canvas.js';
 import { createAudio } from './audio.js';
+import {
+  FEATHER_SVG,
+  INFO_SVG,
+  SHOP_BAG_SVG,
+  SOUND_OFF_SVG,
+  SOUND_ON_SVG,
+  TIER_ICONS,
+} from './pixel-icons.js';
 import { gradingEndpoint } from './grading-config.js';
 import { requestAnswerGrade } from '../shared/answer-grading.js';
 
@@ -48,9 +56,18 @@ const KEYS = {
 
 const MODE_DESCRIPTIONS = {
   daily: 'Everyone gets the same 7 survey prompts today. One try, resets at midnight UTC.',
-  classic: '7 fresh survey prompts with 25 seconds each. No prompt repeats until you play the whole bank.',
-  endless: 'Start with 3 balloons. A miss pops one; any accepted answer keeps them; a Sky High restores one.',
+  classic: '7 fresh survey prompts with 25 seconds each. No prompt repeats until the full bank is played.',
+  endless: 'Start with 3 balloons. A miss pops one; any accepted answer keeps them; Sky High restores one.',
 };
+
+const PIP_COLORS = [
+  TIERS.grounded.color,
+  TIERS.treetop.color,
+  TIERS.kite.color,
+  TIERS.cloudNine.color,
+  TIERS.jetStream.color,
+  TIERS.skyHigh.color,
+];
 
 let selectedMode = 'daily';
 let round = null;
@@ -59,22 +76,112 @@ let pendingGrade = null;
 let lastGradedAnswer = '';
 let quitConfirmTimer = null;
 let factToastTimer = null;
+let timerStartMs = 0;
+let timerTotalMs = 25000;
+let timerClockRaf = null;
+let isBestRun = false;
 
 const audio = createAudio(storage);
 const sky = createSkyCanvas($('sky-canvas'));
 sky.setAvatar(shopState.equipped);
 
+// Inject crisp pixel SVG icons
+$('purse-feather-ico').innerHTML = FEATHER_SVG;
+$('shop-feather-ico').innerHTML = FEATHER_SVG;
+$('shop-hint-ico').innerHTML = FEATHER_SVG;
+$('shop-bag-ico').innerHTML = SHOP_BAG_SVG;
+$('save-info-ico').innerHTML = INFO_SVG;
+
+function syncSoundButtons() {
+  const svg = audio.isMuted() ? SOUND_OFF_SVG : SOUND_ON_SVG;
+  for (const id of ['sound-toggle-menu', 'sound-toggle-game', 'sound-toggle-finish']) {
+    const btn = $(id);
+    if (btn) {
+      btn.innerHTML = svg;
+      btn.setAttribute('aria-pressed', String(!audio.isMuted()));
+    }
+  }
+}
+
+function updateLensAndGauge(score) {
+  const root = $('noillirk-root');
+  const skyT = Math.max(0, Math.min(1, score / 280));
+  const r = Math.round(18 + (31 - 18) * skyT);
+  const g = Math.round(122 + (135 - 122) * skyT);
+  const b = Math.round(102 + (157 - 102) * skyT);
+  root.style.setProperty('--nk-lens-rgb', `${r} ${g} ${b}`);
+
+  const rulerTrack = $('nk-ruler-track');
+  if (rulerTrack) {
+    rulerTrack.style.transform = `translateY(${(score * 1.4) % 16}px)`;
+  }
+
+  const gauge = $('nk-gauge');
+  if (!gauge || gauge.hidden) return;
+  const maxSpan = Math.max(100, Math.ceil((score + 50) / 100) * 100);
+  const pct = Math.max(4, Math.min(94, 4 + (score / maxSpan) * 88));
+  $('nk-gauge-you').style.bottom = `${pct}%`;
+  $('nk-gauge-val').textContent = formatAltitude(Math.round(score));
+
+  const tickWrap = $('nk-gauge-ticks');
+  const ticks = [0, Math.round(maxSpan * 0.33), Math.round(maxSpan * 0.66), maxSpan];
+  tickWrap.replaceChildren(...ticks.map(s => {
+    const div = document.createElement('div');
+    div.className = 'nk-gauge-tick';
+    div.style.bottom = `${4 + (s / maxSpan) * 88}%`;
+    div.textContent = formatAltitude(s);
+    return div;
+  }));
+}
+
+sky.onAltitudeChange(liveScore => {
+  updateLensAndGauge(liveScore);
+  if (round && !$('game').hidden) {
+    $('hud-altitude').textContent = formatAltitude(Math.round(liveScore));
+  }
+});
+
+sky.onClimberMove((normX, normY) => {
+  const tagEl = $('answer-tag');
+  if (!tagEl || tagEl.hidden) return;
+  tagEl.style.left = `${(normX * 100).toFixed(2)}%`;
+  tagEl.style.top = `${(Math.min(0.88, normY + 0.025) * 100).toFixed(2)}%`;
+});
+
 const shopModal = createShopModal({
-  modal: $('shop-modal'),
+  view: $('shop-view'),
   body: $('shop-body'),
   balanceEl: $('shop-balance'),
   closeBtn: $('shop-close'),
+  stageEl: $('shop-stage'),
+  twirlBtn: $('shop-twirl-btn'),
+  tabAllBtn: $('shop-tab-all'),
+  tabOwnedBtn: $('shop-tab-owned'),
+  scrollLeftBtn: $('shop-scroll-left'),
+  scrollRightBtn: $('shop-scroll-right'),
+  infoCardEl: $('shop-info-card'),
+  rarityEl: $('shop-item-rarity'),
+  nameEl: $('shop-item-name'),
+  blurbEl: $('shop-item-blurb'),
+  actionBtn: $('shop-item-action'),
+  noteEl: $('shop-item-note'),
   audio,
   onStateChange(next) {
     shopState = next;
     saveShopState(storage, shopState);
     sky.setAvatar(shopState.equipped);
     renderFeathers();
+  },
+  onOpenChange(isOpen) {
+    $('welcome').hidden = isOpen;
+    $('nk-dim').dataset.on = isOpen ? 'shop' : 'off';
+    sky.setPhase(isOpen ? 'shop' : 'menu');
+  },
+  onPreviewChange(avatarId) {
+    sky.setShopPreview(avatarId);
+  },
+  onTwirl() {
+    sky.triggerTwirl();
   },
 });
 
@@ -83,6 +190,26 @@ const phases = createPhases({
   cancel: id => window.clearTimeout(id),
   reducedMotion: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
 });
+
+function stopClockRing() {
+  if (timerClockRaf !== null) {
+    window.cancelAnimationFrame(timerClockRaf);
+    timerClockRaf = null;
+  }
+}
+
+function startClockRing(seconds) {
+  stopClockRing();
+  timerStartMs = performance.now();
+  timerTotalMs = seconds * 1000;
+  const clockEl = $('timer');
+  const step = () => {
+    const rem = Math.max(0, 1 - (performance.now() - timerStartMs) / timerTotalMs);
+    clockEl.style.setProperty('--nk-turn', rem.toFixed(4));
+    if (rem > 0) timerClockRaf = window.requestAnimationFrame(step);
+  };
+  timerClockRaf = window.requestAnimationFrame(step);
+}
 
 const timer = createQuestionTimer({
   now: () => performance.now(),
@@ -93,6 +220,8 @@ const timer = createQuestionTimer({
     $('timer').classList.toggle('is-urgent', seconds <= 10);
   },
   onExpire: () => {
+    stopClockRing();
+    $('timer').style.setProperty('--nk-turn', '0');
     $('timer-value').textContent = '0';
     $('timer').classList.add('is-urgent');
     if (!pendingGrade) submitAnswer($('guess').value, true);
@@ -141,9 +270,13 @@ function showFactToast(text) {
 }
 
 function showSection(section) {
-  for (const id of ['welcome', 'game', 'finish']) $(id).hidden = id !== section;
-  $('hud-bar').hidden = section !== 'game';
-  $('quit-btn').hidden = section !== 'game';
+  for (const id of ['welcome', 'game', 'finish', 'shop-view']) $(id).hidden = id !== section;
+  $('answer-tag').hidden = true;
+  const inGame = section === 'game';
+  $('nk-gauge').hidden = !inGame;
+  $('nk-ruler').hidden = !inGame;
+  if (section === 'welcome') $('nk-dim').dataset.on = 'off';
+  if (section === 'finish') $('nk-dim').dataset.on = 'screen';
   resetQuitConfirm();
 }
 
@@ -152,8 +285,35 @@ function resetQuitConfirm() {
     window.clearTimeout(quitConfirmTimer);
     quitConfirmTimer = null;
   }
-  $('quit-btn').textContent = 'Quit';
-  $('quit-btn').classList.remove('is-confirm');
+  const btn = $('quit-btn');
+  btn.textContent = 'QUIT';
+  btn.removeAttribute('data-tone');
+}
+
+function syncCardAnchor() {
+  const rootRect = $('noillirk-root').getBoundingClientRect();
+  const cardRect = $('prompt-card').getBoundingClientRect();
+  if (!rootRect.width || !rootRect.height || !cardRect.width) return;
+  const normX = (cardRect.left - rootRect.left + 28) / rootRect.width;
+  const normY = (cardRect.top - rootRect.top - 28) / rootRect.height;
+  sky.setCardAnchor(normX, normY);
+}
+
+function renderSegs(container, results, totalCount, isEndless) {
+  const count = isEndless ? Math.max(7, results.length + 1) : totalCount;
+  const visibleStart = isEndless && count > 7 ? count - 7 : 0;
+  const nodes = [];
+  for (let i = visibleStart; i < count; i++) {
+    const seg = document.createElement('span');
+    seg.className = 'nk-seg';
+    if (i < results.length) {
+      seg.style.background = tierForResult(results[i]).color;
+    } else if (i === results.length) {
+      seg.classList.add('is-current');
+    }
+    nodes.push(seg);
+  }
+  container.replaceChildren(...nodes);
 }
 
 function renderStartScreen() {
@@ -161,55 +321,53 @@ function renderStartScreen() {
   const num = dailyNumberForDate(date);
   const savedDaily = getSavedDaily(date);
 
-  for (const btn of document.querySelectorAll('.mode-tab')) {
+  for (const btn of document.querySelectorAll('.nk-mode-btn')) {
     const active = btn.dataset.mode === selectedMode;
-    btn.classList.toggle('is-active', active);
+    btn.dataset.tone = active ? 'cyan' : '';
     btn.setAttribute('aria-selected', String(active));
   }
 
   $('mode-desc').textContent = MODE_DESCRIPTIONS[selectedMode];
 
+  const best = Number(storage.get(KEYS.bestClassic));
+  const bestText = Number.isFinite(best) && best > 0
+    ? `BEST CLIMB ${formatAltitude(best)}`
+    : '';
+
   if (selectedMode === 'daily') {
-    $('welcome-title').textContent = 'The Daily Climb';
-    $('mode-subtitle').textContent = `The Daily Climb · No. ${num}`;
+    $('mode-subtitle').textContent = `THE DAILY CLIMB · NO. ${num}`;
     if (savedDaily && savedDaily.results.length >= savedDaily.ids.length) {
-      $('begin-btn').textContent = 'View results';
+      $('begin-btn').textContent = 'VIEW RESULTS';
     } else if (savedDaily && savedDaily.results.length > 0) {
-      $('begin-btn').textContent = '▲ Resume ascent';
+      $('begin-btn').textContent = '▲ RESUME ASCENT ▲';
     } else {
-      $('begin-btn').textContent = '▲ Begin ascent';
+      $('begin-btn').textContent = '▲ BEGIN ASCENT ▲';
     }
-    $('daily-countdown').hidden = false;
-    $('daily-countdown').textContent = `New climb in ${formatCountdown(msUntilMidnightUtc())}`;
+    const cd = `NEW CLIMB IN ${formatCountdown(msUntilMidnightUtc())}`;
+    $('dock-meta').textContent = bestText ? `${bestText} · ${cd}` : cd;
   } else if (selectedMode === 'classic') {
-    $('welcome-title').textContent = 'Classic Climb';
-    $('mode-subtitle').textContent = '7 prompts · 25 seconds each';
-    $('begin-btn').textContent = '▲ Begin ascent';
-    $('daily-countdown').hidden = true;
+    $('mode-subtitle').textContent = 'CLASSIC CLIMB · 7 PROMPTS';
+    $('begin-btn').textContent = '▲ BEGIN ASCENT ▲';
+    $('dock-meta').textContent = bestText || `${prompts.length} SURVEY PROMPTS READY`;
   } else {
-    $('welcome-title').textContent = 'Endless Climb';
-    $('mode-subtitle').textContent = '3 balloons · Climb into space';
-    $('begin-btn').textContent = '▲ Begin ascent';
-    $('daily-countdown').hidden = true;
+    $('mode-subtitle').textContent = 'ENDLESS CLIMB · 3 BALLOONS';
+    $('begin-btn').textContent = '▲ BEGIN ASCENT ▲';
+    $('dock-meta').textContent = bestText || 'SURVIVE AS HIGH AS YOU CAN';
   }
 
-  const best = Number(storage.get(KEYS.bestClassic));
-  $('best-classic').textContent = Number.isFinite(best) && best > 0
-    ? `Best Classic climb: ${formatAltitude(best)} (${best} pts)`
-    : '';
   renderFeathers();
 }
 
 function updateHud() {
   const idx = round.results.length;
   const totalScore = scoreOf(round.results);
-  const label = round.mode === 'daily' ? 'Daily' : round.mode === 'classic' ? 'Classic' : 'Endless';
-  $('hud-progress').textContent = round.mode === 'endless'
-    ? `${label} · Prompt ${idx + 1}`
-    : `${label} · ${Math.min(idx + 1, round.ids.length)} / ${round.ids.length}`;
-  $('hud-altitude').textContent = formatAltitude(totalScore);
-  $('hud-score').textContent = `${totalScore} pts`;
   const isEndless = round.mode === 'endless';
+  $('hud-altitude').textContent = formatAltitude(totalScore);
+  $('hud-progress').textContent = isEndless
+    ? `PROMPT ${idx + 1}`
+    : `PROMPT ${Math.min(idx + 1, round.ids.length)} OF ${round.ids.length}`;
+  renderSegs($('hud-segs'), round.results, round.ids.length, isEndless);
+
   $('hud-balloons').hidden = !isEndless;
   if (isEndless) {
     const b = balloonsOf(round.results);
@@ -218,10 +376,15 @@ function updateHud() {
   } else {
     sky.setBalloons(STARTING_BALLOONS);
   }
+  updateLensAndGauge(totalScore);
 }
 
 function startMode(mode) {
   selectedMode = mode;
+  isBestRun = false;
+  $('save-popover').hidden = true;
+  $('save-info-btn').setAttribute('aria-expanded', 'false');
+
   const date = utcDateKey();
   if (mode === 'daily') {
     const dailyPrompts = getDailyPrompts(date);
@@ -247,26 +410,49 @@ function startMode(mode) {
   renderQuestion();
 }
 
+function triggerCountTick(n) {
+  const numEl = $('ready-num');
+  numEl.textContent = String(n);
+  numEl.classList.remove('is-tick');
+  void numEl.offsetWidth;
+  numEl.classList.add('is-tick');
+}
+
 function renderQuestion() {
   showSection('game');
+  $('nk-dim').dataset.on = 'off';
   updateHud();
   const prompt = byId[round.ids[round.results.length]];
-  $('question-difficulty').textContent = prompt.difficulty ?? '';
+  $('question-difficulty').textContent = (prompt.difficulty ?? '').toUpperCase();
   $('question-difficulty').hidden = !prompt.difficulty;
   $('question').textContent = prompt.text;
+  $('prompt-stage').hidden = false;
+  $('bottom-tray').hidden = false;
+  $('result').hidden = true;
+
+  // Replay card entrance animation cleanly
+  const card = $('prompt-card');
+  card.style.animation = 'none';
+  void card.offsetWidth;
+  card.style.animation = '';
+
+  window.requestAnimationFrame(syncCardAnchor);
   $('question').focus();
 
   sky.setPhase('ready');
   $('guess-form').hidden = true;
-  $('result').hidden = true;
   $('ready').hidden = false;
   $('guess').value = '';
+  $('guess').removeAttribute('data-bad');
+  $('climb').disabled = true;
   $('retry-message').hidden = true;
   $('timer').classList.remove('is-urgent');
+  $('timer').style.setProperty('--nk-turn', '1');
+  $('timer-value').textContent = '25';
   lastGradedAnswer = '';
 
   phases.ready(seconds => {
-    $('ready').textContent = String(seconds);
+    triggerCountTick(seconds);
     audio.tick(seconds === 1);
   }, () => {
     $('ready').hidden = true;
@@ -274,19 +460,25 @@ function renderQuestion() {
     $('guess-form').hidden = false;
     $('guess').focus();
     timer.start(25);
+    startClockRing(25);
   });
 }
 
 function showRetry(message) {
   $('retry-message').textContent = message;
   $('retry-message').hidden = false;
+  const input = $('guess');
+  input.dataset.bad = 'true';
+  input.style.animation = 'none';
+  void input.offsetWidth;
+  input.style.animation = '';
   audio.reject();
 }
 
 function setPendingGrade(controller) {
   pendingGrade = controller;
   $('guess').disabled = Boolean(controller);
-  $('climb').disabled = Boolean(controller);
+  $('climb').disabled = Boolean(controller) || !$('guess').value.trim();
 }
 
 function cancelPendingGrade() {
@@ -356,8 +548,23 @@ function submitAnswer(rawGuess, timedOut = false) {
   commitAnswer(prompt, null, true);
 }
 
+function buildRevealPips(pipCount) {
+  const wrap = $('reveal-pips');
+  wrap.replaceChildren(...PIP_COLORS.map((col, idx) => {
+    const span = document.createElement('span');
+    span.className = 'nk-pip';
+    if (idx < pipCount) {
+      span.classList.add('is-lit');
+      span.style.background = col;
+      span.style.animationDelay = `${idx * 70}ms`;
+    }
+    return span;
+  }));
+}
+
 function commitAnswer(prompt, match, timedOut) {
   timer.stop();
+  stopClockRing();
   cancelPendingGrade();
   resetQuitConfirm();
 
@@ -387,9 +594,24 @@ function commitAnswer(prompt, match, timedOut) {
   const crossed = factsPassed(prevScore, nextScore);
   if (crossed.length > 0) showFactToast(crossed[crossed.length - 1].text);
 
+  // Ascent phase: hide prompt & input, show crisp DOM answer pill beneath center krill
+  $('prompt-stage').hidden = true;
+  $('bottom-tray').hidden = true;
+  $('guess-form').hidden = true;
+  $('result').hidden = true;
+  const tagEl = $('answer-tag');
+  if (points > 0) {
+    tagEl.textContent = answerText;
+    tagEl.hidden = false;
+  } else {
+    tagEl.hidden = true;
+  }
+
+  const dur = flightDuration(points);
   sky.setPhase('travel');
-  sky.setScore(nextScore, false, flightDuration(points));
-  sky.celebrate(tier.id);
+  sky.setAnswerTag(points > 0 ? answerText : '');
+  sky.setScore(nextScore, false, dur);
+  sky.startAscent(tier.id, dur);
   audio.tier(tier.id);
 
   if (round.mode === 'endless') {
@@ -404,55 +626,53 @@ function commitAnswer(prompt, match, timedOut) {
 
   updateHud();
 
-  $('guess-form').hidden = true;
-  $('result').hidden = true;
-  $('award-tier').textContent = tier.name;
-  $('award-tier').style.background = tier.color;
-  $('award-tier').style.color = tier.id === 'noLift' || tier.id === 'jetStream' ? '#ffffff' : '#162233';
-  $('award-answer').textContent = answerText;
-  $('feedback').textContent = result.rank >= 0
-    ? `Board #${result.rank + 1} · +${points} points`
-    : result.tier
-      ? `Off-board · +${points} points`
-      : timedOut
-        ? 'Time ran out · 0 points'
-        : 'Passed · 0 points';
-  $('award-altitude').textContent = `Altitude: ${formatAltitude(nextScore)}`;
-  $('award-feathers').textContent = earnedFeathers > 0 ? `+${earnedFeathers.toLocaleString('en-US')} feathers` : '';
+  const revealEl = $('result');
+  const displayTierColor = tier.id === 'noLift' ? '#9fb2cf' : tier.color;
+  revealEl.style.setProperty('--tier-color', displayTierColor);
+  $('reveal-icon').innerHTML = TIER_ICONS[tier.id] ?? TIER_ICONS.noLift;
+  $('award-tier').textContent = tier.name.toUpperCase();
+  buildRevealPips(tier.pips ?? 0);
+  $('award-answer').textContent = points > 0 ? `"${answerText}"` : answerText;
 
-  $('board-details').open = false;
-  $('answers').replaceChildren(...prompt.answers.map((aliases, i) => {
-    const li = document.createElement('li');
-    if (result.rank === i) li.className = 'matched';
-    const label = document.createElement('span');
-    label.textContent = aliases[0];
-    const pts = document.createElement('strong');
-    pts.textContent = `${pointsForRank(i)} pts`;
-    li.append(label, pts);
-    return li;
-  }));
+  const altStr = formatAltitude(nextScore);
+  const featherPart = earnedFeathers > 0
+    ? `<span class="nk-metric-feathers">+${earnedFeathers.toLocaleString('en-US')} ${FEATHER_SVG}</span>`
+    : '';
+  $('reveal-metrics').innerHTML = points > 0
+    ? `<span class="nk-metric-pts">+${points} PTS</span> · <span>up to ${altStr}</span> ${featherPart}`
+    : `<span class="nk-metric-pts">0 PTS</span> · <span>held at ${altStr}</span>`;
+
+  $('feedback').textContent = tier.blurb;
 
   const isComplete = round.mode === 'endless'
     ? nextBalloons === 0
     : round.results.length >= round.ids.length;
-  $('next').textContent = isComplete ? 'See results' : 'Next';
+  $('next').textContent = isComplete ? 'VIEW RESULTS ▸' : 'NEXT ▸';
 
   phases.flight(points, () => {
+    tagEl.hidden = true;
     sky.setPhase('result');
-    $('result').hidden = false;
+    $('nk-dim').dataset.on = 'reveal';
+    const bloom = $('reveal-bloom');
+    bloom.style.animation = 'none';
+    void bloom.offsetWidth;
+    bloom.style.animation = '';
+    revealEl.hidden = false;
     $('next').focus();
   });
 }
 
 function handleQuit() {
-  if (!$('quit-btn').classList.contains('is-confirm')) {
-    $('quit-btn').textContent = 'Sure?';
-    $('quit-btn').classList.add('is-confirm');
+  const btn = $('quit-btn');
+  if (btn.dataset.tone !== 'leave') {
+    btn.textContent = 'SURE?';
+    btn.dataset.tone = 'leave';
     quitConfirmTimer = window.setTimeout(resetQuitConfirm, 4000);
     return;
   }
 
   timer.stop();
+  stopClockRing();
   phases.stop();
   cancelPendingGrade();
   resetQuitConfirm();
@@ -470,76 +690,140 @@ function handleQuit() {
   goToMenu();
 }
 
+function buildExpandedBoard(prompt, result) {
+  const board = document.createElement('div');
+  board.className = 'nk-brow-board';
+  board.hidden = true;
+
+  const matchedLower = String(result.answer ?? '').trim().toLowerCase();
+  const groups = [
+    { tier: TIERS.skyHigh, items: prompt.answers.slice(0, 1).map(g => g[0]) },
+    { tier: TIERS.jetStream, items: prompt.answers.slice(1, 4).map(g => g[0]) },
+    { tier: TIERS.cloudNine, items: prompt.answers.slice(4, 9).map(g => g[0]) },
+    { tier: TIERS.kite, items: (prompt.offBoard?.kite ?? []).slice(0, 8).map(g => g[0]) },
+    { tier: TIERS.treetop, items: (prompt.offBoard?.treetop ?? []).slice(0, 10).map(g => g[0]) },
+    { tier: TIERS.grounded, items: (prompt.offBoard?.grounded ?? []).slice(0, 8).map(g => g[0]) },
+  ];
+
+  for (const grp of groups) {
+    if (!grp.items.length) continue;
+    const section = document.createElement('div');
+    section.style.setProperty('--grp-color', grp.tier.color);
+
+    const head = document.createElement('div');
+    head.className = 'nk-tier-group-head';
+    head.innerHTML = `<span class="nk-tier-sq"></span><span>${grp.tier.name.toUpperCase()}</span><span class="nk-tier-group-pts">+${grp.tier.points}</span>`;
+
+    const words = document.createElement('div');
+    words.className = 'nk-tier-group-words';
+    const itemsToShow = [...grp.items];
+    const earnedTier = tierForResult(result);
+    if (earnedTier.id === grp.tier.id && matchedLower && !itemsToShow.some(w => w.toLowerCase() === matchedLower)) {
+      itemsToShow.unshift(result.answer);
+    }
+
+    for (const word of itemsToShow) {
+      const span = document.createElement('span');
+      span.className = 'nk-tier-word';
+      span.textContent = word;
+      if (word.toLowerCase() === matchedLower && earnedTier.id === grp.tier.id) {
+        span.dataset.you = 'true';
+      }
+      words.append(span);
+    }
+
+    section.append(head, words);
+    board.append(section);
+  }
+
+  return board;
+}
+
 function finish(freshReport = true) {
   timer.stop();
+  stopClockRing();
   phases.stop();
   cancelPendingGrade();
   sky.setPhase('finish');
   showSection('finish');
 
   const totalScore = scoreOf(round.results);
+  const totalFeathers = round.results.reduce((s, r) => s + feathersForResult(r), 0);
   const dailyNum = round.dailyNumber ?? dailyNumberForDate(round.date);
+  const maxPossible = round.mode === 'endless' ? round.results.length * 100 : 700;
+
+  if (freshReport && (round.mode === 'classic' || round.mode === 'daily')) {
+    const prevBest = Number(storage.get(KEYS.bestClassic)) || 0;
+    if (totalScore > prevBest) {
+      storage.set(KEYS.bestClassic, String(totalScore));
+      isBestRun = true;
+    }
+  }
+
+  $('finish-hud-alt').textContent = formatAltitude(totalScore);
+  $('finish-hud-progress').textContent = round.mode === 'endless'
+    ? `${round.results.length} PROMPTS`
+    : `PROMPT ${round.results.length} OF ${round.ids.length}`;
+  renderSegs($('finish-hud-segs'), round.results, round.ids.length, round.mode === 'endless');
+
+  $('finish-stats').textContent = `${totalScore} OF ${maxPossible} POINTS`;
+  $('finish-best-badge').hidden = !isBestRun;
+  $('finish-title').textContent = formatAltitude(totalScore);
+  $('finish-feathers').innerHTML = `${FEATHER_SVG} +${totalFeathers.toLocaleString('en-US')} feathers`;
   $('finish-mode').textContent = round.mode === 'daily'
     ? `THE DAILY CLIMB · NO. ${dailyNum}`
     : round.mode === 'endless'
       ? 'ENDLESS CLIMB'
       : 'CLASSIC CLIMB';
-  $('finish-title').textContent = formatAltitude(totalScore);
-  $('finish-stats').textContent = `${totalScore} points · ${round.results.length} ${round.results.length === 1 ? 'prompt' : 'prompts'}`;
 
   const isPerfect = (round.mode === 'daily' || round.mode === 'classic') &&
     round.results.length === 7 &&
     round.results.every(r => tierForResult(r).id === 'skyHigh');
   $('finish-perfect').hidden = !isPerfect;
 
-  if (round.mode === 'classic' || round.mode === 'daily') {
-    const prevBest = Number(storage.get(KEYS.bestClassic)) || 0;
-    if (totalScore > prevBest) storage.set(KEYS.bestClassic, String(totalScore));
-  }
-
-  $('finish-detail').textContent = round.mode === 'daily'
-    ? 'Come back after midnight UTC for the next Daily Climb.'
-    : round.mode === 'endless'
-      ? 'All 3 balloons popped. Try another climb anytime.'
-      : 'Play another Classic climb whenever you like.';
-
-  $('again-btn').hidden = round.mode === 'daily';
+  const showAgain = round.mode !== 'daily';
+  $('again-btn').hidden = !showAgain;
+  document.querySelector('.nk-over-actions').classList.toggle('is-two', !showAgain);
   $('share-status').hidden = true;
+
+  $('breakdown').hidden = false;
+  $('toggle-answers-btn').setAttribute('aria-expanded', 'true');
+  $('toggle-answers-caret').textContent = '▾';
+  $('toggle-answers-text').textContent = 'HIDE ANSWERS';
 
   $('breakdown').replaceChildren(...round.results.map((result, i) => {
     const prompt = byId[round.ids[i]];
     const tier = tierForResult(result);
+    const pts = pointsForResult(result);
     const li = document.createElement('li');
-    li.className = 'breakdown-row';
+    li.className = 'nk-brow';
+    li.style.setProperty('--row-color', tier.color);
 
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `nk-brow-btn${freshReport && prompt ? '' : ' is-static'}`;
+    btn.innerHTML = `
+      <span class="nk-brow-num">${i + 1}</span>
+      <span class="nk-brow-ico">${TIER_ICONS[tier.id] ?? TIER_ICONS.noLift}</span>
+      <span class="nk-brow-text">
+        <span class="nk-brow-q"></span>
+        <span class="nk-brow-a"></span>
+      </span>
+      <span class="nk-brow-pts">${pts > 0 ? `+${pts}` : '0'}</span>
+      <span class="nk-brow-caret">${freshReport && prompt ? '▸' : ''}</span>
+    `;
+    btn.querySelector('.nk-brow-q').textContent = prompt?.text ?? '';
+    btn.querySelector('.nk-brow-a').textContent = pts > 0 ? result.answer : tier.name;
+
+    li.append(btn);
     if (freshReport && prompt) {
-      const details = document.createElement('details');
-      const summary = document.createElement('summary');
-      summary.className = 'breakdown-summary';
-      const q = document.createElement('span');
-      q.className = 'breakdown-q';
-      q.textContent = `${tier.square} ${prompt.text}`;
-      const a = document.createElement('span');
-      a.className = 'breakdown-a';
-      a.textContent = `${result.answer} · ${tier.name} (${pointsForResult(result)})`;
-      summary.append(q, a);
-
-      const ex = document.createElement('p');
-      ex.className = 'breakdown-examples';
-      ex.textContent = `Top board answers: ${prompt.answers.slice(0, 5).map(g => g[0]).join(', ')}`;
-      details.append(summary, ex);
-      li.append(details);
-    } else {
-      const row = document.createElement('div');
-      row.className = 'breakdown-summary';
-      const q = document.createElement('span');
-      q.className = 'breakdown-q';
-      q.textContent = `${tier.square} ${prompt?.text ?? ''}`;
-      const a = document.createElement('span');
-      a.className = 'breakdown-a';
-      a.textContent = `${result.answer} · ${tier.name} (${pointsForResult(result)})`;
-      row.append(q, a);
-      li.append(row);
+      const board = buildExpandedBoard(prompt, result);
+      li.append(board);
+      btn.addEventListener('click', () => {
+        const opening = board.hidden;
+        board.hidden = !opening;
+        li.classList.toggle('is-open', opening);
+      });
     }
     return li;
   }));
@@ -549,11 +833,13 @@ function finish(freshReport = true) {
 
 function goToMenu() {
   timer.stop();
+  stopClockRing();
   cancelPendingGrade();
   phases.stop();
   sky.setPhase('menu');
   sky.setScore(0, true);
   sky.setBalloons(STARTING_BALLOONS);
+  updateLensAndGauge(0);
   showSection('welcome');
   renderStartScreen();
   $('begin-btn').focus();
@@ -561,23 +847,40 @@ function goToMenu() {
 
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
-  $('theme-toggle').textContent = theme === 'dark' ? '☀️' : '🌙';
+  $('theme-toggle-icon').textContent = theme === 'dark' ? '☀' : '☾';
+  $('theme-toggle-label').textContent = theme === 'dark' ? 'Disable dark mode' : 'Enable dark mode';
   storage.set(KEYS.theme, theme);
 }
 
 // Event wiring
-for (const btn of document.querySelectorAll('.mode-tab')) {
+for (const btn of document.querySelectorAll('.nk-mode-btn')) {
   btn.addEventListener('click', () => {
     selectedMode = btn.dataset.mode;
     renderStartScreen();
   });
 }
 
+$('save-info-btn').addEventListener('click', () => {
+  const open = $('save-popover').hidden;
+  $('save-popover').hidden = !open;
+  $('save-info-btn').setAttribute('aria-expanded', String(open));
+});
+$('save-popover-close').addEventListener('click', () => {
+  $('save-popover').hidden = true;
+  $('save-info-btn').setAttribute('aria-expanded', 'false');
+});
+
 $('begin-btn').addEventListener('click', () => startMode(selectedMode));
 $('quit-btn').addEventListener('click', handleQuit);
 $('shop-btn').addEventListener('click', () => shopModal.open(shopState));
 $('again-btn').addEventListener('click', () => startMode(round.mode));
 $('menu-btn').addEventListener('click', goToMenu);
+
+$('guess').addEventListener('input', () => {
+  const hasText = Boolean($('guess').value.trim());
+  $('climb').disabled = Boolean(pendingGrade) || !hasText;
+  $('guess').removeAttribute('data-bad');
+});
 
 $('guess-form').addEventListener('submit', e => {
   e.preventDefault();
@@ -597,6 +900,14 @@ $('next').addEventListener('click', () => {
   else renderQuestion();
 });
 
+$('toggle-answers-btn').addEventListener('click', () => {
+  const hidden = !$('breakdown').hidden;
+  $('breakdown').hidden = hidden;
+  $('toggle-answers-btn').setAttribute('aria-expanded', String(!hidden));
+  $('toggle-answers-caret').textContent = hidden ? '▸' : '▾';
+  $('toggle-answers-text').textContent = hidden ? 'SHOW ANSWERS' : 'HIDE ANSWERS';
+});
+
 $('share-btn').addEventListener('click', async () => {
   const text = buildShareText({
     mode: round.mode,
@@ -607,7 +918,7 @@ $('share-btn').addEventListener('click', async () => {
   });
   try {
     await navigator.clipboard.writeText(text);
-    $('share-status').textContent = 'Copied result to clipboard!';
+    $('share-status').textContent = 'COPIED RESULT TO CLIPBOARD';
   } catch {
     $('share-status').textContent = text;
   }
@@ -619,20 +930,27 @@ $('theme-toggle').addEventListener('click', () => {
   applyTheme(next);
 });
 
-$('sound-toggle').addEventListener('click', () => {
-  const muted = audio.toggleMute();
-  $('sound-toggle').textContent = muted ? '🔇' : '🔊';
+for (const id of ['sound-toggle-menu', 'sound-toggle-game', 'sound-toggle-finish']) {
+  $(id)?.addEventListener('click', () => {
+    audio.toggleMute();
+    syncSoundButtons();
+  });
+}
+
+window.addEventListener('resize', () => {
+  if (!$('game').hidden && !$('prompt-stage').hidden) syncCardAnchor();
 });
 
 // Init
 const savedTheme = storage.get(KEYS.theme) ??
   (window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 applyTheme(savedTheme);
-$('sound-toggle').textContent = audio.isMuted() ? '🔇' : '🔊';
+syncSoundButtons();
+updateLensAndGauge(0);
 
 renderStartScreen();
 window.setInterval(() => {
   if (!$('welcome').hidden && selectedMode === 'daily') {
-    $('daily-countdown').textContent = `New climb in ${formatCountdown(msUntilMidnightUtc())}`;
+    renderStartScreen();
   }
 }, 1000);
